@@ -1,1 +1,44 @@
-IiIiYWdlbnQvdG9vbHMvZXhlY3V0ZV9wb3dlcnNoZWxsLnB577yaU2hlbGzvvIhQb3dlclNoZWxs77yJ5omn6KGM5bel5YW344CCIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmZyb20gYWdlbnQudG9vbHMucG93ZXJzaGVsbF9zYWZldHkgaW1wb3J0IGNsYXNzaWZ5X3Bvd2Vyc2hlbGxfcmlzawpmcm9tIGFnZW50LnRvb2xzLnN1YnByb2Nlc3Nfc2FmZXR5IGltcG9ydCBydW5fY2FwdHVyZWQKCk5BTUUgPSAiZXhlY3V0ZV9wb3dlcnNoZWxsIgpERVNDUklQVElPTiA9ICLmiafooYzkuIDmnaEgUG93ZXJTaGVsbC9TaGVsbCDlkb3ku6TvvIzov5Tlm57ovpPlh7rjgILmiafooYzliY3lu7rorq7lhYjosIPnlKggc3lzdGVtX2luZm8g5LqG6Kej546v5aKD44CCIgpQQVJBTUVURVJTID0gewogICAgInR5cGUiOiAib2JqZWN0IiwKICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICJjb21tYW5kIjogeyJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICLopoHmiafooYznmoQgUG93ZXJTaGVsbCDlkb3ku6QifSwKICAgIH0sCiAgICAicmVxdWlyZWQiOiBbImNvbW1hbmQiXSwKfQoKVElNRU9VVF9TRUNPTkRTID0gMTUKTUFYX09VVFBVVCA9IDIwMDAKCgpkZWYgY2xhc3NpZnkoYXJndW1lbnRzOiBkaWN0KSAtPiBzdHI6CiAgICAiIiLov5Tlm57lkb3ku6Tpo47pmanmoaPkvY0gc2FmZS9kYW5nZXJvdXMvZm9yYmlkZGVu44CCIiIiCiAgICByZXR1cm4gY2xhc3NpZnlfcG93ZXJzaGVsbF9yaXNrKGFyZ3VtZW50cy5nZXQoImNvbW1hbmQiLCAiIikpCgoKZGVmIG5lZWRzX2NvbmZpcm1hdGlvbihhcmd1bWVudHM6IGRpY3QpIC0+IGJvb2w6CiAgICAiIiLljbHpmanmk43kvZzvvIhkYW5nZXJvdXPvvInpnIDnoa7orqTvvJtmb3JiaWRkZW4g5Y2V54us5aSE55CG77yI55u05o6l5ouS57ud77yJ44CCIiIiCiAgICByZXR1cm4gY2xhc3NpZnkoYXJndW1lbnRzKSA9PSAiZGFuZ2Vyb3VzIgoKCmRlZiBpc19mb3JiaWRkZW4oYXJndW1lbnRzOiBkaWN0KSAtPiBib29sOgogICAgcmV0dXJuIGNsYXNzaWZ5KGFyZ3VtZW50cykgPT0gImZvcmJpZGRlbiIKCgpkZWYgcnVuKGNvbW1hbmQ6IHN0ciwgKipfa3dhcmdzKSAtPiBzdHI6CiAgICAiIiLmiafooYwgUG93ZXJTaGVsbCDlkb3ku6Tlubbov5Tlm57ovpPlh7rvvIjotoXml7bmiKrmlq3vvInjgIIiIiIKICAgIHRyeToKICAgICAgICByZXR1cm4gcnVuX2NhcHR1cmVkKAogICAgICAgICAgICBbInBvd2Vyc2hlbGwiLCAiLU5vUHJvZmlsZSIsICItQ29tbWFuZCIsIGNvbW1hbmRdLAogICAgICAgICAgICB0aW1lb3V0X3NlY29uZHM9VElNRU9VVF9TRUNPTkRTLAogICAgICAgICAgICBtYXhfb3V0cHV0PU1BWF9PVVRQVVQsCiAgICAgICAgKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6ICAjIG5vcWE6IEJMRTAwMQogICAgICAgIHJldHVybiBmIumUmeivr++8mntleGN9Igo=
+"""agent/tools/execute_powershell.py：Shell（PowerShell）执行工具。"""
+from __future__ import annotations
+
+from agent.tools.powershell_safety import classify_powershell_risk
+from agent.tools.subprocess_safety import run_captured
+
+NAME = "execute_powershell"
+DESCRIPTION = "执行一条 PowerShell/Shell 命令，返回输出。执行前建议先调用 system_info 了解环境。"
+PARAMETERS = {
+    "type": "object",
+    "properties": {
+        "command": {"type": "string", "description": "要执行的 PowerShell 命令"},
+    },
+    "required": ["command"],
+}
+
+TIMEOUT_SECONDS = 15
+MAX_OUTPUT = 2000
+
+
+def classify(arguments: dict) -> str:
+    """返回命令风险档位 safe/dangerous/forbidden。"""
+    return classify_powershell_risk(arguments.get("command", ""))
+
+
+def needs_confirmation(arguments: dict) -> bool:
+    """危险操作（dangerous）需确认；forbidden 单独处理（直接拒绝）。"""
+    return classify(arguments) == "dangerous"
+
+
+def is_forbidden(arguments: dict) -> bool:
+    return classify(arguments) == "forbidden"
+
+
+def run(command: str, **_kwargs) -> str:
+    """执行 PowerShell 命令并返回输出（超时截断）。"""
+    try:
+        return run_captured(
+            ["powershell", "-NoProfile", "-Command", command],
+            timeout_seconds=TIMEOUT_SECONDS,
+            max_output=MAX_OUTPUT,
+        )
+    except Exception as exc:  # noqa: BLE001
+        return f"错误：{exc}"

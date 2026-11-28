@@ -1,1 +1,59 @@
-IiIiV2luZG93cyDmoYzpnaLlkK/liqjlmajvvJrlhbzlrrkgLmVudiDkuI7nlKjmiLfnuqfnjq/looPlj5jph4/jgIIiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IG9zCmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgoKX1BST0pFQ1RfUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50CmlmIHN0cihfUFJPSkVDVF9ST09UKSBub3QgaW4gc3lzLnBhdGg6CiAgICBzeXMucGF0aC5pbnNlcnQoMCwgc3RyKF9QUk9KRUNUX1JPT1QpKQoKZnJvbSBjb3JlLmVudiBpbXBvcnQgbG9hZF9lbnYgICMgbm9xYTogRTQwMgpmcm9tIGNvcmUgaW1wb3J0IGNvbmZpZyAgICAgICAgIyBub3FhOiBFNDAyCgoKZGVmIF9yZWFkX3VzZXJfZW52aXJvbm1lbnQobmFtZTogc3RyKSAtPiBzdHI6CiAgICAiIiLor7vlj5blvZPliY0gV2luZG93cyDnlKjmiLfnuqfnjq/looPlj5jph4/jgIIiIiIKICAgIGlmIG9zLm5hbWUgIT0gIm50IjoKICAgICAgICByZXR1cm4gIiIKICAgIHRyeToKICAgICAgICBpbXBvcnQgd2lucmVnCgogICAgICAgIHdpdGggd2lucmVnLk9wZW5LZXkod2lucmVnLkhLRVlfQ1VSUkVOVF9VU0VSLCAiRW52aXJvbm1lbnQiKSBhcyBrZXk6CiAgICAgICAgICAgIHZhbHVlLCBfID0gd2lucmVnLlF1ZXJ5VmFsdWVFeChrZXksIG5hbWUpCiAgICAgICAgcmV0dXJuIHN0cih2YWx1ZSkgaWYgdmFsdWUgZWxzZSAiIgogICAgZXhjZXB0IE9TRXJyb3I6CiAgICAgICAgcmV0dXJuICIiCgoKZGVmIGxvYWRfdXNlcl9rZXkobmFtZTogc3RyID0gIkRFRVBTRUVLX0FQSV9LRVkiKSAtPiBib29sOgogICAgIiIi56Gu5L+d6L+b56iL5YaF5a2Y5Zyo55So5oi357qnIEFQSSBLZXnjgIIiIiIKICAgIGxvYWRfZW52KHN0cihfUFJPSkVDVF9ST09UIC8gIi5lbnYiKSkKICAgIGlmIG9zLmVudmlyb24uZ2V0KG5hbWUpOgogICAgICAgIHJldHVybiBUcnVlCiAgICB2YWx1ZSA9IF9yZWFkX3VzZXJfZW52aXJvbm1lbnQobmFtZSkKICAgIGlmIG5vdCB2YWx1ZToKICAgICAgICByZXR1cm4gRmFsc2UKICAgIG9zLmVudmlyb25bbmFtZV0gPSB2YWx1ZQogICAgcmV0dXJuIFRydWUKCgpkZWYgbWFpbigpIC0+IGludDoKICAgIHN5cy5zdGRvdXQucmVjb25maWd1cmUoZW5jb2Rpbmc9InV0Zi04IiwgZXJyb3JzPSJyZXBsYWNlIikKICAgIHN5cy5zdGRlcnIucmVjb25maWd1cmUoZW5jb2Rpbmc9InV0Zi04IiwgZXJyb3JzPSJyZXBsYWNlIikKICAgIGxvYWRfZW52KHN0cihfUFJPSkVDVF9ST09UIC8gIi5lbnYiKSkKICAgIGlmIG5vdCBjb25maWcubG9hZF9tb2RlbHMoKSBhbmQgbm90IGxvYWRfdXNlcl9rZXkoKToKICAgICAgICBwcmludCgi5pyq5om+5Yiw5qih5Z6LIEFQSSBLZXnjgIIiKQogICAgICAgIHByaW50KCLor7flnKggY29uZmlnL3hpYW9oZV9tb2RlbHMuanNvbuOAgVdpbmRvd3Mg55So5oi3546v5aKD5Y+Y6YeP5oiWIC5lbnYg5Lit6YWN572u5ZCO6YeN6K+V44CCIikKICAgICAgICByZXR1cm4gMQoKICAgIGZyb20gc2NyaXB0cy5jaGF0X3VpIGltcG9ydCBtYWluIGFzIGNoYXRfbWFpbgoKICAgIGNoYXRfbWFpbigpCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICByYWlzZSBTeXN0ZW1FeGl0KG1haW4oKSkK
+"""Windows 桌面启动器：兼容 .env 与用户级环境变量。"""
+from __future__ import annotations
+
+import os
+import sys
+from pathlib import Path
+
+
+_PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(_PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PROJECT_ROOT))
+
+from core.env import load_env  # noqa: E402
+from core import config        # noqa: E402
+
+
+def _read_user_environment(name: str) -> str:
+    """读取当前 Windows 用户级环境变量。"""
+    if os.name != "nt":
+        return ""
+    try:
+        import winreg
+
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as key:
+            value, _ = winreg.QueryValueEx(key, name)
+        return str(value) if value else ""
+    except OSError:
+        return ""
+
+
+def load_user_key(name: str = "DEEPSEEK_API_KEY") -> bool:
+    """确保进程内存在用户级 API Key。"""
+    load_env(str(_PROJECT_ROOT / ".env"))
+    if os.environ.get(name):
+        return True
+    value = _read_user_environment(name)
+    if not value:
+        return False
+    os.environ[name] = value
+    return True
+
+
+def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+    load_env(str(_PROJECT_ROOT / ".env"))
+    if not config.load_models() and not load_user_key():
+        print("未找到模型 API Key。")
+        print("请在 config/xiaohe_models.json、Windows 用户环境变量或 .env 中配置后重试。")
+        return 1
+
+    from scripts.chat_ui import main as chat_main
+
+    chat_main()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

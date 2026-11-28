@@ -1,1 +1,1 @@
-IiIi5ZSx5q2M5oq96LGh5o6l5Y+j77yITXVzaWNQcm92aWRlcu+8ieOAgiIiIgo=
+"""唱歌抽象接口（MusicProvider）。"""

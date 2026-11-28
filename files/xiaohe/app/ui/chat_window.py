@@ -1,1 +1,482 @@
-IiIiYXBwL3VpL2NoYXRfd2luZG93LnB577ya5paH5a2X6IGK5aSp56qX44CCCgrnu4Tku7bmoJHvvIjkuKXmoLzlr7npvZDnlYzpnaLop4TmoLznrKzkuInoioLvvInvvJoKICAgIENoYXRXaW5kb3coUVdpZGdldCwgb2JqZWN0TmFtZT0iY2hhdFdpbmRvdyIpCiAgICDilJzilIAgaGlzdG9yeShRTGlzdFdpZGdldCwgb2JqZWN0TmFtZT0iaGlzdG9yeSIpCiAgICDilIIgICAg4pSU4pSAIFFMaXN0V2lkZ2V0SXRlbSArIHNldEl0ZW1XaWRnZXQKICAgIOKUgiAgICAgICAgIOKUlOKUgCBfQnViYmxlV2lkZ2V0KFFXaWRnZXQpCiAgICDilIIgICAgICAgICAgICAgIOKUlOKUgCBsYWJlbChRTGFiZWwsIG9iamVjdE5hbWU9dXNlckJ1YmJsZS9hc3Npc3RhbnRCdWJibGUvdG9vbFN0YXR1cykKICAgIOKUnOKUgCBzdGF0dXNMYWJlbChRTGFiZWwsIG9iamVjdE5hbWU9InN0YXR1c0xhYmVsIikKICAgIOKUlOKUgCBpbnB1dEFyZWEoQ2hhdElucHV0QXJlYSwgb2JqZWN0TmFtZT0iY2hhdElucHV0QXJlYSIpCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpmcm9tIFB5U2lkZTYuUXRDb3JlIGltcG9ydCBRRXZlbnQsIFFTaXplLCBRdCwgUVRpbWVyLCBTaWduYWwKZnJvbSBQeVNpZGU2LlF0V2lkZ2V0cyBpbXBvcnQgKAogICAgUUhCb3hMYXlvdXQsCiAgICBRTGFiZWwsCiAgICBRTGlzdFdpZGdldCwKICAgIFFMaXN0V2lkZ2V0SXRlbSwKICAgIFFTaXplUG9saWN5LAogICAgUVZCb3hMYXlvdXQsCiAgICBRV2lkZ2V0LAopCgpmcm9tIGFwcC51aSBpbXBvcnQgbWFya2Rvd24sIHRoZW1lCmZyb20gYXBwLnVpLmNoYXRfaW5wdXQgaW1wb3J0IENoYXRJbnB1dEFyZWEKZnJvbSBhcHAudWkuY2hhdF93b3JrZXIgaW1wb3J0IENoYXRXb3JrZXIKZnJvbSBzZXJ2aWNlcy5jaGF0X3NlcnZpY2UgaW1wb3J0IENoYXRTZXJ2aWNlCgojIOWwuuWvuOW4uOmHj++8iOinhOagvOesrOS4gOiKgi/nrKzkuInoioLvvIkKV0lORE9XX1dJRFRIID0gMTEyMApXSU5ET1dfSEVJR0hUID0gNjQwCldJTkRPV19NSU5fV0lEVEggPSA3MjAKV0lORE9XX01JTl9IRUlHSFQgPSA0ODAKVVNFUl9CVUJCTEVfTUlOX1dJRFRIID0gODAgICAgICAgICAgICAgIyDnlKjmiLfmsJTms6HmnIDlsI/lrr0KVVNFUl9CVUJCTEVfTUlOX0hFSUdIVCA9IDMyICAgICAgICAgICAgIyDnlKjmiLfljZXooYzmloflrZfop4bop4nlsYXkuK3pq5jluqYKVVNFUl9URVhUX0xJTkVfSEVJR0hUID0gMTAwICAgICAgICAgICAgIyDnlKjmiLfovpPlhaXkvb/nlKjntKflh5HooYzpq5gKSElTVE9SWV9WSUVXUE9SVF9SSUdIVF9NQVJHSU4gPSA0ICAgICAgIyDmsJTms6Hlrr0gPSDop4blj6Plrr0gLSA0cHgKU1RBVFVTX01JTl9IRUlHSFQgPSAxNiAgICAgICAgICAgICAgICAgIyDnirbmgIHlsI/lrZfmnIDlsI/pq5gKQlVCQkxFX01JTl9IRUlHSFQgPSAyNCAgICAgICAgICAgICAgICAgIyDmma7pgJrmsJTms6HmnIDlsI/pq5gKQlVCQkxFX01BUkdJTl9OT1JNQUwgPSA2ICAgICAgICAgICAgICAgIyDkuIrkuIsgbWFyZ2luIOaZrumAmiA2cHggLyDnirbmgIEgMnB4CkJVQkJMRV9NQVJHSU5fU1RBVFVTID0gMgpCVUJCTEVfU0lERV9NQVJHSU4gPSAyICAgICAgICAgICAgICAgICAjIOW3puWPsyBtYXJnaW4gMnB4ClVTRVJfQlVCQkxFX01BUkdJTl9UT1AgPSA5ClVTRVJfQlVCQkxFX01BUkdJTl9CT1RUT00gPSAzCgoKY2xhc3MgX0J1YmJsZVdpZGdldChRV2lkZ2V0KToKICAgICIiIuWNleadoea2iOaBr+eahOawlOazoeWuueWZqOOAguKAnQoKICAgIGtpbmQ6ICd1c2VyJyB8ICdhc3Npc3RhbnQnIHwgJ3Rvb2wnCiAgICAiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgdGV4dDogc3RyLCBraW5kOiBzdHIgPSAidXNlciIsIGRhcms6IGJvb2wgPSBGYWxzZSwKICAgICAgICAgICAgICAgICBwYXJlbnQ9Tm9uZSk6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhwYXJlbnQpCiAgICAgICAgc2VsZi5raW5kID0ga2luZAogICAgICAgIHNlbGYuX2RhcmsgPSBkYXJrCiAgICAgICAgc2VsZi5fdGV4dCA9IHRleHQKICAgICAgICBzZWxmLl9idWlsZCgpCgogICAgZGVmIF9idWlsZChzZWxmKSAtPiBOb25lOgogICAgICAgIGxheW91dCA9IFFIQm94TGF5b3V0KHNlbGYpCiAgICAgICAgaWYgc2VsZi5raW5kID09ICJ0b29sIjoKICAgICAgICAgICAgbGF5b3V0LnNldENvbnRlbnRzTWFyZ2lucyhCVUJCTEVfU0lERV9NQVJHSU4sIEJVQkJMRV9NQVJHSU5fU1RBVFVTLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEJVQkJMRV9TSURFX01BUkdJTiwgQlVCQkxFX01BUkdJTl9TVEFUVVMpCiAgICAgICAgZWxpZiBzZWxmLmtpbmQgPT0gInVzZXIiOgogICAgICAgICAgICBsYXlvdXQuc2V0Q29udGVudHNNYXJnaW5zKAogICAgICAgICAgICAgICAgQlVCQkxFX1NJREVfTUFSR0lOLAogICAgICAgICAgICAgICAgVVNFUl9CVUJCTEVfTUFSR0lOX1RPUCwKICAgICAgICAgICAgICAgIEJVQkJMRV9TSURFX01BUkdJTiwKICAgICAgICAgICAgICAgIFVTRVJfQlVCQkxFX01BUkdJTl9CT1RUT00sCiAgICAgICAgICAgICkKICAgICAgICBlbHNlOgogICAgICAgICAgICBsYXlvdXQuc2V0Q29udGVudHNNYXJnaW5zKEJVQkJMRV9TSURFX01BUkdJTiwgQlVCQkxFX01BUkdJTl9OT1JNQUwsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQlVCQkxFX1NJREVfTUFSR0lOLCBCVUJCTEVfTUFSR0lOX05PUk1BTCkKICAgICAgICBsYXlvdXQuc2V0U3BhY2luZygwKQoKICAgICAgICBzZWxmLmxhYmVsID0gUUxhYmVsKHNlbGYpCiAgICAgICAgaWYgc2VsZi5raW5kID09ICJ1c2VyIjoKICAgICAgICAgICAgc2VsZi5sYWJlbC5zZXRPYmplY3ROYW1lKCJ1c2VyQnViYmxlIikKICAgICAgICBlbGlmIHNlbGYua2luZCA9PSAiYXNzaXN0YW50IjoKICAgICAgICAgICAgc2VsZi5sYWJlbC5zZXRPYmplY3ROYW1lKCJhc3Npc3RhbnRCdWJibGUiKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHNlbGYubGFiZWwuc2V0T2JqZWN0TmFtZSgidG9vbFN0YXR1cyIpCgogICAgICAgIHNlbGYubGFiZWwuc2V0V29yZFdyYXAoVHJ1ZSkKICAgICAgICBzZWxmLmxhYmVsLnNldFRleHRJbnRlcmFjdGlvbkZsYWdzKFF0LlRleHRTZWxlY3RhYmxlQnlNb3VzZSkKCiAgICAgICAgaWYgc2VsZi5raW5kID09ICJ0b29sIjoKICAgICAgICAgICAgc2VsZi5sYWJlbC5zZXRNaW5pbXVtSGVpZ2h0KFNUQVRVU19NSU5fSEVJR0hUKQogICAgICAgICAgICBzZWxmLmxhYmVsLnNldFRleHRGb3JtYXQoUXQuUGxhaW5UZXh0KQogICAgICAgICAgICBzZWxmLmxhYmVsLnNldFRleHQoc2VsZi5fdGV4dCkKICAgICAgICBlbGlmIHNlbGYua2luZCA9PSAiYXNzaXN0YW50IjoKICAgICAgICAgICAgc2VsZi5sYWJlbC5zZXRNaW5pbXVtSGVpZ2h0KEJVQkJMRV9NSU5fSEVJR0hUKQogICAgICAgICAgICBzZWxmLmxhYmVsLnNldFRleHRGb3JtYXQoUXQuUmljaFRleHQpCiAgICAgICAgICAgIHNlbGYubGFiZWwuc2V0VGV4dChtYXJrZG93bi50b19odG1sKHNlbGYuX3RleHQpKQogICAgICAgIGVsc2U6ICAjIHVzZXIKICAgICAgICAgICAgc2VsZi5sYWJlbC5zZXRNaW5pbXVtSGVpZ2h0KFVTRVJfQlVCQkxFX01JTl9IRUlHSFQpCiAgICAgICAgICAgIHNlbGYubGFiZWwuc2V0VGV4dEZvcm1hdChRdC5SaWNoVGV4dCkKICAgICAgICAgICAgc2VsZi5sYWJlbC5zZXRUZXh0KAogICAgICAgICAgICAgICAgbWFya2Rvd24udG9faHRtbCgKICAgICAgICAgICAgICAgICAgICBzZWxmLl90ZXh0LAogICAgICAgICAgICAgICAgICAgIGxpbmVfaGVpZ2h0PVVTRVJfVEVYVF9MSU5FX0hFSUdIVCwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgICAgICBzZWxmLmxhYmVsLnNldEFsaWdubWVudChRdC5BbGlnbkxlZnQgfCBRdC5BbGlnblZDZW50ZXIpCgogICAgICAgIGlmIHNlbGYua2luZCA9PSAidXNlciI6CiAgICAgICAgICAgIGxheW91dC5hZGRXaWRnZXQoc2VsZi5sYWJlbCkgICMg5Y2g5ruhCiAgICAgICAgZWxpZiBzZWxmLmtpbmQgPT0gImFzc2lzdGFudCI6CiAgICAgICAgICAgICMg5Yqp5omL5rCU5rOh77ya5paH5a2X6Z2g5bem77yM5L2GIGxhYmVsIOmcgOWhq+a7oeawlOazoeWuveW6pu+8jAogICAgICAgICAgICAjIOS9v+mVv+aWh+acrOi3n+maj+W9k+WJjeinhuWPo+WuveW6puaNouihjOOAggogICAgICAgICAgICBzZWxmLmxhYmVsLnNldFNpemVQb2xpY3koCiAgICAgICAgICAgICAgICBRU2l6ZVBvbGljeS5Qb2xpY3kuRXhwYW5kaW5nLAogICAgICAgICAgICAgICAgc2VsZi5sYWJlbC5zaXplUG9saWN5KCkudmVydGljYWxQb2xpY3koKSwKICAgICAgICAgICAgKQogICAgICAgICAgICBsYXlvdXQuYWRkV2lkZ2V0KHNlbGYubGFiZWwsIDEpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgbGF5b3V0LmFkZFdpZGdldChzZWxmLmxhYmVsKQogICAgICAgICAgICBsYXlvdXQuYWRkU3RyZXRjaCgxKQoKICAgICAgICBzZWxmLl9hcHBseV9zdHlsZSgpCgogICAgZGVmIF9hcHBseV9zdHlsZShzZWxmKSAtPiBOb25lOgogICAgICAgIHQgPSB0aGVtZS5nZXRfdGhlbWUoc2VsZi5fZGFyaykKICAgICAgICBpZiBzZWxmLmtpbmQgPT0gInVzZXIiOgogICAgICAgICAgICBzZWxmLmxhYmVsLnNldFN0eWxlU2hlZXQoCiAgICAgICAgICAgICAgICBmIiIiCiAgICAgICAgICAgICAgICBRTGFiZWwjdXNlckJ1YmJsZSB7ewogICAgICAgICAgICAgICAgICAgIGJhY2tncm91bmQ6IHt0Wyd1c2VyX2JnJ119OwogICAgICAgICAgICAgICAgICAgIGNvbG9yOiB7dFsndXNlcl9mZyddfTsKICAgICAgICAgICAgICAgICAgICBib3JkZXItcmFkaXVzOiB7dFsndXNlcl9yYWRpdXMnXX07CiAgICAgICAgICAgICAgICAgICAgcGFkZGluZzoge3RbJ3VzZXJfcGFkZGluZyddfTsKICAgICAgICAgICAgICAgICAgICBmb250LWZhbWlseToge3RoZW1lLkZPTlRfRkFNSUxZfTsKICAgICAgICAgICAgICAgICAgICBmb250LXNpemU6IHt0aGVtZS5CT0RZX0ZPTlRfUFh9cHg7CiAgICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgICAgIiIiCiAgICAgICAgICAgICkKICAgICAgICBlbGlmIHNlbGYua2luZCA9PSAiYXNzaXN0YW50IjoKICAgICAgICAgICAgc2VsZi5sYWJlbC5zZXRTdHlsZVNoZWV0KAogICAgICAgICAgICAgICAgZiIiIgogICAgICAgICAgICAgICAgUUxhYmVsI2Fzc2lzdGFudEJ1YmJsZSB7ewogICAgICAgICAgICAgICAgICAgIGJhY2tncm91bmQ6IHRyYW5zcGFyZW50OwogICAgICAgICAgICAgICAgICAgIGNvbG9yOiB7dFsnYXNzaXN0YW50X2ZnJ119OwogICAgICAgICAgICAgICAgICAgIHBhZGRpbmc6IHt0Wydhc3Npc3RhbnRfcGFkZGluZyddfTsKICAgICAgICAgICAgICAgICAgICBmb250LWZhbWlseToge3RoZW1lLkZPTlRfRkFNSUxZfTsKICAgICAgICAgICAgICAgICAgICBmb250LXNpemU6IHt0aGVtZS5CT0RZX0ZPTlRfUFh9cHg7CiAgICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgICAgIiIiCiAgICAgICAgICAgICkKICAgICAgICBlbHNlOiAgIyB0b29sIHN0YXR1cwogICAgICAgICAgICBzZWxmLmxhYmVsLnNldFN0eWxlU2hlZXQoCiAgICAgICAgICAgICAgICBmIiIiCiAgICAgICAgICAgICAgICBRTGFiZWwjdG9vbFN0YXR1cyB7ewogICAgICAgICAgICAgICAgICAgIGJhY2tncm91bmQ6IHRyYW5zcGFyZW50OwogICAgICAgICAgICAgICAgICAgIGNvbG9yOiB7dFsnc3RhdHVzX3NtYWxsX2ZnJ119OwogICAgICAgICAgICAgICAgICAgIGZvbnQtZmFtaWx5OiB7dGhlbWUuRk9OVF9GQU1JTFl9OwogICAgICAgICAgICAgICAgICAgIGZvbnQtc2l6ZToge3RoZW1lLlNUQVRVU19GT05UX1BYfXB4OwogICAgICAgICAgICAgICAgfX0KICAgICAgICAgICAgICAgICIiIgogICAgICAgICAgICApCgogICAgZGVmIHNldF90ZXh0KHNlbGYsIHRleHQ6IHN0cikgLT4gTm9uZToKICAgICAgICAiIiLmm7TmlrDmsJTms6HmlofmnKzvvIjmtYHlvI/lop7ph4/mm7TmlrDnlKjvvInjgIIiIiIKICAgICAgICBzZWxmLl90ZXh0ID0gdGV4dAogICAgICAgIGlmIHNlbGYua2luZCA9PSAidG9vbCI6CiAgICAgICAgICAgIHNlbGYubGFiZWwuc2V0VGV4dCh0ZXh0KQogICAgICAgIGVsaWYgc2VsZi5raW5kID09ICJ1c2VyIjoKICAgICAgICAgICAgc2VsZi5sYWJlbC5zZXRUZXh0KAogICAgICAgICAgICAgICAgbWFya2Rvd24udG9faHRtbCgKICAgICAgICAgICAgICAgICAgICB0ZXh0LAogICAgICAgICAgICAgICAgICAgIGxpbmVfaGVpZ2h0PVVTRVJfVEVYVF9MSU5FX0hFSUdIVCwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHNlbGYubGFiZWwuc2V0VGV4dChtYXJrZG93bi50b19odG1sKHRleHQpKQoKICAgIGRlZiBjb250ZW50X3dpZHRoKHNlbGYpIC0+IGludDoKICAgICAgICAiIiLov5Tlm57mloflrZfmjpLniYjlrr3luqbvvIjnlKjkuo7orqHnrpfpq5jluqbvvInjgIIiIiIKICAgICAgICBsYWJlbCA9IHNlbGYubGFiZWwKICAgICAgICByZXR1cm4gbGFiZWwuc2l6ZUhpbnQoKS53aWR0aCgpCgogICAgZGVmIGNvbXB1dGVfaGVpZ2h0KHNlbGYsIHdpZHRoOiBpbnQpIC0+IGludDoKICAgICAgICAiIiLmjInlrr3luqborqHnrpfmsJTms6Hpq5jluqYgPSBsYWJlbC5oZWlnaHRGb3JXaWR0aCArIOS4iuS4iyBtYXJnaW7DlzLjgIIiIiIKICAgICAgICBsYWJlbCA9IHNlbGYubGFiZWwKICAgICAgICBpZiBzZWxmLmtpbmQgPT0gInRvb2wiOgogICAgICAgICAgICBtYXJnaW5fdiA9IEJVQkJMRV9NQVJHSU5fU1RBVFVTICogMgogICAgICAgIGVsaWYgc2VsZi5raW5kID09ICJ1c2VyIjoKICAgICAgICAgICAgbWFyZ2luX3YgPSBVU0VSX0JVQkJMRV9NQVJHSU5fVE9QICsgVVNFUl9CVUJCTEVfTUFSR0lOX0JPVFRPTQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIG1hcmdpbl92ID0gQlVCQkxFX01BUkdJTl9OT1JNQUwgKiAyCiAgICAgICAgdGV4dF9oID0gbGFiZWwuaGVpZ2h0Rm9yV2lkdGgod2lkdGgpCiAgICAgICAgcmV0dXJuIHRleHRfaCArIG1hcmdpbl92CgoKY2xhc3MgQ2hhdFdpbmRvdyhRV2lkZ2V0KToKICAgICIiIuiBiuWkqeeql+WPo+S4u+WuueWZqO+8iOWIneWniyAxMTIww5c2NDDvvIzlj6/osIPmlbTlsLrlr7jvvInjgIIiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgc2VydmljZTogQ2hhdFNlcnZpY2UgPSBOb25lLCBkYXJrOiBib29sID0gRmFsc2UsCiAgICAgICAgICAgICAgICAgcGFyZW50PU5vbmUpOgogICAgICAgIHN1cGVyKCkuX19pbml0X18ocGFyZW50KQogICAgICAgIHNlbGYuc2V0T2JqZWN0TmFtZSgiY2hhdFdpbmRvdyIpCiAgICAgICAgc2VsZi5zZXRXaW5kb3dUaXRsZSgi5aW96K++5LyY6YCJLeWwj+S9lSIpCiAgICAgICAgc2VsZi5fZGFyayA9IGRhcmsKICAgICAgICBzZWxmLl9idXN5ID0gRmFsc2UKICAgICAgICBzZWxmLl9zZXJ2aWNlID0gc2VydmljZQogICAgICAgIHNlbGYuX3dvcmtlciA9IE5vbmUKICAgICAgICBzZWxmLl9hY3Rpdml0eV9pdGVtID0gTm9uZQogICAgICAgIHNlbGYuX2Nsb3NlX3doZW5fd29ya2VyX3N0b3BwZWQgPSBGYWxzZQogICAgICAgIHNlbGYuX2xheW91dF90aW1lciA9IFFUaW1lcihzZWxmKQogICAgICAgIHNlbGYuX2xheW91dF90aW1lci5zZXRTaW5nbGVTaG90KFRydWUpCiAgICAgICAgc2VsZi5fbGF5b3V0X3RpbWVyLnRpbWVvdXQuY29ubmVjdChzZWxmLl9yZWxheW91dF9oaXN0b3J5KQogICAgICAgIHNlbGYuX3Njcm9sbF90aW1lciA9IFFUaW1lcihzZWxmKQogICAgICAgIHNlbGYuX3Njcm9sbF90aW1lci5zZXRTaW5nbGVTaG90KFRydWUpCiAgICAgICAgc2VsZi5fc2Nyb2xsX3RpbWVyLnRpbWVvdXQuY29ubmVjdChzZWxmLl9zY3JvbGxfdG9fYm90dG9tKQogICAgICAgIHNlbGYuX3RpdGxlYmFyX3RpbWVyID0gUVRpbWVyKHNlbGYpCiAgICAgICAgc2VsZi5fdGl0bGViYXJfdGltZXIuc2V0U2luZ2xlU2hvdChUcnVlKQogICAgICAgIHNlbGYuX3RpdGxlYmFyX3RpbWVyLnRpbWVvdXQuY29ubmVjdChzZWxmLl9hcHBseV90aXRsZWJhcl90aGVtZSkKICAgICAgICBzZWxmLl9idWlsZF91aSgpCiAgICAgICAgc2VsZi5fYXBwbHlfd2luZG93X3N0eWxlKCkKCiAgICBkZWYgX2J1aWxkX3VpKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5zZXRNaW5pbXVtU2l6ZShXSU5ET1dfTUlOX1dJRFRILCBXSU5ET1dfTUlOX0hFSUdIVCkKICAgICAgICBzZWxmLnJlc2l6ZShXSU5ET1dfV0lEVEgsIFdJTkRPV19IRUlHSFQpCgogICAgICAgIGxheW91dCA9IFFWQm94TGF5b3V0KHNlbGYpCiAgICAgICAgbGF5b3V0LnNldENvbnRlbnRzTWFyZ2lucygwLCAwLCAwLCAwKQogICAgICAgIGxheW91dC5zZXRTcGFjaW5nKDApCgogICAgICAgICMg5raI5oGv5Y6G5Y+yCiAgICAgICAgc2VsZi5oaXN0b3J5ID0gUUxpc3RXaWRnZXQoc2VsZikKICAgICAgICBzZWxmLmhpc3Rvcnkuc2V0T2JqZWN0TmFtZSgiaGlzdG9yeSIpCiAgICAgICAgc2VsZi5oaXN0b3J5LnNldEhvcml6b250YWxTY3JvbGxCYXJQb2xpY3koUXQuU2Nyb2xsQmFyQWx3YXlzT2ZmKQogICAgICAgIHNlbGYuaGlzdG9yeS5zZXRWZXJ0aWNhbFNjcm9sbE1vZGUoUUxpc3RXaWRnZXQuU2Nyb2xsUGVyUGl4ZWwpCiAgICAgICAgc2VsZi5oaXN0b3J5LnNldFNwYWNpbmcoMCkKICAgICAgICBzZWxmLmhpc3Rvcnkudmlld3BvcnQoKS5pbnN0YWxsRXZlbnRGaWx0ZXIoc2VsZikKCiAgICAgICAgIyDnirbmgIHmoIfnrb4KICAgICAgICBzZWxmLnN0YXR1c0xhYmVsID0gUUxhYmVsKHNlbGYpCiAgICAgICAgc2VsZi5zdGF0dXNMYWJlbC5zZXRPYmplY3ROYW1lKCJzdGF0dXNMYWJlbCIpCiAgICAgICAgc2VsZi5zdGF0dXNMYWJlbC5zZXRUZXh0Rm9ybWF0KFF0LlBsYWluVGV4dCkKCiAgICAgICAgIyDovpPlhaXljLoKICAgICAgICBzZWxmLmlucHV0QXJlYSA9IENoYXRJbnB1dEFyZWEoc2VsZiwgZGFyaz1zZWxmLl9kYXJrKQoKICAgICAgICBsYXlvdXQuYWRkV2lkZ2V0KHNlbGYuaGlzdG9yeSwgMSkgICMg5ouJ5Ly4CiAgICAgICAgbGF5b3V0LmFkZFdpZGdldChzZWxmLnN0YXR1c0xhYmVsKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoc2VsZi5pbnB1dEFyZWEpCgogICAgICAgICMg5L+h5Y+3CiAgICAgICAgc2VsZi5pbnB1dEFyZWEuc3VibWl0dGVkLmNvbm5lY3Qoc2VsZi5fb25fc3VibWl0KQogICAgICAgIHNlbGYuaW5wdXRBcmVhLmludGVycnVwdGVkLmNvbm5lY3Qoc2VsZi5fb25faW50ZXJydXB0KQogICAgICAgIHNlbGYuaW5wdXRBcmVhLnBlcm1pc3Npb25fY2hhbmdlZC5jb25uZWN0KHNlbGYuX29uX3Blcm1pc3Npb25fY2hhbmdlZCkKCiAgICAgICAgc2VsZi5fYXBwbHlfc3RhdHVzX3N0eWxlKCkKCiAgICBkZWYgX2FwcGx5X3dpbmRvd19zdHlsZShzZWxmKSAtPiBOb25lOgogICAgICAgIHQgPSB0aGVtZS5nZXRfdGhlbWUoc2VsZi5fZGFyaykKICAgICAgICBzZWxmLnNldFN0eWxlU2hlZXQoCiAgICAgICAgICAgIGYiIiIKICAgICAgICAgICAgUVdpZGdldCNjaGF0V2luZG93IHt7CiAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kOiB7dFsnd2luZG93X2JnJ119OwogICAgICAgICAgICAgICAgZm9udC1mYW1pbHk6IHt0aGVtZS5GT05UX0ZBTUlMWX07CiAgICAgICAgICAgICAgICBmb250LXNpemU6IHt0aGVtZS5CT0RZX0ZPTlRfUFh9cHg7CiAgICAgICAgICAgIH19CiAgICAgICAgICAgIFFMaXN0V2lkZ2V0I2hpc3Rvcnkge3sKICAgICAgICAgICAgICAgIGJhY2tncm91bmQ6IHt0WydoaXN0b3J5X2JnJ119OwogICAgICAgICAgICAgICAgYm9yZGVyOiBub25lOwogICAgICAgICAgICB9fQogICAgICAgICAgICAiIiIKICAgICAgICApCgogICAgZGVmIF9hcHBseV9zdGF0dXNfc3R5bGUoc2VsZikgLT4gTm9uZToKICAgICAgICB0ID0gdGhlbWUuZ2V0X3RoZW1lKHNlbGYuX2RhcmspCiAgICAgICAgc2VsZi5zdGF0dXNMYWJlbC5zZXRTdHlsZVNoZWV0KAogICAgICAgICAgICBmIiIiCiAgICAgICAgICAgIFFMYWJlbCNzdGF0dXNMYWJlbCB7ewogICAgICAgICAgICAgICAgY29sb3I6IHt0WydzdGF0dXNfbGFiZWxfZmcnXX07CiAgICAgICAgICAgICAgICBmb250LWZhbWlseToge3RoZW1lLkZPTlRfRkFNSUxZfTsKICAgICAgICAgICAgICAgIGZvbnQtc2l6ZToge3RoZW1lLlNUQVRVU19MQUJFTF9QWH1weDsKICAgICAgICAgICAgICAgIHBhZGRpbmc6IDJweCA0cHg7CiAgICAgICAgICAgIH19CiAgICAgICAgICAgICIiIgogICAgICAgICkKCiAgICAjIC0tLS0g5rCU5rOh6L+95YqgIC0tLS0KICAgIGRlZiBfYWRkX2J1YmJsZShzZWxmLCB0ZXh0OiBzdHIsIGtpbmQ6IHN0cikgLT4gUUxpc3RXaWRnZXRJdGVtOgogICAgICAgIHdpZGdldCA9IF9CdWJibGVXaWRnZXQodGV4dCwga2luZD1raW5kLCBkYXJrPXNlbGYuX2RhcmspCiAgICAgICAgaXRlbSA9IFFMaXN0V2lkZ2V0SXRlbShzZWxmLmhpc3RvcnkpCiAgICAgICAgIyDorqHnrpflrr3luqbkuI7pq5jluqYKICAgICAgICB3aWR0aCA9IHNlbGYuX2J1YmJsZV93aWR0aCgpCiAgICAgICAgaGVpZ2h0ID0gd2lkZ2V0LmNvbXB1dGVfaGVpZ2h0KHdpZHRoKQogICAgICAgIHdpZGdldC5zZXRGaXhlZFdpZHRoKHdpZHRoKQogICAgICAgIGl0ZW0uc2V0U2l6ZUhpbnQoUVNpemUod2lkdGgsIGhlaWdodCkpCiAgICAgICAgc2VsZi5oaXN0b3J5LnNldEl0ZW1XaWRnZXQoaXRlbSwgd2lkZ2V0KQogICAgICAgIGl0ZW0uc2V0RGF0YShRdC5Vc2VyUm9sZSwgeyJraW5kIjoga2luZCwgIndpZGdldCI6IHdpZGdldH0pCiAgICAgICAgc2VsZi5oaXN0b3J5LnNjcm9sbFRvQm90dG9tKCkKICAgICAgICByZXR1cm4gaXRlbQoKICAgIGRlZiBfb25fcGVybWlzc2lvbl9jaGFuZ2VkKHNlbGYsIGZ1bGxfYWNjZXNzOiBib29sKSAtPiBOb25lOgogICAgICAgICIiIuadg+mZkOS4i+aLieWIh+aNou+8muiBlOWKqCBDaGF0U2VydmljZSDnmoTmnYPpmZDmqKHlvI/jgIIiIiIKICAgICAgICBpZiBzZWxmLl9zZXJ2aWNlIGlzIG5vdCBOb25lOgogICAgICAgICAgICBzZWxmLl9zZXJ2aWNlLnNldF9wZXJtaXNzaW9uX21vZGUoZnVsbF9hY2Nlc3MpCgogICAgZGVmIF9vbl9zdWJtaXQoc2VsZiwgdGV4dDogc3RyKSAtPiBOb25lOgogICAgICAgICIiIuWPkemAgea1geeoi++8iOS4peagvOmhuuW6j++8ie+8mua4heepuuKGkuWKoOeUqOaIt+awlOazoeKGkuWKoOepuuWKqeaJi+awlOazoeKGkuecn+Wunua1geW8j+OAgiIiIgogICAgICAgIGlmIHNlbGYuX3NlcnZpY2UgaXMgTm9uZToKICAgICAgICAgICAgc2VsZi5fYXBwZW5kX3Rvb2xfc3RhdHVzKCLplJnor6/vvJrmnKroo4XphY0gQ2hhdFNlcnZpY2UiKQogICAgICAgICAgICByZXR1cm4KCiAgICAgICAgc2VsZi5pbnB1dEFyZWEuY2xlYXJfaW5wdXQoKQogICAgICAgIHNlbGYuX2FkZF9idWJibGUodGV4dCwga2luZD0idXNlciIpCiAgICAgICAgc2VsZi5fYXNzaXN0YW50X2l0ZW0gPSBzZWxmLl9hZGRfYnViYmxlKCIiLCBraW5kPSJhc3Npc3RhbnQiKQoKICAgICAgICAjIOi/m+WFpeW/meeijOaAgQogICAgICAgIHNlbGYuX3NldF9idXN5KFRydWUpCgogICAgICAgICMg5b2T5YmN5omn6KGM5q2l6aqkCiAgICAgICAgc2VsZi5fYWN0aXZpdHlfaXRlbSA9IHNlbGYuX2FwcGVuZF90b29sX3N0YXR1cygi5q2j5Zyo5YeG5aSH5aSE55CG5Lu75Yqh44CCIikKCiAgICAgICAgIyDlkI7lj7Dnur/nqIvmiafooYznnJ/lrp7mtYHlvI8KICAgICAgICBzZWxmLl9zdHJlYW1fYWNjdW0gPSAiIgogICAgICAgIHNlbGYuX3dvcmtlciA9IENoYXRXb3JrZXIoc2VsZi5fc2VydmljZSwgdGV4dCwgcGFyZW50PXNlbGYpCiAgICAgICAgc2VsZi5fd29ya2VyLmNodW5rLmNvbm5lY3Qoc2VsZi5fb25fY2h1bmspCiAgICAgICAgc2VsZi5fd29ya2VyLmFjdGl2aXR5LmNvbm5lY3Qoc2VsZi5fb25fYWN0aXZpdHkpCiAgICAgICAgc2VsZi5fd29ya2VyLmZpbmlzaGVkX29rLmNvbm5lY3Qoc2VsZi5fb25fZmluaXNoZWQpCiAgICAgICAgc2VsZi5fd29ya2VyLmNhbmNlbGxlZC5jb25uZWN0KHNlbGYuX29uX2NhbmNlbGxlZCkKICAgICAgICBzZWxmLl93b3JrZXIuZmFpbGVkLmNvbm5lY3Qoc2VsZi5fb25fZmFpbGVkKQogICAgICAgIHdvcmtlciA9IHNlbGYuX3dvcmtlcgogICAgICAgIHdvcmtlci5maW5pc2hlZC5jb25uZWN0KAogICAgICAgICAgICBsYW1iZGE6IHNlbGYuX29uX3dvcmtlcl9maW5pc2hlZCh3b3JrZXIpCiAgICAgICAgKQogICAgICAgIHNlbGYuX3dvcmtlci5zdGFydCgpCgogICAgZGVmIF9vbl9jaHVuayhzZWxmLCBjaHVuazogc3RyKSAtPiBOb25lOgogICAgICAgICIiIuWinumHj+abtOaWsOacgOWQjuS4gOadoeWKqeaJi+awlOazoeOAgiIiIgogICAgICAgIHNlbGYuX3N0cmVhbV9hY2N1bSArPSBjaHVuawogICAgICAgIHdpZGdldCA9IHNlbGYuX2Fzc2lzdGFudF9pdGVtLmRhdGEoUXQuVXNlclJvbGUpWyJ3aWRnZXQiXQogICAgICAgIHdpZGdldC5zZXRfdGV4dChzZWxmLl9zdHJlYW1fYWNjdW0pCiAgICAgICAgd2lkdGggPSBzZWxmLl9idWJibGVfd2lkdGgoKQogICAgICAgIGhlaWdodCA9IHdpZGdldC5jb21wdXRlX2hlaWdodCh3aWR0aCkKICAgICAgICB3aWRnZXQuc2V0Rml4ZWRXaWR0aCh3aWR0aCkKICAgICAgICBzZWxmLl9hc3Npc3RhbnRfaXRlbS5zZXRTaXplSGludChRU2l6ZSh3aWR0aCwgaGVpZ2h0KSkKICAgICAgICBzZWxmLmhpc3Rvcnkuc2Nyb2xsVG9Cb3R0b20oKQoKICAgIGRlZiBfb25fYWN0aXZpdHkoc2VsZiwgdGV4dDogc3RyKSAtPiBOb25lOgogICAgICAgICIiIuabtOaWsOW9k+WJjeato+WcqOaJp+ihjOeahOWunumZheatpemqpOOAgiIiIgogICAgICAgIGlmIG5vdCB0ZXh0IG9yIHNlbGYuX2FjdGl2aXR5X2l0ZW0gaXMgTm9uZToKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgZGF0YSA9IHNlbGYuX2FjdGl2aXR5X2l0ZW0uZGF0YShRdC5Vc2VyUm9sZSkKICAgICAgICBpZiBub3QgZGF0YToKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgd2lkZ2V0ID0gZGF0YVsid2lkZ2V0Il0KICAgICAgICBpZiB3aWRnZXQubGFiZWwudGV4dCgpID09IHRleHQ6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIHdpZGdldC5zZXRfdGV4dCh0ZXh0KQogICAgICAgIHdpZHRoID0gc2VsZi5fYnViYmxlX3dpZHRoKCkKICAgICAgICBoZWlnaHQgPSB3aWRnZXQuY29tcHV0ZV9oZWlnaHQod2lkdGgpCiAgICAgICAgd2lkZ2V0LnNldEZpeGVkV2lkdGgod2lkdGgpCiAgICAgICAgc2VsZi5fYWN0aXZpdHlfaXRlbS5zZXRTaXplSGludChRU2l6ZSh3aWR0aCwgaGVpZ2h0KSkKICAgICAgICBzZWxmLmhpc3Rvcnkuc2Nyb2xsVG9Cb3R0b20oKQoKICAgIGRlZiBzaG93RXZlbnQoc2VsZiwgZXZlbnQpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5zaG93RXZlbnQoZXZlbnQpCiAgICAgICAgc2VsZi5fYXBwbHlfdGl0bGViYXJfdGhlbWUoKQogICAgICAgIHNlbGYuX3RpdGxlYmFyX3RpbWVyLnN0YXJ0KDApCgogICAgZGVmIF9hcHBseV90aXRsZWJhcl90aGVtZShzZWxmKSAtPiBOb25lOgogICAgICAgIHRoZW1lLmFwcGx5X25hdGl2ZV90aXRsZWJhcihzZWxmLCBzZWxmLl9kYXJrKQoKICAgIGRlZiByZXNpemVFdmVudChzZWxmLCBldmVudCkgLT4gTm9uZToKICAgICAgICBzdXBlcigpLnJlc2l6ZUV2ZW50KGV2ZW50KQogICAgICAgIHNlbGYuX2xheW91dF90aW1lci5zdGFydCgwKQoKICAgIGRlZiBfcmVsYXlvdXRfaGlzdG9yeShzZWxmKSAtPiBOb25lOgogICAgICAgICIiIueql+WPo+aIluinhuWPo+WwuuWvuOWPmOWMluWQjumHjeaOkuW3suaciea2iOaBr+OAgiIiIgogICAgICAgIHdpZHRoID0gc2VsZi5fYnViYmxlX3dpZHRoKCkKICAgICAgICBzY3JvbGwgPSBzZWxmLmhpc3RvcnkudmVydGljYWxTY3JvbGxCYXIoKQogICAgICAgIGF0X2JvdHRvbSA9IHNjcm9sbC52YWx1ZSgpID49IHNjcm9sbC5tYXhpbXVtKCkgLSAyCiAgICAgICAgZm9yIGluZGV4IGluIHJhbmdlKHNlbGYuaGlzdG9yeS5jb3VudCgpKToKICAgICAgICAgICAgaXRlbSA9IHNlbGYuaGlzdG9yeS5pdGVtKGluZGV4KQogICAgICAgICAgICBkYXRhID0gaXRlbS5kYXRhKFF0LlVzZXJSb2xlKQogICAgICAgICAgICBpZiBub3QgZGF0YToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHdpZGdldCA9IGRhdGFbIndpZGdldCJdCiAgICAgICAgICAgIGhlaWdodCA9IHdpZGdldC5jb21wdXRlX2hlaWdodCh3aWR0aCkKICAgICAgICAgICAgd2lkZ2V0LnNldEZpeGVkV2lkdGgod2lkdGgpCiAgICAgICAgICAgIGl0ZW0uc2V0U2l6ZUhpbnQoUVNpemUod2lkdGgsIGhlaWdodCkpCiAgICAgICAgaWYgYXRfYm90dG9tOgogICAgICAgICAgICBzZWxmLl9zY3JvbGxfdGltZXIuc3RhcnQoMCkKCiAgICBkZWYgX3Njcm9sbF90b19ib3R0b20oc2VsZikgLT4gTm9uZToKICAgICAgICBzZWxmLmhpc3Rvcnkuc2Nyb2xsVG9Cb3R0b20oKQoKICAgIGRlZiBjbG9zZUV2ZW50KHNlbGYsIGV2ZW50KSAtPiBOb25lOgogICAgICAgIHdvcmtlciA9IHNlbGYuX3dvcmtlcgogICAgICAgIGlmIHdvcmtlciBpcyBub3QgTm9uZSBhbmQgbm90IHdvcmtlci5pc0ZpbmlzaGVkKCk6CiAgICAgICAgICAgIHNlbGYuX2Nsb3NlX3doZW5fd29ya2VyX3N0b3BwZWQgPSBUcnVlCiAgICAgICAgICAgIHdvcmtlci5yZXF1ZXN0SW50ZXJydXB0aW9uKCkKICAgICAgICAgICAgc2VsZi5pbnB1dEFyZWEuc2V0X3N0b3BwaW5nKCkKICAgICAgICAgICAgc2VsZi5zdGF0dXNMYWJlbC5zZXRUZXh0KCLmraPlnKjlgZzmraLlubbpgIDlh7rigKYiKQogICAgICAgICAgICBldmVudC5pZ25vcmUoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICBzZWxmLl9jbG9zZV93aGVuX3dvcmtlcl9zdG9wcGVkID0gRmFsc2UKICAgICAgICBzZWxmLl9sYXlvdXRfdGltZXIuc3RvcCgpCiAgICAgICAgc2VsZi5fc2Nyb2xsX3RpbWVyLnN0b3AoKQogICAgICAgIHNlbGYuX3RpdGxlYmFyX3RpbWVyLnN0b3AoKQogICAgICAgIHN1cGVyKCkuY2xvc2VFdmVudChldmVudCkKCiAgICBkZWYgZXZlbnRGaWx0ZXIoc2VsZiwgd2F0Y2hlZCwgZXZlbnQpIC0+IGJvb2w6CiAgICAgICAgaWYgKAogICAgICAgICAgICB3YXRjaGVkIGlzIHNlbGYuaGlzdG9yeS52aWV3cG9ydCgpCiAgICAgICAgICAgIGFuZCBldmVudC50eXBlKCkgPT0gUUV2ZW50LlR5cGUuUmVzaXplCiAgICAgICAgKToKICAgICAgICAgICAgc2VsZi5fbGF5b3V0X3RpbWVyLnN0YXJ0KDApCiAgICAgICAgcmV0dXJuIHN1cGVyKCkuZXZlbnRGaWx0ZXIod2F0Y2hlZCwgZXZlbnQpCgogICAgZGVmIF9idWJibGVfd2lkdGgoc2VsZikgLT4gaW50OgogICAgICAgIHZpZXdwb3J0X3cgPSBzZWxmLmhpc3Rvcnkudmlld3BvcnQoKS53aWR0aCgpCiAgICAgICAgaWYgdmlld3BvcnRfdyA8PSAwOgogICAgICAgICAgICB2aWV3cG9ydF93ID0gc2VsZi53aWR0aCgpCiAgICAgICAgcmV0dXJuIG1heCgKICAgICAgICAgICAgVVNFUl9CVUJCTEVfTUlOX1dJRFRILAogICAgICAgICAgICB2aWV3cG9ydF93IC0gSElTVE9SWV9WSUVXUE9SVF9SSUdIVF9NQVJHSU4sCiAgICAgICAgKQoKICAgIGRlZiBfb25fZmluaXNoZWQoc2VsZikgLT4gTm9uZToKICAgICAgICBzZWxmLl9yZW1vdmVfdG9vbF9zdGF0dXNlcygpCgogICAgZGVmIF9vbl9mYWlsZWQoc2VsZiwgZXJyOiBzdHIpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5fcmVtb3ZlX3Rvb2xfc3RhdHVzZXMoKQogICAgICAgIHNlbGYuX2FwcGVuZF90b29sX3N0YXR1cyhmIuWHuumUme+8mntlcnJ9IikKCiAgICBkZWYgX29uX2NhbmNlbGxlZChzZWxmKSAtPiBOb25lOgogICAgICAgICIiIuWQjuWPsOW3suehruiupOWPlua2iOWQjuWGjeWxleekuuWBnOatoue7k+aenOOAgiIiIgogICAgICAgIHNlbGYuX3JlbW92ZV90b29sX3N0YXR1c2VzKCkKICAgICAgICBzZWxmLl9hcHBlbmRfdG9vbF9zdGF0dXMoIuW3suWBnOatoueUn+aIkOOAgiIpCgogICAgZGVmIF9vbl9pbnRlcnJ1cHQoc2VsZikgLT4gTm9uZToKICAgICAgICAiIiLor7fmsYLkuK3mlq3vvIzkvYbnrYnnur/nqIvnnJ/mraPpgIDlh7rlkI7miY3lhYHorrjkuIvkuIDova7jgIIiIiIKICAgICAgICB3b3JrZXIgPSBzZWxmLl93b3JrZXIKICAgICAgICBpZiB3b3JrZXIgaXMgbm90IE5vbmUgYW5kIHdvcmtlci5pc1J1bm5pbmcoKToKICAgICAgICAgICAgd29ya2VyLnJlcXVlc3RJbnRlcnJ1cHRpb24oKQogICAgICAgICAgICBzZWxmLmlucHV0QXJlYS5zZXRfc3RvcHBpbmcoKQogICAgICAgICAgICBzZWxmLnN0YXR1c0xhYmVsLnNldFRleHQoIuato+WcqOWBnOatouKApiIpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIHNlbGYuX3NldF9idXN5KEZhbHNlKQoKICAgIGRlZiBfb25fd29ya2VyX2ZpbmlzaGVkKHNlbGYsIHdvcmtlcjogQ2hhdFdvcmtlcikgLT4gTm9uZToKICAgICAgICAiIiJRVGhyZWFkIOmAgOWHuuWQjuaBouWkjei+k+WFpeW5tumHiuaUviBXb3JrZXLjgIIiIiIKICAgICAgICBpZiB3b3JrZXIgaXMgbm90IHNlbGYuX3dvcmtlcjoKICAgICAgICAgICAgd29ya2VyLmRlbGV0ZUxhdGVyKCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgc2hvdWxkX2Nsb3NlID0gc2VsZi5fY2xvc2Vfd2hlbl93b3JrZXJfc3RvcHBlZAogICAgICAgIHNlbGYuX2Nsb3NlX3doZW5fd29ya2VyX3N0b3BwZWQgPSBGYWxzZQogICAgICAgIHNlbGYuX3dvcmtlciA9IE5vbmUKICAgICAgICBzZWxmLl9zZXRfYnVzeShGYWxzZSkKICAgICAgICB3b3JrZXIuZGVsZXRlTGF0ZXIoKQogICAgICAgIGlmIHNlbGYuaXNBY3RpdmVXaW5kb3coKToKICAgICAgICAgICAgc2VsZi5pbnB1dEFyZWEuZm9jdXNfaW5wdXQoKQogICAgICAgIGlmIHNob3VsZF9jbG9zZToKICAgICAgICAgICAgc2VsZi5jbG9zZSgpCgogICAgZGVmIF9zZXRfYnVzeShzZWxmLCBidXN5OiBib29sKSAtPiBOb25lOgogICAgICAgIHNlbGYuX2J1c3kgPSBidXN5CiAgICAgICAgc2VsZi5pbnB1dEFyZWEuc2V0X2J1c3koYnVzeSkKICAgICAgICBzZWxmLnN0YXR1c0xhYmVsLnNldFRleHQoIuWwj+S9leato+WcqOi+k+WFpeKApiIgaWYgYnVzeSBlbHNlICIiKQoKICAgIGRlZiBfYXBwZW5kX3Rvb2xfc3RhdHVzKHNlbGYsIHRleHQ6IHN0cikgLT4gUUxpc3RXaWRnZXRJdGVtOgogICAgICAgIHJldHVybiBzZWxmLl9hZGRfYnViYmxlKHRleHQsIGtpbmQ9InRvb2wiKQoKICAgIGRlZiBfcmVtb3ZlX3Rvb2xfc3RhdHVzZXMoc2VsZikgLT4gTm9uZToKICAgICAgICAiIiLlm57lpI3lrozmiJDliY3muIXpmaTmnKvlsL7nmoTnirbmgIHlsI/lrZfjgIIiIiIKICAgICAgICBmb3IgaWR4IGluIHJhbmdlKHNlbGYuaGlzdG9yeS5jb3VudCgpIC0gMSwgLTEsIC0xKToKICAgICAgICAgICAgaXRlbSA9IHNlbGYuaGlzdG9yeS5pdGVtKGlkeCkKICAgICAgICAgICAgZGF0YSA9IGl0ZW0uZGF0YShRdC5Vc2VyUm9sZSkKICAgICAgICAgICAgaWYgZGF0YSBhbmQgZGF0YS5nZXQoImtpbmQiKSA9PSAidG9vbCI6CiAgICAgICAgICAgICAgICBzZWxmLmhpc3RvcnkudGFrZUl0ZW0oaWR4KQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICBzZWxmLl9hY3Rpdml0eV9pdGVtID0gTm9uZQo=
+"""app/ui/chat_window.py：文字聊天窗。
+
+组件树（严格对齐界面规格第三节）：
+    ChatWindow(QWidget, objectName="chatWindow")
+    ├─ history(QListWidget, objectName="history")
+    │    └─ QListWidgetItem + setItemWidget
+    │         └─ _BubbleWidget(QWidget)
+    │              └─ label(QLabel, objectName=userBubble/assistantBubble/toolStatus)
+    ├─ statusLabel(QLabel, objectName="statusLabel")
+    └─ inputArea(ChatInputArea, objectName="chatInputArea")
+"""
+from __future__ import annotations
+
+from PySide6.QtCore import QEvent, QSize, Qt, QTimer, Signal
+from PySide6.QtWidgets import (
+    QHBoxLayout,
+    QLabel,
+    QListWidget,
+    QListWidgetItem,
+    QSizePolicy,
+    QVBoxLayout,
+    QWidget,
+)
+
+from app.ui import markdown, theme
+from app.ui.chat_input import ChatInputArea
+from app.ui.chat_worker import ChatWorker
+from services.chat_service import ChatService
+
+# 尺寸常量（规格第一节/第三节）
+WINDOW_WIDTH = 1120
+WINDOW_HEIGHT = 640
+WINDOW_MIN_WIDTH = 720
+WINDOW_MIN_HEIGHT = 480
+USER_BUBBLE_MIN_WIDTH = 80             # 用户气泡最小宽
+USER_BUBBLE_MIN_HEIGHT = 32            # 用户单行文字视觉居中高度
+USER_TEXT_LINE_HEIGHT = 100            # 用户输入使用紧凑行高
+HISTORY_VIEWPORT_RIGHT_MARGIN = 4      # 气泡宽 = 视口宽 - 4px
+STATUS_MIN_HEIGHT = 16                 # 状态小字最小高
+BUBBLE_MIN_HEIGHT = 24                 # 普通气泡最小高
+BUBBLE_MARGIN_NORMAL = 6               # 上下 margin 普通 6px / 状态 2px
+BUBBLE_MARGIN_STATUS = 2
+BUBBLE_SIDE_MARGIN = 2                 # 左右 margin 2px
+USER_BUBBLE_MARGIN_TOP = 9
+USER_BUBBLE_MARGIN_BOTTOM = 3
+
+
+class _BubbleWidget(QWidget):
+    """单条消息的气泡容器。”
+
+    kind: 'user' | 'assistant' | 'tool'
+    """
+
+    def __init__(self, text: str, kind: str = "user", dark: bool = False,
+                 parent=None):
+        super().__init__(parent)
+        self.kind = kind
+        self._dark = dark
+        self._text = text
+        self._build()
+
+    def _build(self) -> None:
+        layout = QHBoxLayout(self)
+        if self.kind == "tool":
+            layout.setContentsMargins(BUBBLE_SIDE_MARGIN, BUBBLE_MARGIN_STATUS,
+                                      BUBBLE_SIDE_MARGIN, BUBBLE_MARGIN_STATUS)
+        elif self.kind == "user":
+            layout.setContentsMargins(
+                BUBBLE_SIDE_MARGIN,
+                USER_BUBBLE_MARGIN_TOP,
+                BUBBLE_SIDE_MARGIN,
+                USER_BUBBLE_MARGIN_BOTTOM,
+            )
+        else:
+            layout.setContentsMargins(BUBBLE_SIDE_MARGIN, BUBBLE_MARGIN_NORMAL,
+                                      BUBBLE_SIDE_MARGIN, BUBBLE_MARGIN_NORMAL)
+        layout.setSpacing(0)
+
+        self.label = QLabel(self)
+        if self.kind == "user":
+            self.label.setObjectName("userBubble")
+        elif self.kind == "assistant":
+            self.label.setObjectName("assistantBubble")
+        else:
+            self.label.setObjectName("toolStatus")
+
+        self.label.setWordWrap(True)
+        self.label.setTextInteractionFlags(Qt.TextSelectableByMouse)
+
+        if self.kind == "tool":
+            self.label.setMinimumHeight(STATUS_MIN_HEIGHT)
+            self.label.setTextFormat(Qt.PlainText)
+            self.label.setText(self._text)
+        elif self.kind == "assistant":
+            self.label.setMinimumHeight(BUBBLE_MIN_HEIGHT)
+            self.label.setTextFormat(Qt.RichText)
+            self.label.setText(markdown.to_html(self._text))
+        else:  # user
+            self.label.setMinimumHeight(USER_BUBBLE_MIN_HEIGHT)
+            self.label.setTextFormat(Qt.RichText)
+            self.label.setText(
+                markdown.to_html(
+                    self._text,
+                    line_height=USER_TEXT_LINE_HEIGHT,
+                )
+            )
+            self.label.setAlignment(Qt.AlignLeft | Qt.AlignVCenter)
+
+        if self.kind == "user":
+            layout.addWidget(self.label)  # 占满
+        elif self.kind == "assistant":
+            # 助手气泡：文字靠左，但 label 需填满气泡宽度，
+            # 使长文本跟随当前视口宽度换行。
+            self.label.setSizePolicy(
+                QSizePolicy.Policy.Expanding,
+                self.label.sizePolicy().verticalPolicy(),
+            )
+            layout.addWidget(self.label, 1)
+        else:
+            layout.addWidget(self.label)
+            layout.addStretch(1)
+
+        self._apply_style()
+
+    def _apply_style(self) -> None:
+        t = theme.get_theme(self._dark)
+        if self.kind == "user":
+            self.label.setStyleSheet(
+                f"""
+                QLabel#userBubble {{
+                    background: {t['user_bg']};
+                    color: {t['user_fg']};
+                    border-radius: {t['user_radius']};
+                    padding: {t['user_padding']};
+                    font-family: {theme.FONT_FAMILY};
+                    font-size: {theme.BODY_FONT_PX}px;
+                }}
+                """
+            )
+        elif self.kind == "assistant":
+            self.label.setStyleSheet(
+                f"""
+                QLabel#assistantBubble {{
+                    background: transparent;
+                    color: {t['assistant_fg']};
+                    padding: {t['assistant_padding']};
+                    font-family: {theme.FONT_FAMILY};
+                    font-size: {theme.BODY_FONT_PX}px;
+                }}
+                """
+            )
+        else:  # tool status
+            self.label.setStyleSheet(
+                f"""
+                QLabel#toolStatus {{
+                    background: transparent;
+                    color: {t['status_small_fg']};
+                    font-family: {theme.FONT_FAMILY};
+                    font-size: {theme.STATUS_FONT_PX}px;
+                }}
+                """
+            )
+
+    def set_text(self, text: str) -> None:
+        """更新气泡文本（流式增量更新用）。"""
+        self._text = text
+        if self.kind == "tool":
+            self.label.setText(text)
+        elif self.kind == "user":
+            self.label.setText(
+                markdown.to_html(
+                    text,
+                    line_height=USER_TEXT_LINE_HEIGHT,
+                )
+            )
+        else:
+            self.label.setText(markdown.to_html(text))
+
+    def content_width(self) -> int:
+        """返回文字排版宽度（用于计算高度）。"""
+        label = self.label
+        return label.sizeHint().width()
+
+    def compute_height(self, width: int) -> int:
+        """按宽度计算气泡高度 = label.heightForWidth + 上下 margin×2。"""
+        label = self.label
+        if self.kind == "tool":
+            margin_v = BUBBLE_MARGIN_STATUS * 2
+        elif self.kind == "user":
+            margin_v = USER_BUBBLE_MARGIN_TOP + USER_BUBBLE_MARGIN_BOTTOM
+        else:
+            margin_v = BUBBLE_MARGIN_NORMAL * 2
+        text_h = label.heightForWidth(width)
+        return text_h + margin_v
+
+
+class ChatWindow(QWidget):
+    """聊天窗口主容器（初始 1120×640，可调整尺寸）。"""
+
+    def __init__(self, service: ChatService = None, dark: bool = False,
+                 parent=None):
+        super().__init__(parent)
+        self.setObjectName("chatWindow")
+        self.setWindowTitle("好课优选-小何")
+        self._dark = dark
+        self._busy = False
+        self._service = service
+        self._worker = None
+        self._activity_item = None
+        self._close_when_worker_stopped = False
+        self._layout_timer = QTimer(self)
+        self._layout_timer.setSingleShot(True)
+        self._layout_timer.timeout.connect(self._relayout_history)
+        self._scroll_timer = QTimer(self)
+        self._scroll_timer.setSingleShot(True)
+        self._scroll_timer.timeout.connect(self._scroll_to_bottom)
+        self._titlebar_timer = QTimer(self)
+        self._titlebar_timer.setSingleShot(True)
+        self._titlebar_timer.timeout.connect(self._apply_titlebar_theme)
+        self._build_ui()
+        self._apply_window_style()
+
+    def _build_ui(self) -> None:
+        self.setMinimumSize(WINDOW_MIN_WIDTH, WINDOW_MIN_HEIGHT)
+        self.resize(WINDOW_WIDTH, WINDOW_HEIGHT)
+
+        layout = QVBoxLayout(self)
+        layout.setContentsMargins(0, 0, 0, 0)
+        layout.setSpacing(0)
+
+        # 消息历史
+        self.history = QListWidget(self)
+        self.history.setObjectName("history")
+        self.history.setHorizontalScrollBarPolicy(Qt.ScrollBarAlwaysOff)
+        self.history.setVerticalScrollMode(QListWidget.ScrollPerPixel)
+        self.history.setSpacing(0)
+        self.history.viewport().installEventFilter(self)
+
+        # 状态标签
+        self.statusLabel = QLabel(self)
+        self.statusLabel.setObjectName("statusLabel")
+        self.statusLabel.setTextFormat(Qt.PlainText)
+
+        # 输入区
+        self.inputArea = ChatInputArea(self, dark=self._dark)
+
+        layout.addWidget(self.history, 1)  # 拉伸
+        layout.addWidget(self.statusLabel)
+        layout.addWidget(self.inputArea)
+
+        # 信号
+        self.inputArea.submitted.connect(self._on_submit)
+        self.inputArea.interrupted.connect(self._on_interrupt)
+        self.inputArea.permission_changed.connect(self._on_permission_changed)
+
+        self._apply_status_style()
+
+    def _apply_window_style(self) -> None:
+        t = theme.get_theme(self._dark)
+        self.setStyleSheet(
+            f"""
+            QWidget#chatWindow {{
+                background: {t['window_bg']};
+                font-family: {theme.FONT_FAMILY};
+                font-size: {theme.BODY_FONT_PX}px;
+            }}
+            QListWidget#history {{
+                background: {t['history_bg']};
+                border: none;
+            }}
+            """
+        )
+
+    def _apply_status_style(self) -> None:
+        t = theme.get_theme(self._dark)
+        self.statusLabel.setStyleSheet(
+            f"""
+            QLabel#statusLabel {{
+                color: {t['status_label_fg']};
+                font-family: {theme.FONT_FAMILY};
+                font-size: {theme.STATUS_LABEL_PX}px;
+                padding: 2px 4px;
+            }}
+            """
+        )
+
+    # ---- 气泡追加 ----
+    def _add_bubble(self, text: str, kind: str) -> QListWidgetItem:
+        widget = _BubbleWidget(text, kind=kind, dark=self._dark)
+        item = QListWidgetItem(self.history)
+        # 计算宽度与高度
+        width = self._bubble_width()
+        height = widget.compute_height(width)
+        widget.setFixedWidth(width)
+        item.setSizeHint(QSize(width, height))
+        self.history.setItemWidget(item, widget)
+        item.setData(Qt.UserRole, {"kind": kind, "widget": widget})
+        self.history.scrollToBottom()
+        return item
+
+    def _on_permission_changed(self, full_access: bool) -> None:
+        """权限下拉切换：联动 ChatService 的权限模式。"""
+        if self._service is not None:
+            self._service.set_permission_mode(full_access)
+
+    def _on_submit(self, text: str) -> None:
+        """发送流程（严格顺序）：清空→加用户气泡→加空助手气泡→真实流式。"""
+        if self._service is None:
+            self._append_tool_status("错误：未装配 ChatService")
+            return
+
+        self.inputArea.clear_input()
+        self._add_bubble(text, kind="user")
+        self._assistant_item = self._add_bubble("", kind="assistant")
+
+        # 进入忙碌态
+        self._set_busy(True)
+
+        # 当前执行步骤
+        self._activity_item = self._append_tool_status("正在准备处理任务。")
+
+        # 后台线程执行真实流式
+        self._stream_accum = ""
+        self._worker = ChatWorker(self._service, text, parent=self)
+        self._worker.chunk.connect(self._on_chunk)
+        self._worker.activity.connect(self._on_activity)
+        self._worker.finished_ok.connect(self._on_finished)
+        self._worker.cancelled.connect(self._on_cancelled)
+        self._worker.failed.connect(self._on_failed)
+        worker = self._worker
+        worker.finished.connect(
+            lambda: self._on_worker_finished(worker)
+        )
+        self._worker.start()
+
+    def _on_chunk(self, chunk: str) -> None:
+        """增量更新最后一条助手气泡。"""
+        self._stream_accum += chunk
+        widget = self._assistant_item.data(Qt.UserRole)["widget"]
+        widget.set_text(self._stream_accum)
+        width = self._bubble_width()
+        height = widget.compute_height(width)
+        widget.setFixedWidth(width)
+        self._assistant_item.setSizeHint(QSize(width, height))
+        self.history.scrollToBottom()
+
+    def _on_activity(self, text: str) -> None:
+        """更新当前正在执行的实际步骤。"""
+        if not text or self._activity_item is None:
+            return
+        data = self._activity_item.data(Qt.UserRole)
+        if not data:
+            return
+        widget = data["widget"]
+        if widget.label.text() == text:
+            return
+        widget.set_text(text)
+        width = self._bubble_width()
+        height = widget.compute_height(width)
+        widget.setFixedWidth(width)
+        self._activity_item.setSizeHint(QSize(width, height))
+        self.history.scrollToBottom()
+
+    def showEvent(self, event) -> None:
+        super().showEvent(event)
+        self._apply_titlebar_theme()
+        self._titlebar_timer.start(0)
+
+    def _apply_titlebar_theme(self) -> None:
+        theme.apply_native_titlebar(self, self._dark)
+
+    def resizeEvent(self, event) -> None:
+        super().resizeEvent(event)
+        self._layout_timer.start(0)
+
+    def _relayout_history(self) -> None:
+        """窗口或视口尺寸变化后重排已有消息。"""
+        width = self._bubble_width()
+        scroll = self.history.verticalScrollBar()
+        at_bottom = scroll.value() >= scroll.maximum() - 2
+        for index in range(self.history.count()):
+            item = self.history.item(index)
+            data = item.data(Qt.UserRole)
+            if not data:
+                continue
+            widget = data["widget"]
+            height = widget.compute_height(width)
+            widget.setFixedWidth(width)
+            item.setSizeHint(QSize(width, height))
+        if at_bottom:
+            self._scroll_timer.start(0)
+
+    def _scroll_to_bottom(self) -> None:
+        self.history.scrollToBottom()
+
+    def closeEvent(self, event) -> None:
+        worker = self._worker
+        if worker is not None and not worker.isFinished():
+            self._close_when_worker_stopped = True
+            worker.requestInterruption()
+            self.inputArea.set_stopping()
+            self.statusLabel.setText("正在停止并退出…")
+            event.ignore()
+            return
+        self._close_when_worker_stopped = False
+        self._layout_timer.stop()
+        self._scroll_timer.stop()
+        self._titlebar_timer.stop()
+        super().closeEvent(event)
+
+    def eventFilter(self, watched, event) -> bool:
+        if (
+            watched is self.history.viewport()
+            and event.type() == QEvent.Type.Resize
+        ):
+            self._layout_timer.start(0)
+        return super().eventFilter(watched, event)
+
+    def _bubble_width(self) -> int:
+        viewport_w = self.history.viewport().width()
+        if viewport_w <= 0:
+            viewport_w = self.width()
+        return max(
+            USER_BUBBLE_MIN_WIDTH,
+            viewport_w - HISTORY_VIEWPORT_RIGHT_MARGIN,
+        )
+
+    def _on_finished(self) -> None:
+        self._remove_tool_statuses()
+
+    def _on_failed(self, err: str) -> None:
+        self._remove_tool_statuses()
+        self._append_tool_status(f"出错：{err}")
+
+    def _on_cancelled(self) -> None:
+        """后台已确认取消后再展示停止结果。"""
+        self._remove_tool_statuses()
+        self._append_tool_status("已停止生成。")
+
+    def _on_interrupt(self) -> None:
+        """请求中断，但等线程真正退出后才允许下一轮。"""
+        worker = self._worker
+        if worker is not None and worker.isRunning():
+            worker.requestInterruption()
+            self.inputArea.set_stopping()
+            self.statusLabel.setText("正在停止…")
+            return
+        self._set_busy(False)
+
+    def _on_worker_finished(self, worker: ChatWorker) -> None:
+        """QThread 退出后恢复输入并释放 Worker。"""
+        if worker is not self._worker:
+            worker.deleteLater()
+            return
+        should_close = self._close_when_worker_stopped
+        self._close_when_worker_stopped = False
+        self._worker = None
+        self._set_busy(False)
+        worker.deleteLater()
+        if self.isActiveWindow():
+            self.inputArea.focus_input()
+        if should_close:
+            self.close()
+
+    def _set_busy(self, busy: bool) -> None:
+        self._busy = busy
+        self.inputArea.set_busy(busy)
+        self.statusLabel.setText("小何正在输入…" if busy else "")
+
+    def _append_tool_status(self, text: str) -> QListWidgetItem:
+        return self._add_bubble(text, kind="tool")
+
+    def _remove_tool_statuses(self) -> None:
+        """回复完成前清除末尾的状态小字。"""
+        for idx in range(self.history.count() - 1, -1, -1):
+            item = self.history.item(idx)
+            data = item.data(Qt.UserRole)
+            if data and data.get("kind") == "tool":
+                self.history.takeItem(idx)
+            else:
+                break
+        self._activity_item = None

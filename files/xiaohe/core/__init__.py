@@ -1,1 +1,1 @@
-IiIi5Z+656GA6K6+5pa95bGC77ya6YWN572uIC8g546v5aKDIC8g5LqL5Lu25oC757q/IC8g5pel5b+XIC8g5a+G6ZKl44CCIiIiCg==
+"""基础设施层：配置 / 环境 / 事件总线 / 日志 / 密钥。"""

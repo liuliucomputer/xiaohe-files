@@ -1,1 +1,62 @@
-IiIiYXBwLnVpLmNoYXRfaW5wdXQg55qE5Y2V5YWD5rWL6K+V77yI5Zue6L2m5Y+R6YCBIC8gU2hpZnQrRW50ZXIg5o2i6KGM77yJ44CCIiIiCmltcG9ydCBvcwppbXBvcnQgdW5pdHRlc3QKCm9zLmVudmlyb24uc2V0ZGVmYXVsdCgiUVRfUVBBX1BMQVRGT1JNIiwgIm9mZnNjcmVlbiIpCgpmcm9tIFB5U2lkZTYuUXRDb3JlIGltcG9ydCBRdCwgUUV2ZW50ICAjIG5vcWE6IEU0MDIKZnJvbSBQeVNpZGU2LlF0R3VpIGltcG9ydCBRS2V5RXZlbnQgICMgbm9xYTogRTQwMgpmcm9tIFB5U2lkZTYuUXRXaWRnZXRzIGltcG9ydCBRQXBwbGljYXRpb24gICMgbm9xYTogRTQwMgoKZnJvbSBhcHAudWkuY2hhdF9pbnB1dCBpbXBvcnQgQ2hhdElucHV0QXJlYSAgIyBub3FhOiBFNDAyCgpfYXBwID0gTm9uZQoKCmRlZiBfZ2V0X2FwcCgpOgogICAgZ2xvYmFsIF9hcHAKICAgIGlmIF9hcHAgaXMgTm9uZToKICAgICAgICBfYXBwID0gUUFwcGxpY2F0aW9uLmluc3RhbmNlKCkgb3IgUUFwcGxpY2F0aW9uKFtdKQogICAgcmV0dXJuIF9hcHAKCgpkZWYgX2tleV9ldmVudChrZXksIG1vZGlmaWVycz1RdC5Ob01vZGlmaWVyKToKICAgIHJldHVybiBRS2V5RXZlbnQoUUV2ZW50LlR5cGUuS2V5UHJlc3MsIGtleSwgbW9kaWZpZXJzKQoKCmNsYXNzIFRlc3RDaGF0SW5wdXRBcmVhKHVuaXR0ZXN0LlRlc3RDYXNlKToKICAgIGRlZiBzZXRVcChzZWxmKToKICAgICAgICBfZ2V0X2FwcCgpCiAgICAgICAgc2VsZi5hcmVhID0gQ2hhdElucHV0QXJlYSgpCiAgICAgICAgc2VsZi5zdWJtaXR0ZWQgPSBbXQogICAgICAgIHNlbGYuYXJlYS5zdWJtaXR0ZWQuY29ubmVjdChsYW1iZGEgdDogc2VsZi5zdWJtaXR0ZWQuYXBwZW5kKHQpKQoKICAgIGRlZiB0ZXN0X2VudGVyX3N1Ym1pdHNfdGV4dChzZWxmKToKICAgICAgICBzZWxmLmFyZWEuaW5wdXQuc2V0UGxhaW5UZXh0KCLkvaDlpb0iKQogICAgICAgIGV2ZW50ID0gX2tleV9ldmVudChRdC5LZXlfUmV0dXJuKQogICAgICAgICMg5LqL5Lu26L+H5ruk5Zmo5Lya5oum5oiq5bm25o+Q5LqkCiAgICAgICAgaGFuZGxlZCA9IHNlbGYuYXJlYS5ldmVudEZpbHRlcihzZWxmLmFyZWEuaW5wdXQsIGV2ZW50KQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShoYW5kbGVkKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5zdWJtaXR0ZWQsIFsi5L2g5aW9Il0pCgogICAgZGVmIHRlc3Rfc2hpZnRfZW50ZXJfZG9lc19ub3Rfc3VibWl0KHNlbGYpOgogICAgICAgIHNlbGYuYXJlYS5pbnB1dC5zZXRQbGFpblRleHQoIuS9oOWlvSIpCiAgICAgICAgZXZlbnQgPSBfa2V5X2V2ZW50KFF0LktleV9SZXR1cm4sIFF0LlNoaWZ0TW9kaWZpZXIpCiAgICAgICAgaGFuZGxlZCA9IHNlbGYuYXJlYS5ldmVudEZpbHRlcihzZWxmLmFyZWEuaW5wdXQsIGV2ZW50KQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UoaGFuZGxlZCkgICMg5Lqk57uZ6buY6K6k5aSE55CG77yI5o2i6KGM77yJCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLnN1Ym1pdHRlZCwgW10pCgogICAgZGVmIHRlc3RfZW1wdHlfaW5wdXRfZG9lc19ub3Rfc3VibWl0KHNlbGYpOgogICAgICAgIHNlbGYuYXJlYS5pbnB1dC5zZXRQbGFpblRleHQoIiAgICIpCiAgICAgICAgZXZlbnQgPSBfa2V5X2V2ZW50KFF0LktleV9SZXR1cm4pCiAgICAgICAgc2VsZi5hcmVhLmV2ZW50RmlsdGVyKHNlbGYuYXJlYS5pbnB1dCwgZXZlbnQpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLnN1Ym1pdHRlZCwgW10pCgogICAgZGVmIHRlc3Rfc3RvcHBpbmdfc3RhdGVfa2VlcHNfaW5wdXRfZGlzYWJsZWQoc2VsZik6CiAgICAgICAgc2VsZi5hcmVhLnNldF9zdG9wcGluZygpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHNlbGYuYXJlYS5pbnB1dC5pc0VuYWJsZWQoKSBpcyBGYWxzZSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYuYXJlYS5zZW5kQnRuLnRleHQoKSwgIuWBnOatouS4reKApiIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4oKQo=
+"""app.ui.chat_input 的单元测试（回车发送 / Shift+Enter 换行）。"""
+import os
+import unittest
+
+os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+
+from PySide6.QtCore import Qt, QEvent  # noqa: E402
+from PySide6.QtGui import QKeyEvent  # noqa: E402
+from PySide6.QtWidgets import QApplication  # noqa: E402
+
+from app.ui.chat_input import ChatInputArea  # noqa: E402
+
+_app = None
+
+
+def _get_app():
+    global _app
+    if _app is None:
+        _app = QApplication.instance() or QApplication([])
+    return _app
+
+
+def _key_event(key, modifiers=Qt.NoModifier):
+    return QKeyEvent(QEvent.Type.KeyPress, key, modifiers)
+
+
+class TestChatInputArea(unittest.TestCase):
+    def setUp(self):
+        _get_app()
+        self.area = ChatInputArea()
+        self.submitted = []
+        self.area.submitted.connect(lambda t: self.submitted.append(t))
+
+    def test_enter_submits_text(self):
+        self.area.input.setPlainText("你好")
+        event = _key_event(Qt.Key_Return)
+        # 事件过滤器会拦截并提交
+        handled = self.area.eventFilter(self.area.input, event)
+        self.assertTrue(handled)
+        self.assertEqual(self.submitted, ["你好"])
+
+    def test_shift_enter_does_not_submit(self):
+        self.area.input.setPlainText("你好")
+        event = _key_event(Qt.Key_Return, Qt.ShiftModifier)
+        handled = self.area.eventFilter(self.area.input, event)
+        self.assertFalse(handled)  # 交给默认处理（换行）
+        self.assertEqual(self.submitted, [])
+
+    def test_empty_input_does_not_submit(self):
+        self.area.input.setPlainText("   ")
+        event = _key_event(Qt.Key_Return)
+        self.area.eventFilter(self.area.input, event)
+        self.assertEqual(self.submitted, [])
+
+    def test_stopping_state_keeps_input_disabled(self):
+        self.area.set_stopping()
+        self.assertTrue(self.area.input.isEnabled() is False)
+        self.assertEqual(self.area.sendBtn.text(), "停止中…")
+
+
+if __name__ == "__main__":
+    unittest.main()

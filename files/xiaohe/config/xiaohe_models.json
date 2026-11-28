@@ -1,1 +1,15 @@
-WwogIHsKICAgICJpZCI6ICJhZ25lcy0zLjAtZmxhc2giLAogICAgIm5hbWUiOiAiYWduZXMtMy4wLWZsYXNoIiwKICAgICJ2ZW5kb3IiOiAiQ3VzdG9tIiwKICAgICJ1cmwiOiAiaHR0cHM6Ly9hcGkuYWduZXMtYWkuY24vdjEiLAogICAgImFwaUtleSI6ICJSRURBQ1RFRCIsCiAgICAic3VwcG9ydHNUb29sQ2FsbCI6IHRydWUsCiAgICAic3VwcG9ydHNJbWFnZXMiOiB0cnVlLAogICAgInN1cHBvcnRzUmVhc29uaW5nIjogZmFsc2UsCiAgICAidXNlQ3VzdG9tUHJvdG9jb2wiOiBmYWxzZSwKICAgICJtYXhJbnB1dFRva2VucyI6IDEzMTA3MiwKICAgICJtYXhPdXRwdXRUb2tlbnMiOiAxNjM4NAogIH0KXQo=
+[
+  {
+    "id": "agnes-3.0-flash",
+    "name": "agnes-3.0-flash",
+    "vendor": "Custom",
+    "url": "https://api.agnes-ai.cn/v1",
+    "apiKey": "REDACTED",
+    "supportsToolCall": true,
+    "supportsImages": true,
+    "supportsReasoning": false,
+    "useCustomProtocol": false,
+    "maxInputTokens": 131072,
+    "maxOutputTokens": 16384
+  }
+]

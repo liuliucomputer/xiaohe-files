@@ -1,1 +1,153 @@
-IiIiVG9vbFJlZ2lzdHJ5IOS4juWGhee9ruW3peWFt+eahOWNleWFg+a1i+ivleOAgiIiIgppbXBvcnQgb3MKaW1wb3J0IHRlbXBmaWxlCmltcG9ydCB1bml0dGVzdAoKZnJvbSBhZ2VudC50b29scy5yZWdpc3RyeSBpbXBvcnQgVG9vbFJlZ2lzdHJ5CmZyb20gc3RvcmFnZS5zcWxpdGUgaW1wb3J0IFNRTGl0ZVN0b3JlCmZyb20gc2VydmljZXMubWVtb3J5X3NlcnZpY2UgaW1wb3J0IExvbmdUZXJtTWVtb3J5CgoKY2xhc3MgVGVzdFRvb2xSZWdpc3RyeSh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9yZWdpc3Rlcl9hbmRfc2NoZW1hKHNlbGYpOgogICAgICAgIHJlZyA9IFRvb2xSZWdpc3RyeSgpCiAgICAgICAgcmVnLnJlZ2lzdGVyKCJlY2hvIiwgIui/lOWbnui+k+WFpSIsIHsidHlwZSI6ICJvYmplY3QifSwKICAgICAgICAgICAgICAgICAgICAgZm49bGFtYmRhIHRleHQ6IHRleHQpCiAgICAgICAgc2NoZW1hcyA9IHJlZy5vcGVuYWlfc2NoZW1hcygpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4oc2NoZW1hcyksIDEpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzY2hlbWFzWzBdWyJ0eXBlIl0sICJmdW5jdGlvbiIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzY2hlbWFzWzBdWyJmdW5jdGlvbiJdWyJuYW1lIl0sICJlY2hvIikKCiAgICBkZWYgdGVzdF9jYWxsKHNlbGYpOgogICAgICAgIHJlZyA9IFRvb2xSZWdpc3RyeSgpCiAgICAgICAgcmVnLnJlZ2lzdGVyKCJhZGQiLCAi5rGC5ZKMIiwKICAgICAgICAgICAgICAgICAgICAgeyJ0eXBlIjogIm9iamVjdCJ9LAogICAgICAgICAgICAgICAgICAgICBmbj1sYW1iZGEgYSwgYjogc3RyKGEgKyBiKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlZy5jYWxsKCJhZGQiLCB7ImEiOiAxLCAiYiI6IDJ9KSwgIjMiKQoKICAgIGRlZiB0ZXN0X3Vua25vd25fdG9vbF9yYWlzZXMoc2VsZik6CiAgICAgICAgcmVnID0gVG9vbFJlZ2lzdHJ5KCkKICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKEtleUVycm9yKToKICAgICAgICAgICAgcmVnLmNhbGwoIuS4jeWtmOWcqCIsIHt9KQoKICAgIGRlZiB0ZXN0X25lZWRzX2NvbmZpcm1hdGlvbl9kZWZhdWx0X2ZhbHNlKHNlbGYpOgogICAgICAgIHJlZyA9IFRvb2xSZWdpc3RyeSgpCiAgICAgICAgcmVnLnJlZ2lzdGVyKCJ0IiwgIngiLCB7InR5cGUiOiAib2JqZWN0In0sIGZuPWxhbWJkYTogIngiKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UocmVnLm5lZWRzX2NvbmZpcm1hdGlvbigidCIsIHt9KSkKCiAgICBkZWYgdGVzdF9uZWVkc19jb25maXJtYXRpb25fY2FsbGFibGUoc2VsZik6CiAgICAgICAgcmVnID0gVG9vbFJlZ2lzdHJ5KCkKICAgICAgICByZWcucmVnaXN0ZXIoInQiLCAieCIsIHsidHlwZSI6ICJvYmplY3QifSwgZm49bGFtYmRhOiAieCIsCiAgICAgICAgICAgICAgICAgICAgIG5lZWRzX2NvbmZpcm1hdGlvbj1sYW1iZGEgYXJnczogYXJncy5nZXQoImRhbmdlciIsIEZhbHNlKSkKICAgICAgICBzZWxmLmFzc2VydFRydWUocmVnLm5lZWRzX2NvbmZpcm1hdGlvbigidCIsIHsiZGFuZ2VyIjogVHJ1ZX0pKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UocmVnLm5lZWRzX2NvbmZpcm1hdGlvbigidCIsIHsiZGFuZ2VyIjogRmFsc2V9KSkKCgpjbGFzcyBUZXN0UmVhZEZpbGVUb29sKHVuaXR0ZXN0LlRlc3RDYXNlKToKICAgIGRlZiBzZXRVcChzZWxmKToKICAgICAgICBmcm9tIGFnZW50LnRvb2xzIGltcG9ydCByZWFkX2ZpbGUKICAgICAgICBzZWxmLnRvb2wgPSByZWFkX2ZpbGUKICAgICAgICBzZWxmLnRlbXBkaXIgPSB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKQogICAgICAgIHNlbGYucm9vdCA9IHNlbGYudGVtcGRpci5uYW1lCiAgICAgICAgc2VsZi5wYXRoID0gb3MucGF0aC5qb2luKHNlbGYucm9vdCwgImlucHV0LnR4dCIpCiAgICAgICAgd2l0aCBvcGVuKHNlbGYucGF0aCwgInciLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgICAgICBmLndyaXRlKCJoZWxsbyDlsI/kvZUiKQoKICAgIGRlZiB0ZWFyRG93bihzZWxmKToKICAgICAgICBzZWxmLnRlbXBkaXIuY2xlYW51cCgpCgogICAgZGVmIHRlc3RfcmVhZChzZWxmKToKICAgICAgICByZXN1bHQgPSBzZWxmLnRvb2wucnVuKHNlbGYucGF0aCwgYWxsb3dlZF9yb290cz1bc2VsZi5yb290XSkKICAgICAgICBzZWxmLmFzc2VydEluKCJoZWxsbyDlsI/kvZUiLCByZXN1bHQpCgogICAgZGVmIHRlc3RfcmVhZF9taXNzaW5nKHNlbGYpOgogICAgICAgIHJlc3VsdCA9IHNlbGYudG9vbC5ydW4oCiAgICAgICAgICAgIG9zLnBhdGguam9pbihzZWxmLnJvb3QsICLkuI3lrZjlnKjmlofku7YudHh0IiksCiAgICAgICAgICAgIGFsbG93ZWRfcm9vdHM9W3NlbGYucm9vdF0sCiAgICAgICAgKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIumUmeivryIsIHJlc3VsdCkKCiAgICBkZWYgdGVzdF9yZWFkX3JlamVjdHNfcGF0aF9vdXRzaWRlX2FsbG93ZWRfcm9vdHMoc2VsZik6CiAgICAgICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyBvdXRzaWRlOgogICAgICAgICAgICBwYXRoID0gb3MucGF0aC5qb2luKG91dHNpZGUsICJzZWNyZXQudHh0IikKICAgICAgICAgICAgd2l0aCBvcGVuKHBhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgICAgIGYud3JpdGUoInNlY3JldCIpCiAgICAgICAgICAgIHJlc3VsdCA9IHNlbGYudG9vbC5ydW4ocGF0aCwgYWxsb3dlZF9yb290cz1bc2VsZi5yb290XSkKICAgICAgICBzZWxmLmFzc2VydEluKCLkuI3lnKjlhYHorrjnm67lvZUiLCByZXN1bHQpCiAgICAgICAgc2VsZi5hc3NlcnROb3RJbigic2VjcmV0IiwgcmVzdWx0LnJlcGxhY2UoInNlY3JldC50eHQiLCAiIikpCgogICAgZGVmIHRlc3RfcmVhZF9yZWplY3RzX3NlbnNpdGl2ZV9maWxlX2luc2lkZV9yb290KHNlbGYpOgogICAgICAgIHBhdGggPSBvcy5wYXRoLmpvaW4oc2VsZi5yb290LCAiLmVudiIpCiAgICAgICAgd2l0aCBvcGVuKHBhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZSgiREVFUFNFRUtfQVBJX0tFWT1zZWNyZXQiKQogICAgICAgIHRyeToKICAgICAgICAgICAgcmVzdWx0ID0gc2VsZi50b29sLnJ1bihwYXRoLCBhbGxvd2VkX3Jvb3RzPVtzZWxmLnJvb3RdKQogICAgICAgIGZpbmFsbHk6CiAgICAgICAgICAgIG9zLnJlbW92ZShwYXRoKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIuaVj+aEn+aWh+S7tiIsIHJlc3VsdCkKICAgICAgICBzZWxmLmFzc2VydE5vdEluKCJERUVQU0VFS19BUElfS0VZPXNlY3JldCIsIHJlc3VsdCkKCiAgICBkZWYgdGVzdF9yZWFkX29ubHlfcmVhZHNfYm91bmRlZF9wcmVmaXgoc2VsZik6CiAgICAgICAgcGF0aCA9IG9zLnBhdGguam9pbihzZWxmLnJvb3QsICJsYXJnZS50eHQiKQogICAgICAgIHdpdGggb3BlbihwYXRoLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIGYud3JpdGUoIkEiICogMTAwMDApCiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXN1bHQgPSBzZWxmLnRvb2wucnVuKHBhdGgsIGFsbG93ZWRfcm9vdHM9W3NlbGYucm9vdF0pCiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgb3MucmVtb3ZlKHBhdGgpCiAgICAgICAgc2VsZi5hc3NlcnRJbigi5bey5oiq5patIiwgcmVzdWx0KQogICAgICAgIHNlbGYuYXNzZXJ0TGVzcyhsZW4ocmVzdWx0KSwgMzAwMCkKCgpjbGFzcyBUZXN0V3JpdGVGaWxlVG9vbCh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgc2V0VXAoc2VsZik6CiAgICAgICAgZnJvbSBhZ2VudC50b29scyBpbXBvcnQgd3JpdGVfZmlsZQogICAgICAgIHNlbGYudG9vbCA9IHdyaXRlX2ZpbGUKICAgICAgICBzZWxmLnRlbXBkaXIgPSB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKQogICAgICAgIHNlbGYuZGlyID0gc2VsZi50ZW1wZGlyLm5hbWUKCiAgICBkZWYgdGVhckRvd24oc2VsZik6CiAgICAgICAgc2VsZi50ZW1wZGlyLmNsZWFudXAoKQoKICAgIGRlZiB0ZXN0X3dyaXRlX2FuZF9yZWFkX2JhY2soc2VsZik6CiAgICAgICAgcGF0aCA9IG9zLnBhdGguam9pbihzZWxmLmRpciwgIm91dC50eHQiKQogICAgICAgIHJlc3VsdCA9IHNlbGYudG9vbC5ydW4ocGF0aCwgIuWGheWuuTEyMyIsIGFsbG93ZWRfcm9vdHM9W3NlbGYuZGlyXSkKICAgICAgICBzZWxmLmFzc2VydEluKCLmiJDlip8iLCByZXN1bHQpCiAgICAgICAgd2l0aCBvcGVuKHBhdGgsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZi5yZWFkKCksICLlhoXlrrkxMjMiKQoKICAgIGRlZiB0ZXN0X3dyaXRlX3JlamVjdHNfcGF0aF9vdXRzaWRlX2FsbG93ZWRfcm9vdHMoc2VsZik6CiAgICAgICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyBvdXRzaWRlOgogICAgICAgICAgICBwYXRoID0gb3MucGF0aC5qb2luKG91dHNpZGUsICJvdXQudHh0IikKICAgICAgICAgICAgcmVzdWx0ID0gc2VsZi50b29sLnJ1bigKICAgICAgICAgICAgICAgIHBhdGgsICLlhoXlrrkiLCBhbGxvd2VkX3Jvb3RzPVtzZWxmLmRpcl0KICAgICAgICAgICAgKQogICAgICAgICAgICBzZWxmLmFzc2VydEluKCLkuI3lnKjlhYHorrjnm67lvZUiLCByZXN1bHQpCiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RmFsc2Uob3MucGF0aC5leGlzdHMocGF0aCkpCgoKY2xhc3MgVGVzdFVzZXJJbmZvVG9vbHModW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHNldFVwKHNlbGYpOgogICAgICAgIGZkLCBzZWxmLmRiID0gdGVtcGZpbGUubWtzdGVtcChzdWZmaXg9Ii5kYiIpCiAgICAgICAgb3MuY2xvc2UoZmQpCiAgICAgICAgc2VsZi5tZW0gPSBMb25nVGVybU1lbW9yeShzZWxmLmRiKQoKICAgIGRlZiB0ZWFyRG93bihzZWxmKToKICAgICAgICBzZWxmLm1lbS5jbG9zZSgpCiAgICAgICAgaWYgb3MucGF0aC5leGlzdHMoc2VsZi5kYik6CiAgICAgICAgICAgIG9zLnJlbW92ZShzZWxmLmRiKQoKICAgIGRlZiB0ZXN0X3NhdmVfYW5kX2dldChzZWxmKToKICAgICAgICBmcm9tIGFnZW50LnRvb2xzIGltcG9ydCBzYXZlX3VzZXJfaW5mbywgZ2V0X3VzZXJfaW5mbwogICAgICAgIHNhdmVfdXNlcl9pbmZvLnJ1bigidXNlci5uYW1lIiwgIuWwj+aYjiIsIG1lbW9yeT1zZWxmLm1lbSkKICAgICAgICByZXN1bHQgPSBnZXRfdXNlcl9pbmZvLnJ1bigidXNlci5uYW1lIiwgbWVtb3J5PXNlbGYubWVtKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIuWwj+aYjiIsIHJlc3VsdCkKCiAgICBkZWYgdGVzdF9nZXRfbWlzc2luZyhzZWxmKToKICAgICAgICBmcm9tIGFnZW50LnRvb2xzIGltcG9ydCBnZXRfdXNlcl9pbmZvCiAgICAgICAgcmVzdWx0ID0gZ2V0X3VzZXJfaW5mby5ydW4oInVzZXIu5LiN5a2Y5ZyoIiwgbWVtb3J5PXNlbGYubWVtKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIuacquaJvuWIsCIsIHJlc3VsdCkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdW5pdHRlc3QubWFpbigpCg==
+"""ToolRegistry 与内置工具的单元测试。"""
+import os
+import tempfile
+import unittest
+
+from agent.tools.registry import ToolRegistry
+from storage.sqlite import SQLiteStore
+from services.memory_service import LongTermMemory
+
+
+class TestToolRegistry(unittest.TestCase):
+    def test_register_and_schema(self):
+        reg = ToolRegistry()
+        reg.register("echo", "返回输入", {"type": "object"},
+                     fn=lambda text: text)
+        schemas = reg.openai_schemas()
+        self.assertEqual(len(schemas), 1)
+        self.assertEqual(schemas[0]["type"], "function")
+        self.assertEqual(schemas[0]["function"]["name"], "echo")
+
+    def test_call(self):
+        reg = ToolRegistry()
+        reg.register("add", "求和",
+                     {"type": "object"},
+                     fn=lambda a, b: str(a + b))
+        self.assertEqual(reg.call("add", {"a": 1, "b": 2}), "3")
+
+    def test_unknown_tool_raises(self):
+        reg = ToolRegistry()
+        with self.assertRaises(KeyError):
+            reg.call("不存在", {})
+
+    def test_needs_confirmation_default_false(self):
+        reg = ToolRegistry()
+        reg.register("t", "x", {"type": "object"}, fn=lambda: "x")
+        self.assertFalse(reg.needs_confirmation("t", {}))
+
+    def test_needs_confirmation_callable(self):
+        reg = ToolRegistry()
+        reg.register("t", "x", {"type": "object"}, fn=lambda: "x",
+                     needs_confirmation=lambda args: args.get("danger", False))
+        self.assertTrue(reg.needs_confirmation("t", {"danger": True}))
+        self.assertFalse(reg.needs_confirmation("t", {"danger": False}))
+
+
+class TestReadFileTool(unittest.TestCase):
+    def setUp(self):
+        from agent.tools import read_file
+        self.tool = read_file
+        self.tempdir = tempfile.TemporaryDirectory()
+        self.root = self.tempdir.name
+        self.path = os.path.join(self.root, "input.txt")
+        with open(self.path, "w", encoding="utf-8") as f:
+            f.write("hello 小何")
+
+    def tearDown(self):
+        self.tempdir.cleanup()
+
+    def test_read(self):
+        result = self.tool.run(self.path, allowed_roots=[self.root])
+        self.assertIn("hello 小何", result)
+
+    def test_read_missing(self):
+        result = self.tool.run(
+            os.path.join(self.root, "不存在文件.txt"),
+            allowed_roots=[self.root],
+        )
+        self.assertIn("错误", result)
+
+    def test_read_rejects_path_outside_allowed_roots(self):
+        with tempfile.TemporaryDirectory() as outside:
+            path = os.path.join(outside, "secret.txt")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("secret")
+            result = self.tool.run(path, allowed_roots=[self.root])
+        self.assertIn("不在允许目录", result)
+        self.assertNotIn("secret", result.replace("secret.txt", ""))
+
+    def test_read_rejects_sensitive_file_inside_root(self):
+        path = os.path.join(self.root, ".env")
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("DEEPSEEK_API_KEY=secret")
+        try:
+            result = self.tool.run(path, allowed_roots=[self.root])
+        finally:
+            os.remove(path)
+        self.assertIn("敏感文件", result)
+        self.assertNotIn("DEEPSEEK_API_KEY=secret", result)
+
+    def test_read_only_reads_bounded_prefix(self):
+        path = os.path.join(self.root, "large.txt")
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("A" * 10000)
+        try:
+            result = self.tool.run(path, allowed_roots=[self.root])
+        finally:
+            os.remove(path)
+        self.assertIn("已截断", result)
+        self.assertLess(len(result), 3000)
+
+
+class TestWriteFileTool(unittest.TestCase):
+    def setUp(self):
+        from agent.tools import write_file
+        self.tool = write_file
+        self.tempdir = tempfile.TemporaryDirectory()
+        self.dir = self.tempdir.name
+
+    def tearDown(self):
+        self.tempdir.cleanup()
+
+    def test_write_and_read_back(self):
+        path = os.path.join(self.dir, "out.txt")
+        result = self.tool.run(path, "内容123", allowed_roots=[self.dir])
+        self.assertIn("成功", result)
+        with open(path, encoding="utf-8") as f:
+            self.assertEqual(f.read(), "内容123")
+
+    def test_write_rejects_path_outside_allowed_roots(self):
+        with tempfile.TemporaryDirectory() as outside:
+            path = os.path.join(outside, "out.txt")
+            result = self.tool.run(
+                path, "内容", allowed_roots=[self.dir]
+            )
+            self.assertIn("不在允许目录", result)
+            self.assertFalse(os.path.exists(path))
+
+
+class TestUserInfoTools(unittest.TestCase):
+    def setUp(self):
+        fd, self.db = tempfile.mkstemp(suffix=".db")
+        os.close(fd)
+        self.mem = LongTermMemory(self.db)
+
+    def tearDown(self):
+        self.mem.close()
+        if os.path.exists(self.db):
+            os.remove(self.db)
+
+    def test_save_and_get(self):
+        from agent.tools import save_user_info, get_user_info
+        save_user_info.run("user.name", "小明", memory=self.mem)
+        result = get_user_info.run("user.name", memory=self.mem)
+        self.assertIn("小明", result)
+
+    def test_get_missing(self):
+        from agent.tools import get_user_info
+        result = get_user_info.run("user.不存在", memory=self.mem)
+        self.assertIn("未找到", result)
+
+
+if __name__ == "__main__":
+    unittest.main()

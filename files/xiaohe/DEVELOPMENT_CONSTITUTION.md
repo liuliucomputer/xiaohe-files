@@ -1,1 +1,136 @@
-IyDjgIrlsI/kvZXvvIh4aWFvaGXvvInlvIDlj5Hop4TliJnlrqrms5XjgIsKCj4g5pys5a6q5rOV5piv5Z+65LqOIGBBUkNISVRFQ1RVUkUubWRgIOWItuWumueahOacgOmrmOW8gOWPkeinhOiMg++8jOaJgOacieS7o+eggeeUn+aIkOOAgeS/ruaUueOAgeWIoOmZpOihjOS4uumDveW/hemhu+mBteWuiOOAggo+IOW9k+acrOWuquazleS4juWFtuWug+aWh+aho+OAgeS4tOaXtumcgOaxguOAgeS4quS6uuS5oOaDr+WGsueqgeaXtu+8jCoq5Lul5pys5a6q5rOV5Li65YeGKirjgIIKPiDku7vkvZXkuIDmnaHop4TliJnooqvnoLTlnY/vvIzpg73op4bkuLrkuIDmrKHlvIDlj5HkuovmlYXvvIzlv4Xpobvnq4vljbPnuqDmraPjgIIKCi0tLQoKIyMg56ysIDAg5p2hIMK3IOaAu+e6su+8iOaguOW/g+WOn+WIme+8iQoKMS4gKirlop7ph4/mqKHlvI/mmK/pk4HlvosqKu+8muWPquW8gOWPkeW9k+WJjeiiq+imgeaxgueahOWGheWuue+8jOS4jeaPkOWJjeWunueOsOS7u+S9leWQjue7reWKn+iDveOAgeS4jemihOWfi+acquS9v+eUqOeahOS7o+eggeOAgeS4jeWGmeOAjOS7peWQjuWPr+iDveeUqOWIsOOAjeeahOaOpeWPo+OAggoyLiAqKueos+WumuWPr+mdoOS8mOWFiCoq77ya5q+P5LiA5qyh55Sf5oiQL+S/ruaUueeahOS7o+eggemDveW/hemhu+WPr+mAmui/h+a1i+ivleOAgeWPr+i/kOihjOOAgeaXoOWJr+S9nOeUqOOAggozLiAqKumbtuWGl+S9mSoq77ya5rKh5pyJ5aSa5L2Z55qE5Luj56CB44CB5rKh5pyJ5q275Luj56CB44CB5rKh5pyJ5pyq5L2/55So55qE5a+85YWlL+WPmOmHjy/lh73mlbAv5Y+C5pWw44CCCjQuICoq5Yig6Zmk5Y2z5Yig6Zmk5bmy5YeAKirvvJrliKDpmaTku7vkvZXkuJzopb/ml7bvvIzlv4XpobvlkIzmraXmuIXpmaTlroPnmoTkuIDliIflvJXnlKjjgIHlr7zlhaXjgIHmtYvor5XjgIHphY3nva7jgIHmlofmoaPmrovnlZnvvIzkuI3nlZnljYrngrnlsL7lt7TjgIIKNS4gKirkvY7ogKblkIjpq5jlhoXogZoqKu+8muS7o+eggeW/hemhu+WGmeWIsOaetuaehOinhOWumueahOOAgeato+ehrueahOaWh+S7tumHjO+8m+i3qOWxguiwg+eUqOWPquWFgeiuuOOAjOS4iuWxguS+nei1luS4i+WxguOAje+8jOemgeatouWPjeWQkeS+nei1luOAggoKLS0tCgojIyDnrKwgMSDmnaEgwrcg5rWL6K+V6amx5Yqo5byA5Y+R77yIVERE77yJCgoxLiAqKuWFiOWGmea1i+ivle+8jOWQjuWGmeWunueOsCoq77yIUmVkLUdyZWVuLVJlZmFjdG9y77yJ77yaCiAgIC0g5paw5aKe5Lu75L2V5Yqf6IO977yM5b+F6aG75YWI5YaZ5LiA5Liq5Lya5aSx6LSl55qE5rWL6K+V77yM5YaN5YaZ6K6p5rWL6K+V6YCa6L+H55qE5pyA5bCP5a6e546w44CCCiAgIC0g5L+u5aSN5Lu75L2VIEJ1Z++8jOW/hemhu+WFiOWGmeS4gOS4quiDveWkjeeOsCBCdWcg55qE5aSx6LSl5rWL6K+V77yM5YaN5L+u5aSN44CCCjIuICoq5rWL6K+V5L2N572uKirvvJrmiYDmnInmtYvor5Xnu5/kuIDmlL7lnKggYHRlc3RzL2Ag55uu5b2V77yM6YG15b6qIGB1bml0dGVzdGAg5aWX5Lu277yM5ZG95ZCNIGB0ZXN0XyoucHlg77yM5LiO5rqQ56CB5qih5Z2X5LiA5LiA5a+55bqU44CCCiAgIAogICAtIOS+i++8muaUueS6hiBgc2VydmljZXMvY2hhdF9zZXJ2aWNlLnB5YO+8jOa1i+ivleW/hemhu+WcqCBgdGVzdHMvdGVzdF9jaGF0X3NlcnZpY2UucHlg44CCCjMuICoq5rWL6K+V6L+Q6KGM5pa55byPKirvvIjllK/kuIDlrpjmlrnmlrnlvI/vvInvvJoKICAgYGBgCiAgIHB5dGhvbiAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0cwogICBgYGAKNC4gKirnuqLnur/vvIjmj5DkuqTliY3lv4Xpobvmu6HotrPvvIkqKu+8mgogICAtIOaWsOS7o+eggeayoeaciea1i+ivlSA9IOS4jeWFgeiuuOaPkOS6pOOAggogICAtIOa1i+ivleS4jemAmui/hyA9IOS4jeWFgeiuuOaPkOS6pO+8iOmZpOmdnuWFiOS/ruWlve+8ieOAggogICAtIOa1i+ivlemAmui/h+S9huWunueOsOWQq+atu+S7o+eggS/mnKrkvb/nlKjku6PnoIEgPSDkuI3lhYHorrjmj5DkuqTjgIIKNS4gKirog73lipvpgILphY3lsYLlvLrliLbmir3osaHms6jlhaUqKu+8mmBhYmlsaXRpZXMvYCDkuIvnmoTog73lipvlv4Xpobvlj6/ms6jlhaUgZmFrZS9tb2Nr77yM5rWL6K+V5LiN5b6X5L6d6LWW55yf5a6e5aSW572R44CB55yf5a6e5aOw5Y2h44CB55yf5a6eIGtleXJpbmfjgIHnnJ/lrp4gQVBJIGtleeOAggo2LiAqKua1i+ivleS5n+imgeS9juiApuWQiOOAgembtuWGl+S9mSoq77ya5LiN5YWB6K645Li65LqG6KaG55uW6ICM5YaZ5peg5oSP5LmJ55qE5pat6KiA77yb5q+P5Liq5pat6KiA6YO95b+F6aG76aqM6K+B5LiA5Liq55yf5a6e6KGM5Li644CCCgotLS0KCiMjIOesrCAyIOadoSDCtyDliKDpmaTop4TliJnvvIjliKDpmaTlv4XpobvlubLlh4DvvIkKCjEuIOWIoOmZpOS7u+S9leespuWPt++8iOWHveaVsOOAgeexu+OAgeWPmOmHj+OAgeW4uOmHj+OAgeaooeWdl+OAgeaWh+S7tuOAgemFjee9rumhueOAgeeOr+Wig+WPmOmHj+mUruOAgeaVsOaNruihqOWtl+aute+8ie+8jOW/hemhu+WFiOWFqOWxgOaQnOe0ouWug+eahOWFqOmDqOW8leeUqO+8jOmAkOS4gOa4heeQhu+8mgogICAtIOaJgOaciSBgaW1wb3J0YCAvIGBmcm9tIC4uLiBpbXBvcnQgLi4uYAogICAtIOaJgOacieiwg+eUqOeCuSAvIOWunuS+i+WMlueCuQogICAtIOaJgOaciea1i+ivleeUqOS+iwogICAtIOaJgOaciemFjee9ruW8leeUqO+8iGAuZW52LmV4YW1wbGVg44CBYHB5cHJvamVjdC50b21sYOOAgWB4aWFvaGUuc3BlY2DjgIFgY29yZS9jb25maWcucHlg77yJCiAgIC0g5omA5pyJ5paH5qGj5LiO5rOo6YeK5Lit55qE5q6L55WZ5o+Q5Y+KCjIuICoq5Yig6Zmk6aG65bqPKirvvJrlhYjliKDosIPnlKjngrkg4oaSIOWGjeWIoOWumuS5iSDihpIg5pyA5ZCO5Yig5a+85YWl5LiO5paH5qGj44CCCjMuICoq5Yig5a6M5b+F6aG76aqM6K+BKirvvJrliKDpmaTlkI7nq4vljbPot5EgYHB5dGhvbiAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0c2DvvIzlubblhajlsYDmkJzntKLooqvliKDnrKblj7flkI3vvIznoa7orqTpm7blkb3kuK3jgIIKNC4gKirnpoHmraLnlZnkuIvjgIzlhbzlrrnmgKfnqbrlo7PjgI0qKu+8muWIoOmZpOaOpeWPo+aXtu+8jOS4jeWFgeiuuOeVmeS4i+WPqiBgcGFzc2AgLyBgcmV0dXJuIE5vdEltcGxlbWVudGVkYCAvIOeri+WNsyBgcmFpc2VgIOeahOWNoOS9jeepuuWHveaVsOWGkuWFheWFvOWuueOAggo1LiAqKuWIoOmZpOmFjee9ruaWh+S7tumhuSoq77ya5YigIGAuZW52YCDlrZfmrrXlv4XpobvlkIzmraXliKAgYGNvcmUvY29uZmlnLnB5YCDkuK3nmoTpu5jorqTlgLwvYFJFUVVJUkVEXypgIOa4heWNleOAgWBTZXR0aW5nc1NlcnZpY2UuRU5WX0ZJRUxEU2DjgIFgLmVudi5leGFtcGxlYCDmqKHmnb/vvIzlm5vlpITlv4XpobvkuIDoh7TjgIIKNi4gKirliKDpmaTmlbDmja7nm7jlhbPlrZfmrrUqKu+8mua2ieWPiiBgc3RvcmFnZS9zcWxpdGUucHlg44CB57yT5a2YIEpTT04g57uT5p6E44CB5ZCO5Y+w5Lu75Yqh55m76K6w57uT5p6E5pe277yM5b+F6aG75ZCM5pe26ICD6JmR5pen5pWw5o2u6L+B56e75oiW5piO56Gu5aOw5piO44CM5LiN6L+B56e744CN44CCCgotLS0KCiMjIOesrCAzIOadoSDCtyDkv67mlLnop4TliJkKCjEuICoq5pyA5bCP5pS55Yqo5Y6f5YiZKirvvJrlj6rmlLnlrp7njrDnm67moIfmiYDlv4XpnIDnmoTku6PnoIHvvIzkuI3pobrmiYvjgIzkvJjljJbjgI3ml6DlhbPku6PnoIHjgIHkuI3ph43mjpLml6DlhbPku6PnoIHjgIIKMi4gKirmlLnliY3lv4Xor7sqKu+8muS/ruaUueS7u+S9leaWh+S7tuWJje+8jOW/hemhu+WFiCBgUmVhZGAg6K+l5paH5Lu277yM55CG6Kej5YW25a6M5pW05LiK5LiL5paH77yM5YaN5Yqo5omL44CCCjMuICoq5L+d5oyB5o6l5Y+j56iz5a6aKirvvJrpmaTpnZ7pnIDmsYLmmI7noa7opoHmsYLvvIzlkKbliJnkuI3mlLnlj5jml6LmnInlhazlvIDmjqXlj6PnmoTnrb7lkI3jgIHov5Tlm57lgLznsbvlnovjgIHor63kuYnjgIIKNC4gKirkv53mjIHms6jph4rkuI7mlofmoaPlkIzmraUqKu+8muaUueS6huihjOS4uuWwseaUueWvueW6lCBkb2NzdHJpbmcv5rOo6YeK77yb5pS55LqG5p625p6E5bCx5pu05pawIGBBUkNISVRFQ1RVUkUubWRgIOWSjOacrOWuquazleOAggo1LiAqKuaUueWQjuW/hemqjOivgSoq77ya5L+u5pS55a6M5oiQ5ZCO6LeR55u45YWz5rWL6K+VICsg5YWo6YeP5rWL6K+V77yM56Gu6K6k5peg5Zue5b2S44CCCjYuICoq56aB5q2i6ZqQ6JeP5byP5pS55YqoKirvvJrkuI3lhYHorrjpgJrov4fjgIzmlLnlkI3lrp7kuI3mlLnjgI3jgIzliqDpu5jorqTlj4LmlbDlgbflgbfmlLnpu5jorqTooYzkuLrjgI3nrYnmlrnlvI/noLTlnY/ml6LmnInosIPnlKjmlrnpooTmnJ/jgIIKCi0tLQoKIyMg56ysIDQg5p2hIMK3IOemgeatouS6i+mhue+8iOe6oue6v++8iQoKMS4gKirnpoHmraLlj43lkJHkvp3otZYqKu+8muS4i+WxguaooeWdl++8iGBjb3JlL2DjgIFgc3RvcmFnZS9g44CBYGFiaWxpdGllcy9g44CBYGFnZW50L3Rvb2xzL2Ag5YaF6YOo77yJ56aB5q2iIGBpbXBvcnRgIOS4iuWxgu+8iGBzZXJ2aWNlcy9g44CBYGFwcC9g44CBYGFwcC91aS9g77yJ44CCCjIuICoq56aB5q2iIFVJIOebtOaOpeinpueisOWunueOsCoq77yaYGFwcC91aWAg5Y+q5L6d6LWWIGBzZXJ2aWNlc2DjgIFgY29yZWAg5LiO6Ieq6Lqr77yM56aB5q2iIGBpbXBvcnRgIGBhZ2VudGAgLyBgYWJpbGl0aWVzYCDnmoTlhbfkvZPlrp7njrDjgIIKMy4gKirnpoHmraLlnKggYGFwcC9tYWluLnB5YCDkuYvlpJblgZroo4XphY0qKu+8mue7hOWQiOagueWUr+S4gO+8jOWFtuWug+WxguS4jeW+l+iHquihjCBuZXcg5L6d6LWW44CB5LiN5b6X6K+7546v5aKD5Y+Y6YeP6YCg5a+56LGh44CCCjQuICoq56aB5q2i57uV6L+H5oq96LGhKirvvJrkuIrlsYLopoHosIPnlKjog73lipvvvIzlv4XpobvpgJrov4cgYGFiaWxpdGllcy8qL2Jhc2UucHlgIOaKveixoeaOpeWPo++8jOemgeatouebtOaOpSBgaW1wb3J0YCDlhbfkvZPljoLllYblrp7njrDvvIjlpoLnm7TmjqUgYGltcG9ydCBkZWVwc2Vla2Ag5YiwIGBzZXJ2aWNlc2DvvInjgIIKNS4gKirnpoHmraLprZTms5XlgLzmlaPokL0qKu+8muWPr+mFjee9ruWPguaVsOW/hemhu+mbhuS4reWcqCBgY29yZS9jb25maWcucHlg77yM56aB5q2i5Zyo5Lia5Yqh6YC76L6R6YeM56Gs57yW56CB6L+e5o6l5Zyw5Z2A44CB6YeH5qC3546H44CB6ZiI5YC8562J44CCCjYuICoq56aB5q2i5oqK5a+G6ZKlL+aVj+aEn+S/oeaBr+WGmei/m+S7o+eggeaIluaPkOS6pCoq77ya5a+G6ZKl5Y+q6LWwIGAuZW52YCArIGBrZXlyaW5nYO+8iGBjb3JlL3NlY3JldHMucHlg77yJ77yMTUNQIGFwaWtleSDnrYnmlY/mhJ/lgLznpoHmraLpmo/ku6PnoIHliIblj5HjgIHnpoHmraLlhpnov5vmnrbmnoQv5paH5qGj5q2j5paH44CCCjcuICoq56aB5q2i5aSa5L2Z5Luj56CBKirvvJrmnKrkvb/nlKjnmoQgaW1wb3J044CB5pyq5L2/55So55qE5Y+Y6YePL+WPguaVsOOAgeatu+WIhuaUr+OAgeazqOmHiuaOieeahOS7o+eggeWdl+OAgWBUT0RPYC9gRklYTUVgIOWNoOS9jeOAgemHjeWkjemAu+i+keOAggo4LiAqKuemgeatouacque7j+WIoOmZpOa1geeoi+eahOWkp+auteenu+mZpCoq77ya5Yig6Zmk5b+F6aG76LWw56ysIDIg5p2h5bmy5YeA5rWB56iL77yM56aB5q2i5Y+q5Yig5LiA5Y2K5a+86Ie0IGBOYW1lRXJyb3JgL2BJbXBvcnRFcnJvcmAv5oKs56m65byV55So44CCCjkuICoq56aB5q2i56C05Z2P5a6J5YWo5YiG57qnKirvvJpgYWdlbnQvdG9vbHNgIOeahOWuieWFqOagoemqjO+8iGBjb2RlX3NhZmV0eS5weWDjgIFgcG93ZXJzaGVsbF9zYWZldHkucHlg77yJ5Y+q6IO95Yqg5by65LiN6IO95pS+5p2+77yb6buR5ZCN5Y2V5a6e546w5b+F6aG75L+d55WZ44CM6Z2e5rKZ566x44CN55qE5piO56Gu5rOo6YeK44CCCjEwLiAqKuemgeatoui3s+i/h+a1i+ivleaPkOS6pCoq77ya6KeB56ysIDEg5p2h56ysIDQg5qy+57qi57q/44CCCgotLS0KCiMjIOesrCA1IOadoSDCtyDmlofku7blvZLlsZ7op4TliJnvvIjku6PnoIHlhpnliLDmraPnoa7kvY3nva7vvIzkv53or4HkvY7ogKblkIjvvIkKCuS7u+S9leaWsOS7o+eggeW/hemhu+iQveWIsOS4i+ihqOWvueW6lOeahOWxguS4juaWh+S7tu+8m+aJvuS4jeWIsOS9jee9ruaXtioq5YWI6Zeu77yM5LiN6K645Lmx5pS+KirvvJoKCnwg5Luj56CB57G75Z6LIHwg5b+F6aG75YaZ5Yiw55qE5L2N572uIHwKfC0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLXwKfCDkuqflk4HlhaXlj6MgLyDlr7nosaHoo4XphY0gLyDlkK/liqjmtYHnqIsgfCBgYXBwL21haW4ucHlg77yI5ZSv5LiA57uE5ZCI5qC577yJIHwKfCDogYrlpKkv6K+t6Z+zL1BldC/miZjnm5gv6K6+572uIOetiSBVSSB8IGBhcHAvdWkvYCDlr7nlupTmlofku7YgfAp8IOS4gOi9ruWvueivnee8luaOkiB8IGBzZXJ2aWNlcy9jaGF0X3NlcnZpY2UucHlgIHwKfCDor63pn7PnirbmgIHmnLrnvJbmjpIgfCBgc2VydmljZXMvdm9pY2Vfc2VydmljZS5weWAgfAp8IOmVv+acny/nn63mnJ/orrDlv4YgfCBgc2VydmljZXMvbWVtb3J5X3NlcnZpY2UucHlgIHwKfCDorr7nva7or7vlhpkgfCBgc2VydmljZXMvc2V0dGluZ3Nfc2VydmljZS5weWAgfAp8IFJlQWN0IOW+queOryAvIOehruiupOaaguWBnCB8IGBhZ2VudC9ydW50aW1lLnB5YCB8Cnwg57O757uf5o+Q56S66K+NIHwgYGFnZW50L3Byb21wdHMucHlgIHwKfCDlt6Xlhbfms6jlhozooaggfCBgYWdlbnQvdG9vbHMvcmVnaXN0cnkucHlgIHwKfCDlt6Xlhbfoo4XphY0gfCBgYWdlbnQvdG9vbHMvX19pbml0X18ucHlgIHwKfCDljZXkuKrlhoXnva7lt6XlhbcgfCBgYWdlbnQvdG9vbHMvPOW3peWFt+WQjT4ucHlgIHwKfCBNQ1Ag5aSW6YOo5bel5YW36YCC6YWNIHwgYGFnZW50L21jcF90b29scy5weWAgfAp8IOafkOexu+iDveWKm+aKveixoeaOpeWPoyB8IGBhYmlsaXRpZXMvPOiDveWKmz4vYmFzZS5weWAgfAp8IOafkOexu+iDveWKm+WFt+S9k+WunueOsCB8IGBhYmlsaXRpZXMvPOiDveWKmz4vPOWOguWVhj4ucHlgIHwKfCDlhajlsYDphY3nva4gLyDpu5jorqTlgLwgLyDnvLrlpLHmo4Dmn6UgfCBgY29yZS9jb25maWcucHlgIHwKfCDkuovku7bmgLvnur8gfCBgY29yZS9ldmVudHMucHlgIHwKfCDml6Xlv5cgLyDnvJbnoIEgfCBgY29yZS9sb2dnaW5nLnB5YCB8Cnwg5a+G6ZKl5bCB6KOFIHwgYGNvcmUvc2VjcmV0cy5weWAgfAp8IFNRTGl0ZSDmjIHkuYXljJYgfCBgc3RvcmFnZS9zcWxpdGUucHlgIHwKfCDmrYzmm7LnvJPlrZggfCBgc3RvcmFnZS9zb25nX2NhY2hlLnB5YCB8Cnwg5rWL6K+VIHwgYHRlc3RzL3Rlc3RfPOWvueW6lOaooeWdlz4ucHlgIHwKCioq5paw5aKe5L6d6LWW6ZyA55m76K6wKirvvJrku7vkvZXmlrDlop7nrKzkuInmlrnov5DooYzml7bkvp3otZblv4XpobvlnKggYHB5cHJvamVjdC50b21sYCDlo7DmmI7vvIzlubbor7TmmI7nlKjpgJTvvJvmtYvor5Xkvp3otZYv5p6E5bu65L6d6LWW5Y2V54us5b2S57G744CCCgotLS0KCiMjIOesrCA2IOadoSDCtyDmr4/mrKHkuqTku5jliY3nmoToh6rmo4DmuIXljZXvvIhDaGVja2xpc3TvvIkKCuavj+asoeeUn+aIkC/kv67mlLkv5Yig6Zmk5Luj56CB5ZCO77yM5Lqk5LuY5YmN6YCQ6aG56Ieq5qOA77yaCgotIFsgXSDmmK/lkKblj6rlrp7njrDkuoblvZPliY3pnIDmsYLvvIzmsqHmnInotoXliY3lvIDlj5HvvJ8KLSBbIF0g5piv5ZCm5YaZ5LqG5a+55bqU5rWL6K+V77yM5LiUIGBweXRob24gLW0gdW5pdHRlc3QgZGlzY292ZXIgLXMgdGVzdHNgIOWFqOe7v++8nwotIFsgXSDmmK/lkKblrZjlnKjmnKrkvb/nlKjnmoQgaW1wb3J0IC8g5Y+Y6YePIC8g5Ye95pWwIC8g5Y+C5pWwIC8g5YiG5pSv77yfCi0gWyBdIOWIoOmZpOaYr+WQpuW9u+W6le+8muWFqOWxgOaQnOe0ouiiq+WIoOespuWPt+WQjembtuWRveS4reOAgeaXoOaCrOepuuW8leeUqOOAgeaXoOmFjee9ri/mlofmoaPmrovnlZnvvJ8KLSBbIF0g5Luj56CB5piv5ZCm5YaZ6L+b5LqG56ysIDUg5p2h6KeE5a6a55qE5q2j56Gu5paH5Lu277yI5peg6Leo5bGCL+WPjeWQkeS+nei1lu+8ie+8nwotIFsgXSDlr4bpkqUv5pWP5oSf5L+h5oGv5piv5ZCm5pyq6JC95YWl5Luj56CB77yfCi0gWyBdIOWPr+mFjee9rumhueaYr+WQpumbhuS4reWcqCBgY29yZS9jb25maWcucHlg77yM5peg6a2U5rOV5YC877yfCi0gWyBdIOazqOmHii9kb2NzdHJpbmcg5LiO6KGM5Li65piv5ZCm5ZCM5q2l77yfCi0gWyBdIOaYr+WQpuabtOaWsOS6huWPl+W9seWTjeeahCBgQVJDSElURUNUVVJFLm1kYCAvIOacrOWuquazle+8nwoKKirku6XkuIrku7vkvZXkuIDpobnkuI3mu6HotrPvvIzljbPkuLrkuI3lkIjmoLzkuqTku5jvvIzkuI3lvpfmoIforrDlrozmiJDjgIIqKgoKLS0tCgojIyDpmYTliJkgwrcg5L+u6K6i6KeE5YiZCgotIOacrOWuquazleaYr+OAjOa0u+aWh+aho+OAje+8jOmaj+aetuaehOa8lOi/m+WQjOatpeS/ruiuouOAggotIOS/ruiuoumcgOmBteW+quWQjOagt+eahOWinumHj+WOn+WIme+8muWPquaUueW/heimgeeahOadoeasvu+8jOS4jeaVtOevh+mHjeWGmeOAgeS4jeWkueW4puaXoOWFs+WGheWuueOAggotIOS/ruiuouWQjuW/hemhu+WcqOaWh+S7tuacq+Wwvuagh+azqOS/ruiuouaXpeacn+S4jue8mOeUseOAggo=
+# 《小何（xiaohe）开发规则宪法》
+
+> 本宪法是基于 `ARCHITECTURE.md` 制定的最高开发规范，所有代码生成、修改、删除行为都必须遵守。
+> 当本宪法与其它文档、临时需求、个人习惯冲突时，**以本宪法为准**。
+> 任何一条规则被破坏，都视为一次开发事故，必须立即纠正。
+
+---
+
+## 第 0 条 · 总纲（核心原则）
+
+1. **增量模式是铁律**：只开发当前被要求的内容，不提前实现任何后续功能、不预埋未使用的代码、不写「以后可能用到」的接口。
+2. **稳定可靠优先**：每一次生成/修改的代码都必须可通过测试、可运行、无副作用。
+3. **零冗余**：没有多余的代码、没有死代码、没有未使用的导入/变量/函数/参数。
+4. **删除即删除干净**：删除任何东西时，必须同步清除它的一切引用、导入、测试、配置、文档残留，不留半点尾巴。
+5. **低耦合高内聚**：代码必须写到架构规定的、正确的文件里；跨层调用只允许「上层依赖下层」，禁止反向依赖。
+
+---
+
+## 第 1 条 · 测试驱动开发（TDD）
+
+1. **先写测试，后写实现**（Red-Green-Refactor）：
+   - 新增任何功能，必须先写一个会失败的测试，再写让测试通过的最小实现。
+   - 修复任何 Bug，必须先写一个能复现 Bug 的失败测试，再修复。
+2. **测试位置**：所有测试统一放在 `tests/` 目录，遵循 `unittest` 套件，命名 `test_*.py`，与源码模块一一对应。
+   
+   - 例：改了 `services/chat_service.py`，测试必须在 `tests/test_chat_service.py`。
+3. **测试运行方式**（唯一官方方式）：
+   ```
+   python -m unittest discover -s tests
+   ```
+4. **红线（提交前必须满足）**：
+   - 新代码没有测试 = 不允许提交。
+   - 测试不通过 = 不允许提交（除非先修好）。
+   - 测试通过但实现含死代码/未使用代码 = 不允许提交。
+5. **能力适配层强制抽象注入**：`abilities/` 下的能力必须可注入 fake/mock，测试不得依赖真实外网、真实声卡、真实 keyring、真实 API key。
+6. **测试也要低耦合、零冗余**：不允许为了覆盖而写无意义的断言；每个断言都必须验证一个真实行为。
+
+---
+
+## 第 2 条 · 删除规则（删除必须干净）
+
+1. 删除任何符号（函数、类、变量、常量、模块、文件、配置项、环境变量键、数据表字段），必须先全局搜索它的全部引用，逐一清理：
+   - 所有 `import` / `from ... import ...`
+   - 所有调用点 / 实例化点
+   - 所有测试用例
+   - 所有配置引用（`.env.example`、`pyproject.toml`、`xiaohe.spec`、`core/config.py`）
+   - 所有文档与注释中的残留提及
+2. **删除顺序**：先删调用点 → 再删定义 → 最后删导入与文档。
+3. **删完必须验证**：删除后立即跑 `python -m unittest discover -s tests`，并全局搜索被删符号名，确认零命中。
+4. **禁止留下「兼容性空壳」**：删除接口时，不允许留下只 `pass` / `return NotImplemented` / 立即 `raise` 的占位空函数冒充兼容。
+5. **删除配置文件项**：删 `.env` 字段必须同步删 `core/config.py` 中的默认值/`REQUIRED_*` 清单、`SettingsService.ENV_FIELDS`、`.env.example` 模板，四处必须一致。
+6. **删除数据相关字段**：涉及 `storage/sqlite.py`、缓存 JSON 结构、后台任务登记结构时，必须同时考虑旧数据迁移或明确声明「不迁移」。
+
+---
+
+## 第 3 条 · 修改规则
+
+1. **最小改动原则**：只改实现目标所必需的代码，不顺手「优化」无关代码、不重排无关代码。
+2. **改前必读**：修改任何文件前，必须先 `Read` 该文件，理解其完整上下文，再动手。
+3. **保持接口稳定**：除非需求明确要求，否则不改变既有公开接口的签名、返回值类型、语义。
+4. **保持注释与文档同步**：改了行为就改对应 docstring/注释；改了架构就更新 `ARCHITECTURE.md` 和本宪法。
+5. **改后必验证**：修改完成后跑相关测试 + 全量测试，确认无回归。
+6. **禁止隐藏式改动**：不允许通过「改名实不改」「加默认参数偷偷改默认行为」等方式破坏既有调用方预期。
+
+---
+
+## 第 4 条 · 禁止事项（红线）
+
+1. **禁止反向依赖**：下层模块（`core/`、`storage/`、`abilities/`、`agent/tools/` 内部）禁止 `import` 上层（`services/`、`app/`、`app/ui/`）。
+2. **禁止 UI 直接触碰实现**：`app/ui` 只依赖 `services`、`core` 与自身，禁止 `import` `agent` / `abilities` 的具体实现。
+3. **禁止在 `app/main.py` 之外做装配**：组合根唯一，其它层不得自行 new 依赖、不得读环境变量造对象。
+4. **禁止绕过抽象**：上层要调用能力，必须通过 `abilities/*/base.py` 抽象接口，禁止直接 `import` 具体厂商实现（如直接 `import deepseek` 到 `services`）。
+5. **禁止魔法值散落**：可配置参数必须集中在 `core/config.py`，禁止在业务逻辑里硬编码连接地址、采样率、阈值等。
+6. **禁止把密钥/敏感信息写进代码或提交**：密钥只走 `.env` + `keyring`（`core/secrets.py`），MCP apikey 等敏感值禁止随代码分发、禁止写进架构/文档正文。
+7. **禁止多余代码**：未使用的 import、未使用的变量/参数、死分支、注释掉的代码块、`TODO`/`FIXME` 占位、重复逻辑。
+8. **禁止未经删除流程的大段移除**：删除必须走第 2 条干净流程，禁止只删一半导致 `NameError`/`ImportError`/悬空引用。
+9. **禁止破坏安全分级**：`agent/tools` 的安全校验（`code_safety.py`、`powershell_safety.py`）只能加强不能放松；黑名单实现必须保留「非沙箱」的明确注释。
+10. **禁止跳过测试提交**：见第 1 条第 4 款红线。
+
+---
+
+## 第 5 条 · 文件归属规则（代码写到正确位置，保证低耦合）
+
+任何新代码必须落到下表对应的层与文件；找不到位置时**先问，不许乱放**：
+
+| 代码类型 | 必须写到的位置 |
+|---------|--------------|
+| 产品入口 / 对象装配 / 启动流程 | `app/main.py`（唯一组合根） |
+| 聊天/语音/Pet/托盘/设置 等 UI | `app/ui/` 对应文件 |
+| 一轮对话编排 | `services/chat_service.py` |
+| 语音状态机编排 | `services/voice_service.py` |
+| 长期/短期记忆 | `services/memory_service.py` |
+| 设置读写 | `services/settings_service.py` |
+| ReAct 循环 / 确认暂停 | `agent/runtime.py` |
+| 系统提示词 | `agent/prompts.py` |
+| 工具注册表 | `agent/tools/registry.py` |
+| 工具装配 | `agent/tools/__init__.py` |
+| 单个内置工具 | `agent/tools/<工具名>.py` |
+| MCP 外部工具适配 | `agent/mcp_tools.py` |
+| 某类能力抽象接口 | `abilities/<能力>/base.py` |
+| 某类能力具体实现 | `abilities/<能力>/<厂商>.py` |
+| 全局配置 / 默认值 / 缺失检查 | `core/config.py` |
+| 事件总线 | `core/events.py` |
+| 日志 / 编码 | `core/logging.py` |
+| 密钥封装 | `core/secrets.py` |
+| SQLite 持久化 | `storage/sqlite.py` |
+| 歌曲缓存 | `storage/song_cache.py` |
+| 测试 | `tests/test_<对应模块>.py` |
+
+**新增依赖需登记**：任何新增第三方运行时依赖必须在 `pyproject.toml` 声明，并说明用途；测试依赖/构建依赖单独归类。
+
+---
+
+## 第 6 条 · 每次交付前的自检清单（Checklist）
+
+每次生成/修改/删除代码后，交付前逐项自检：
+
+- [ ] 是否只实现了当前需求，没有超前开发？
+- [ ] 是否写了对应测试，且 `python -m unittest discover -s tests` 全绿？
+- [ ] 是否存在未使用的 import / 变量 / 函数 / 参数 / 分支？
+- [ ] 删除是否彻底：全局搜索被删符号名零命中、无悬空引用、无配置/文档残留？
+- [ ] 代码是否写进了第 5 条规定的正确文件（无跨层/反向依赖）？
+- [ ] 密钥/敏感信息是否未落入代码？
+- [ ] 可配置项是否集中在 `core/config.py`，无魔法值？
+- [ ] 注释/docstring 与行为是否同步？
+- [ ] 是否更新了受影响的 `ARCHITECTURE.md` / 本宪法？
+
+**以上任何一项不满足，即为不合格交付，不得标记完成。**
+
+---
+
+## 附则 · 修订规则
+
+- 本宪法是「活文档」，随架构演进同步修订。
+- 修订需遵循同样的增量原则：只改必要的条款，不整篇重写、不夹带无关内容。
+- 修订后必须在文件末尾标注修订日期与缘由。

@@ -1,1 +1,1 @@
-IiIi6K+t6Z+z6Zet546v54q25oCB5py677yaaWRsZS9saXN0ZW5pbmcvdGhpbmtpbmcvc3BlYWtpbmcgKyDmiZPmlq3jgIIiIiIK
+"""语音闭环状态机：idle/listening/thinking/speaking + 打断。"""

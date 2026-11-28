@@ -1,1 +1,1 @@
-IiIiTUNQIOW3peWFtyAtPiBUb29sUmVnaXN0cnkg6YCC6YWN77yIc2NoZW1hIOa4hea0l+OAgWNvbmZpcm1lcu+8ieOAgiIiIgo=
+"""MCP 工具 -> ToolRegistry 适配（schema 清洗、confirmer）。"""

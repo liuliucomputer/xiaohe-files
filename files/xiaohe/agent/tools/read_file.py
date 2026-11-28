@@ -1,1 +1,45 @@
-IiIiYWdlbnQvdG9vbHMvcmVhZF9maWxlLnB577ya6K+75paH5Lu25bel5YW344CCIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKZnJvbSBhZ2VudC50b29scy5wYXRoX3NhZmV0eSBpbXBvcnQgcmVzb2x2ZV9hbGxvd2VkX3BhdGgKCk5BTUUgPSAicmVhZF9maWxlIgpERVNDUklQVElPTiA9ICLor7vlj5bmjIflrprmlofmnKzmlofku7bnmoTlhoXlrrnjgIIiClBBUkFNRVRFUlMgPSB7CiAgICAidHlwZSI6ICJvYmplY3QiLAogICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgInBhdGgiOiB7InR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIuimgeivu+WPlueahOaWh+S7tui3r+W+hCJ9LAogICAgfSwKICAgICJyZXF1aXJlZCI6IFsicGF0aCJdLAp9CgpNQVhfQllURVMgPSAyMDAwCgoKZGVmIHJ1bihwYXRoOiBzdHIsIGFsbG93ZWRfcm9vdHM9Tm9uZSwgKipfa3dhcmdzKSAtPiBzdHI6CiAgICAiIiLor7vlj5bmlofmnKzmlofku7bvvIzov5Tlm57lhoXlrrnvvJvotoXplb/miKrmlq3vvIzlh7rplJnov5Tlm57plJnor6/kv6Hmga/jgIIiIiIKICAgIHRyeToKICAgICAgICByYXdfcGF0aCA9IFBhdGgocGF0aCkuZXhwYW5kdXNlcigpCiAgICAgICAgaWYgbm90IHJhd19wYXRoLmlzX2ZpbGUoKToKICAgICAgICAgICAgcmV0dXJuIGYi6ZSZ6K+v77ya5paH5Lu25LiN5a2Y5ZyoIHtwYXRofSIKICAgICAgICB0YXJnZXQgPSByZXNvbHZlX2FsbG93ZWRfcGF0aCgKICAgICAgICAgICAgcmF3X3BhdGgsCiAgICAgICAgICAgIGFsbG93ZWRfcm9vdHMsCiAgICAgICAgICAgIG11c3RfZXhpc3Q9VHJ1ZSwKICAgICAgICApCiAgICAgICAgb3JpZ2luYWxfc2l6ZSA9IHRhcmdldC5zdGF0KCkuc3Rfc2l6ZQogICAgICAgIHdpdGggdGFyZ2V0Lm9wZW4oInJiIikgYXMgZjoKICAgICAgICAgICAgcmF3X2NvbnRlbnQgPSBmLnJlYWQoTUFYX0JZVEVTICsgNCkKICAgICAgICBjb250ZW50ID0gcmF3X2NvbnRlbnQuZGVjb2RlKCJ1dGYtOCIsIGVycm9ycz0icmVwbGFjZSIpCiAgICAgICAgdHJ1bmNhdGVkID0gb3JpZ2luYWxfc2l6ZSA+IGxlbihyYXdfY29udGVudCkgb3IgbGVuKGNvbnRlbnQpID4gTUFYX0JZVEVTCiAgICAgICAgaWYgbGVuKGNvbnRlbnQpID4gTUFYX0JZVEVTOgogICAgICAgICAgICBjb250ZW50ID0gY29udGVudFs6TUFYX0JZVEVTXQogICAgICAgIGlmIHRydW5jYXRlZDoKICAgICAgICAgICAgY29udGVudCArPSBmIlxuLi4uKOW3suaIquaWre+8jOWOnyB7b3JpZ2luYWxfc2l6ZX0g5a2X6IqCKSIKICAgICAgICByZXR1cm4gY29udGVudAogICAgZXhjZXB0IFBlcm1pc3Npb25FcnJvciBhcyBleGM6CiAgICAgICAgcmV0dXJuIGYi6ZSZ6K+v77yae2V4Y30iCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzogICMgbm9xYTogQkxFMDAxIOKAlOKAlCDlt6XlhbfpnIDmiorplJnor6/kvZzkuLrmlofmnKzov5Tlm57nu5kgTExNCiAgICAgICAgcmV0dXJuIGYi6ZSZ6K+v77ya6K+75Y+W5aSx6LSlIHtleGN9Igo=
+"""agent/tools/read_file.py：读文件工具。"""
+from __future__ import annotations
+
+from pathlib import Path
+
+from agent.tools.path_safety import resolve_allowed_path
+
+NAME = "read_file"
+DESCRIPTION = "读取指定文本文件的内容。"
+PARAMETERS = {
+    "type": "object",
+    "properties": {
+        "path": {"type": "string", "description": "要读取的文件路径"},
+    },
+    "required": ["path"],
+}
+
+MAX_BYTES = 2000
+
+
+def run(path: str, allowed_roots=None, **_kwargs) -> str:
+    """读取文本文件，返回内容；超长截断，出错返回错误信息。"""
+    try:
+        raw_path = Path(path).expanduser()
+        if not raw_path.is_file():
+            return f"错误：文件不存在 {path}"
+        target = resolve_allowed_path(
+            raw_path,
+            allowed_roots,
+            must_exist=True,
+        )
+        original_size = target.stat().st_size
+        with target.open("rb") as f:
+            raw_content = f.read(MAX_BYTES + 4)
+        content = raw_content.decode("utf-8", errors="replace")
+        truncated = original_size > len(raw_content) or len(content) > MAX_BYTES
+        if len(content) > MAX_BYTES:
+            content = content[:MAX_BYTES]
+        if truncated:
+            content += f"\n...(已截断，原 {original_size} 字节)"
+        return content
+    except PermissionError as exc:
+        return f"错误：{exc}"
+    except Exception as exc:  # noqa: BLE001 —— 工具需把错误作为文本返回给 LLM
+        return f"错误：读取失败 {exc}"

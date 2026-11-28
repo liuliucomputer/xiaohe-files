@@ -1,1 +1,111 @@
-IiIiYWdlbnQvdG9vbHMvY29kZV9zYWZldHkucHnvvJpQeXRob24g5Luj56CB5a6J5YWo5qCh6aqM44CCCgrmo4DmtYvpq5jljbHmqKHlvI/vvIznlKjkuo7ljbHpmanmk43kvZznoa7orqTvvIjpnZ7mspnnrrHigJTigJTms6jph4rmmI7noa7or7TmmI7vvInjgIIKIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhc3QKCgpfU0FGRV9JTVBPUlRTID0gewogICAgImNvbGxlY3Rpb25zIiwKICAgICJkYXRldGltZSIsCiAgICAiZGVjaW1hbCIsCiAgICAiZnJhY3Rpb25zIiwKICAgICJmdW5jdG9vbHMiLAogICAgIml0ZXJ0b29scyIsCiAgICAianNvbiIsCiAgICAibWF0aCIsCiAgICAicmFuZG9tIiwKICAgICJyZSIsCiAgICAic3RhdGlzdGljcyIsCiAgICAic3RyaW5nIiwKICAgICJ0ZXh0d3JhcCIsCn0KX0RBTkdFUk9VU19DQUxMUyA9IHsKICAgICJfX2ltcG9ydF9fIiwKICAgICJicmVha3BvaW50IiwKICAgICJjb21waWxlIiwKICAgICJkZWxhdHRyIiwKICAgICJldmFsIiwKICAgICJleGVjIiwKICAgICJnZXRhdHRyIiwKICAgICJnbG9iYWxzIiwKICAgICJsb2NhbHMiLAogICAgIm9wZW4iLAogICAgInNldGF0dHIiLAogICAgInZhcnMiLAp9Cl9EQU5HRVJPVVNfQVRUUklCVVRFUyA9IHsKICAgICJjaG1vZCIsCiAgICAiY2hvd24iLAogICAgIm1rZGlyIiwKICAgICJvcGVuIiwKICAgICJwb3BlbiIsCiAgICAicmVtb3ZlIiwKICAgICJyZW5hbWUiLAogICAgInJlcGxhY2UiLAogICAgInJtZGlyIiwKICAgICJzeXN0ZW0iLAogICAgInRvdWNoIiwKICAgICJ1bmxpbmsiLAogICAgIndyaXRlIiwKICAgICJ3cml0ZV9ieXRlcyIsCiAgICAid3JpdGVfdGV4dCIsCn0KCgpkZWYgY2hlY2tfY29kZV9zYWZldHkoY29kZTogc3RyKSAtPiBzdHI6CiAgICAiIiLmo4DmtYvku6PnoIHmmK/lkKblkKvpq5jljbHmqKHlvI/jgIIKCiAgICDov5Tlm57vvJoKICAgICAgICAic2FmZSIgICAgICAg4oCU4oCUIOato+W4uO+8jOWPr+ebtOaOpeaJp+ihjOOAggogICAgICAgICJkYW5nZXJvdXMiICDigJTigJQg5ZCr6auY5Y2x5qih5byP77yM6ZyA55So5oi356Gu6K6k44CCCiAgICDms6jmhI/vvJrov5nmmK8gQVNUIOmdmeaAgeWIhue6p++8jOS4jeaYr+aymeeuse+8jOS7jeS4jeiDvemalOemu+S7u+aEjyBQeXRob24g5Luj56CB44CCCiAgICAiIiIKICAgIHRyeToKICAgICAgICB0cmVlID0gYXN0LnBhcnNlKGNvZGUpCiAgICBleGNlcHQgU3ludGF4RXJyb3I6CiAgICAgICAgcmV0dXJuICJkYW5nZXJvdXMiCgogICAgZm9yIG5vZGUgaW4gYXN0LndhbGsodHJlZSk6CiAgICAgICAgaWYgaXNpbnN0YW5jZShub2RlLCBhc3QuSW1wb3J0KToKICAgICAgICAgICAgZm9yIGFsaWFzIGluIG5vZGUubmFtZXM6CiAgICAgICAgICAgICAgICBpZiBhbGlhcy5uYW1lLnNwbGl0KCIuIiwgMSlbMF0gbm90IGluIF9TQUZFX0lNUE9SVFM6CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuICJkYW5nZXJvdXMiCiAgICAgICAgZWxpZiBpc2luc3RhbmNlKG5vZGUsIGFzdC5JbXBvcnRGcm9tKToKICAgICAgICAgICAgaWYgbm9kZS5sZXZlbCBvciAoCiAgICAgICAgICAgICAgICAobm9kZS5tb2R1bGUgb3IgIiIpLnNwbGl0KCIuIiwgMSlbMF0gbm90IGluIF9TQUZFX0lNUE9SVFMKICAgICAgICAgICAgKToKICAgICAgICAgICAgICAgIHJldHVybiAiZGFuZ2Vyb3VzIgogICAgICAgIGVsaWYgaXNpbnN0YW5jZShub2RlLCBhc3QuQ2FsbCk6CiAgICAgICAgICAgIG5hbWUgPSBfY2FsbF9uYW1lKG5vZGUuZnVuYykKICAgICAgICAgICAgaWYgbmFtZSBpbiBfREFOR0VST1VTX0NBTExTOgogICAgICAgICAgICAgICAgcmV0dXJuICJkYW5nZXJvdXMiCiAgICAgICAgICAgIGlmICgKICAgICAgICAgICAgICAgIGlzaW5zdGFuY2Uobm9kZS5mdW5jLCBhc3QuQXR0cmlidXRlKQogICAgICAgICAgICAgICAgYW5kIG5vZGUuZnVuYy5hdHRyIGluIF9EQU5HRVJPVVNfQVRUUklCVVRFUwogICAgICAgICAgICApOgogICAgICAgICAgICAgICAgcmV0dXJuICJkYW5nZXJvdXMiCiAgICAgICAgZWxpZiBpc2luc3RhbmNlKG5vZGUsIGFzdC5EZWxldGUpOgogICAgICAgICAgICByZXR1cm4gImRhbmdlcm91cyIKICAgICAgICBlbGlmIGlzaW5zdGFuY2Uobm9kZSwgYXN0Lk5hbWUpIGFuZCBub2RlLmlkLnN0YXJ0c3dpdGgoIl9fIik6CiAgICAgICAgICAgIHJldHVybiAiZGFuZ2Vyb3VzIgogICAgICAgIGVsaWYgaXNpbnN0YW5jZShub2RlLCBhc3QuQXR0cmlidXRlKToKICAgICAgICAgICAgaWYgbm9kZS5hdHRyLnN0YXJ0c3dpdGgoIl9fIik6CiAgICAgICAgICAgICAgICByZXR1cm4gImRhbmdlcm91cyIKICAgICAgICAgICAgaWYgbm9kZS5hdHRyIGluIF9EQU5HRVJPVVNfQVRUUklCVVRFUzoKICAgICAgICAgICAgICAgIHJldHVybiAiZGFuZ2Vyb3VzIgogICAgICAgIGVsaWYgaXNpbnN0YW5jZShub2RlLCBhc3QuQ29uc3RhbnQpIGFuZCBpc2luc3RhbmNlKG5vZGUudmFsdWUsIHN0cik6CiAgICAgICAgICAgIGlmICJceDAwIiBpbiBub2RlLnZhbHVlOgogICAgICAgICAgICAgICAgcmV0dXJuICJkYW5nZXJvdXMiCiAgICByZXR1cm4gInNhZmUiCgoKZGVmIF9jYWxsX25hbWUobm9kZTogYXN0LmV4cHIpIC0+IHN0cjoKICAgICIiIui/lOWbnueugOWNleiwg+eUqOeahOWQjeensO+8jOeUqOS6juivhuWIq+WNsemZqeWGhee9ruWHveaVsOOAgiIiIgogICAgaWYgaXNpbnN0YW5jZShub2RlLCBhc3QuTmFtZSk6CiAgICAgICAgcmV0dXJuIG5vZGUuaWQKICAgIGlmIGlzaW5zdGFuY2Uobm9kZSwgYXN0LkF0dHJpYnV0ZSk6CiAgICAgICAgcmV0dXJuIG5vZGUuYXR0cgogICAgcmV0dXJuICIiCg==
+"""agent/tools/code_safety.py：Python 代码安全校验。
+
+检测高危模式，用于危险操作确认（非沙箱——注释明确说明）。
+"""
+from __future__ import annotations
+
+import ast
+
+
+_SAFE_IMPORTS = {
+    "collections",
+    "datetime",
+    "decimal",
+    "fractions",
+    "functools",
+    "itertools",
+    "json",
+    "math",
+    "random",
+    "re",
+    "statistics",
+    "string",
+    "textwrap",
+}
+_DANGEROUS_CALLS = {
+    "__import__",
+    "breakpoint",
+    "compile",
+    "delattr",
+    "eval",
+    "exec",
+    "getattr",
+    "globals",
+    "locals",
+    "open",
+    "setattr",
+    "vars",
+}
+_DANGEROUS_ATTRIBUTES = {
+    "chmod",
+    "chown",
+    "mkdir",
+    "open",
+    "popen",
+    "remove",
+    "rename",
+    "replace",
+    "rmdir",
+    "system",
+    "touch",
+    "unlink",
+    "write",
+    "write_bytes",
+    "write_text",
+}
+
+
+def check_code_safety(code: str) -> str:
+    """检测代码是否含高危模式。
+
+    返回：
+        "safe"       —— 正常，可直接执行。
+        "dangerous"  —— 含高危模式，需用户确认。
+    注意：这是 AST 静态分级，不是沙箱，仍不能隔离任意 Python 代码。
+    """
+    try:
+        tree = ast.parse(code)
+    except SyntaxError:
+        return "dangerous"
+
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                if alias.name.split(".", 1)[0] not in _SAFE_IMPORTS:
+                    return "dangerous"
+        elif isinstance(node, ast.ImportFrom):
+            if node.level or (
+                (node.module or "").split(".", 1)[0] not in _SAFE_IMPORTS
+            ):
+                return "dangerous"
+        elif isinstance(node, ast.Call):
+            name = _call_name(node.func)
+            if name in _DANGEROUS_CALLS:
+                return "dangerous"
+            if (
+                isinstance(node.func, ast.Attribute)
+                and node.func.attr in _DANGEROUS_ATTRIBUTES
+            ):
+                return "dangerous"
+        elif isinstance(node, ast.Delete):
+            return "dangerous"
+        elif isinstance(node, ast.Name) and node.id.startswith("__"):
+            return "dangerous"
+        elif isinstance(node, ast.Attribute):
+            if node.attr.startswith("__"):
+                return "dangerous"
+            if node.attr in _DANGEROUS_ATTRIBUTES:
+                return "dangerous"
+        elif isinstance(node, ast.Constant) and isinstance(node.value, str):
+            if "\x00" in node.value:
+                return "dangerous"
+    return "safe"
+
+
+def _call_name(node: ast.expr) -> str:
+    """返回简单调用的名称，用于识别危险内置函数。"""
+    if isinstance(node, ast.Name):
+        return node.id
+    if isinstance(node, ast.Attribute):
+        return node.attr
+    return ""

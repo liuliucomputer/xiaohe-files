@@ -1,1 +1,10 @@
-IyDlsI/kvZXvvIh4aWFvaGXvvInov5DooYzml7bkvp3otZbplIHlrprmuIXljZUKUHlTaWRlNj09Ni4xMi4wCm9wZW5haT09My42MC4wCmh0dHB4PT0wLjI5LjAKd2Vic29ja2V0cz09MTYuMS4xCm51bXB5PT0yLjIuNgpzb3VuZGRldmljZT09MC41LjYKa2V5cmluZz09MjUuNy4wCm1jcD09Mi4zLjAKc2hlcnBhLW9ubng9PTIuMC4zCg==
+# 小何（xiaohe）运行时依赖锁定清单
+PySide6==6.12.0
+openai==3.60.0
+httpx==0.29.0
+websockets==16.1.1
+numpy==2.2.6
+sounddevice==0.5.6
+keyring==25.7.0
+mcp==2.3.0
+sherpa-onnx==2.0.3

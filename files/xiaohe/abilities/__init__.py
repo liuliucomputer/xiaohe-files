@@ -1,1 +1,1 @@
-IiIi6IO95Yqb6YCC6YWN5bGC77ya5ZCE6IO95YqbIGFic3RyYWN0IGJhc2Ug5o6l5Y+jICsg5YW35L2T5Y6C5ZWG5a6e546w44CCIiIiCg==
+"""能力适配层：各能力 abstract base 接口 + 具体厂商实现。"""

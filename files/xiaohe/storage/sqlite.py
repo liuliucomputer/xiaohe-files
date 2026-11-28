@@ -1,1 +1,55 @@
-IiIic3RvcmFnZS9zcWxpdGUucHnvvJpTUUxpdGVTdG9yZSDpgJrnlKggS1Yg6KGo5bCB6KOF44CCCgrooajnu5PmnoTvvIjmnrbmnoTmlofmoaMgNi4yIOiKgu+8ie+8mgogICAgdXNlcl9mYWN0cyhrZXkgVEVYVCBQUklNQVJZIEtFWSwgdmFsdWUgVEVYVCkK5bim57q/56iL6ZSB77yM5L6bIExvbmdUZXJtTWVtb3J5IOetieaMgeS5heWMluWxguWkjeeUqOOAggoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHNxbGl0ZTMKaW1wb3J0IHRocmVhZGluZwpmcm9tIHR5cGluZyBpbXBvcnQgT3B0aW9uYWwKCgpjbGFzcyBTUUxpdGVTdG9yZToKICAgICIiIumAmueUqOmUruWAvOWtmOWCqO+8jOWfuuS6jiBTUUxpdGUg55qEIHVzZXJfZmFjdHMg6KGo44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGRiX3BhdGg6IHN0cikgLT4gTm9uZToKICAgICAgICBzZWxmLl9sb2NrID0gdGhyZWFkaW5nLlJMb2NrKCkKICAgICAgICBzZWxmLl9jb25uID0gc3FsaXRlMy5jb25uZWN0KGRiX3BhdGgsIGNoZWNrX3NhbWVfdGhyZWFkPUZhbHNlKQogICAgICAgIHNlbGYuX2Nvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIHVzZXJfZmFjdHMgIgogICAgICAgICAgICAiKGtleSBURVhUIFBSSU1BUlkgS0VZLCB2YWx1ZSBURVhUKSIKICAgICAgICApCiAgICAgICAgc2VsZi5fY29ubi5jb21taXQoKQoKICAgIGRlZiBzZXQoc2VsZiwga2V5OiBzdHIsIHZhbHVlOiBzdHIpIC0+IE5vbmU6CiAgICAgICAgd2l0aCBzZWxmLl9sb2NrOgogICAgICAgICAgICBzZWxmLl9jb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICAgICAiSU5TRVJUIElOVE8gdXNlcl9mYWN0cyhrZXksIHZhbHVlKSBWQUxVRVMoPywgPykgIgogICAgICAgICAgICAgICAgIk9OIENPTkZMSUNUKGtleSkgRE8gVVBEQVRFIFNFVCB2YWx1ZT1leGNsdWRlZC52YWx1ZSIsCiAgICAgICAgICAgICAgICAoa2V5LCB2YWx1ZSksCiAgICAgICAgICAgICkKICAgICAgICAgICAgc2VsZi5fY29ubi5jb21taXQoKQoKICAgIGRlZiBnZXQoc2VsZiwga2V5OiBzdHIpIC0+IE9wdGlvbmFsW3N0cl06CiAgICAgICAgd2l0aCBzZWxmLl9sb2NrOgogICAgICAgICAgICBjdXIgPSBzZWxmLl9jb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICAgICAiU0VMRUNUIHZhbHVlIEZST00gdXNlcl9mYWN0cyBXSEVSRSBrZXkgPSA/IiwgKGtleSwpCiAgICAgICAgICAgICkKICAgICAgICAgICAgcm93ID0gY3VyLmZldGNob25lKCkKICAgICAgICAgICAgcmV0dXJuIHJvd1swXSBpZiByb3cgZWxzZSBOb25lCgogICAgZGVmIGFsbChzZWxmKSAtPiBkaWN0OgogICAgICAgIHdpdGggc2VsZi5fbG9jazoKICAgICAgICAgICAgY3VyID0gc2VsZi5fY29ubi5leGVjdXRlKCJTRUxFQ1Qga2V5LCB2YWx1ZSBGUk9NIHVzZXJfZmFjdHMiKQogICAgICAgICAgICByZXR1cm4ge2s6IHYgZm9yIGssIHYgaW4gY3VyLmZldGNoYWxsKCl9CgogICAgZGVmIGRlbGV0ZShzZWxmLCBrZXk6IHN0cikgLT4gTm9uZToKICAgICAgICB3aXRoIHNlbGYuX2xvY2s6CiAgICAgICAgICAgIHNlbGYuX2Nvbm4uZXhlY3V0ZSgiREVMRVRFIEZST00gdXNlcl9mYWN0cyBXSEVSRSBrZXkgPSA/IiwgKGtleSwpKQogICAgICAgICAgICBzZWxmLl9jb25uLmNvbW1pdCgpCgogICAgZGVmIGNsb3NlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgd2l0aCBzZWxmLl9sb2NrOgogICAgICAgICAgICBzZWxmLl9jb25uLmNsb3NlKCkK
+"""storage/sqlite.py：SQLiteStore 通用 KV 表封装。
+
+表结构（架构文档 6.2 节）：
+    user_facts(key TEXT PRIMARY KEY, value TEXT)
+带线程锁，供 LongTermMemory 等持久化层复用。
+"""
+from __future__ import annotations
+
+import sqlite3
+import threading
+from typing import Optional
+
+
+class SQLiteStore:
+    """通用键值存储，基于 SQLite 的 user_facts 表。"""
+
+    def __init__(self, db_path: str) -> None:
+        self._lock = threading.RLock()
+        self._conn = sqlite3.connect(db_path, check_same_thread=False)
+        self._conn.execute(
+            "CREATE TABLE IF NOT EXISTS user_facts "
+            "(key TEXT PRIMARY KEY, value TEXT)"
+        )
+        self._conn.commit()
+
+    def set(self, key: str, value: str) -> None:
+        with self._lock:
+            self._conn.execute(
+                "INSERT INTO user_facts(key, value) VALUES(?, ?) "
+                "ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+                (key, value),
+            )
+            self._conn.commit()
+
+    def get(self, key: str) -> Optional[str]:
+        with self._lock:
+            cur = self._conn.execute(
+                "SELECT value FROM user_facts WHERE key = ?", (key,)
+            )
+            row = cur.fetchone()
+            return row[0] if row else None
+
+    def all(self) -> dict:
+        with self._lock:
+            cur = self._conn.execute("SELECT key, value FROM user_facts")
+            return {k: v for k, v in cur.fetchall()}
+
+    def delete(self, key: str) -> None:
+        with self._lock:
+            self._conn.execute("DELETE FROM user_facts WHERE key = ?", (key,))
+            self._conn.commit()
+
+    def close(self) -> None:
+        with self._lock:
+            self._conn.close()

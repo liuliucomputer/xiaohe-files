@@ -1,1 +1,219 @@
-IiIiUHl0aG9uL1Bvd2VyU2hlbGwg5a6J5YWo5YiG57qn5LiO5omn6KGM5bel5YW355qE5Y2V5YWD5rWL6K+V44CCIiIiCmltcG9ydCBjdHlwZXMKaW1wb3J0IG9zCmltcG9ydCBzaWduYWwKaW1wb3J0IHN5cwppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHRpbWUKaW1wb3J0IHVuaXR0ZXN0CmZyb20gdW5pdHRlc3QubW9jayBpbXBvcnQgcGF0Y2gKCmZyb20gYWdlbnQudG9vbHMgaW1wb3J0IGNvZGVfc2FmZXR5LCBwb3dlcnNoZWxsX3NhZmV0eQpmcm9tIGFnZW50LnRvb2xzIGltcG9ydCBleGVjdXRlX3B5dGhvbiwgZXhlY3V0ZV9wb3dlcnNoZWxsCmZyb20gYWdlbnQudG9vbHMuY2FuY2VsbGF0aW9uIGltcG9ydCB1c2VfY2FuY2VsX2NoZWNrZXIKZnJvbSBhZ2VudC50b29scy5zdWJwcm9jZXNzX3NhZmV0eSBpbXBvcnQgcnVuX2NhcHR1cmVkCgoKZGVmIF9wcm9jZXNzX2lzX2FsaXZlKHBpZDogaW50KSAtPiBib29sOgogICAgIiIi5ZyoIFdpbmRvd3Mg5LiK5qOA5p+l5oyH5a6aIFBJRCDmmK/lkKbku43lrZjmtLvjgIIiIiIKICAgIGlmIG9zLm5hbWUgIT0gIm50IjoKICAgICAgICByZXR1cm4gRmFsc2UKICAgIGtlcm5lbDMyID0gY3R5cGVzLndpbmRsbC5rZXJuZWwzMgogICAga2VybmVsMzIuT3BlblByb2Nlc3MucmVzdHlwZSA9IGN0eXBlcy5jX3ZvaWRfcAogICAgaGFuZGxlID0ga2VybmVsMzIuT3BlblByb2Nlc3MoMHgxMDAwLCBGYWxzZSwgcGlkKQogICAgaWYgbm90IGhhbmRsZToKICAgICAgICByZXR1cm4gRmFsc2UKICAgIHRyeToKICAgICAgICBleGl0X2NvZGUgPSBjdHlwZXMuY191bG9uZygpCiAgICAgICAga2VybmVsMzIuR2V0RXhpdENvZGVQcm9jZXNzLmFyZ3R5cGVzID0gWwogICAgICAgICAgICBjdHlwZXMuY192b2lkX3AsCiAgICAgICAgICAgIGN0eXBlcy5QT0lOVEVSKGN0eXBlcy5jX3Vsb25nKSwKICAgICAgICBdCiAgICAgICAgaWYgbm90IGtlcm5lbDMyLkdldEV4aXRDb2RlUHJvY2VzcyhoYW5kbGUsIGN0eXBlcy5ieXJlZihleGl0X2NvZGUpKToKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgcmV0dXJuIGV4aXRfY29kZS52YWx1ZSA9PSAyNTkKICAgIGZpbmFsbHk6CiAgICAgICAga2VybmVsMzIuQ2xvc2VIYW5kbGUoY3R5cGVzLmNfdm9pZF9wKGhhbmRsZSkpCgoKY2xhc3MgVGVzdENvZGVTYWZldHkodW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHRlc3Rfc2FmZV9jb2RlKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoY29kZV9zYWZldHkuY2hlY2tfY29kZV9zYWZldHkoInByaW50KDErMSkiKSwgInNhZmUiKQoKICAgIGRlZiB0ZXN0X2Rhbmdlcm91c19zdWJwcm9jZXNzKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoCiAgICAgICAgICAgIGNvZGVfc2FmZXR5LmNoZWNrX2NvZGVfc2FmZXR5KCJpbXBvcnQgc3VicHJvY2Vzczsgc3VicHJvY2Vzcy5ydW4oJ3gnKSIpLAogICAgICAgICAgICAiZGFuZ2Vyb3VzIiwKICAgICAgICApCgogICAgZGVmIHRlc3RfZGFuZ2Vyb3VzX29zX3N5c3RlbShzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKAogICAgICAgICAgICBjb2RlX3NhZmV0eS5jaGVja19jb2RlX3NhZmV0eSgib3Muc3lzdGVtKCdkZWwgeCcpIiksICJkYW5nZXJvdXMiCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X2Rhbmdlcm91c19ldmFsKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoCiAgICAgICAgICAgIGNvZGVfc2FmZXR5LmNoZWNrX2NvZGVfc2FmZXR5KCJldmFsKCcxKzEnKSIpLCAiZGFuZ2Vyb3VzIgogICAgICAgICkKCgpjbGFzcyBUZXN0UG93ZXJzaGVsbFNhZmV0eSh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9zYWZlX2dldF9wcm9jZXNzKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoCiAgICAgICAgICAgIHBvd2Vyc2hlbGxfc2FmZXR5LmNsYXNzaWZ5X3Bvd2Vyc2hlbGxfcmlzaygiR2V0LVByb2Nlc3MiKSwKICAgICAgICAgICAgInNhZmUiLAogICAgICAgICkKCiAgICBkZWYgdGVzdF9kYW5nZXJvdXNfcmVtb3ZlX2l0ZW0oc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgKICAgICAgICAgICAgcG93ZXJzaGVsbF9zYWZldHkuY2xhc3NpZnlfcG93ZXJzaGVsbF9yaXNrKCJSZW1vdmUtSXRlbSB0ZXN0LnR4dCIpLAogICAgICAgICAgICAiZGFuZ2Vyb3VzIiwKICAgICAgICApCgogICAgZGVmIHRlc3RfcGF0aGxpYl9kZWxldGVfaXNfZGFuZ2Vyb3VzKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoCiAgICAgICAgICAgIGNvZGVfc2FmZXR5LmNoZWNrX2NvZGVfc2FmZXR5KAogICAgICAgICAgICAgICAgImZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aFxuUGF0aCgneCcpLnVubGluaygpIgogICAgICAgICAgICApLAogICAgICAgICAgICAiZGFuZ2Vyb3VzIiwKICAgICAgICApCgogICAgZGVmIHRlc3RfZW52aXJvbm1lbnRfYWNjZXNzX2lzX2Rhbmdlcm91cyhzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKAogICAgICAgICAgICBjb2RlX3NhZmV0eS5jaGVja19jb2RlX3NhZmV0eSgKICAgICAgICAgICAgICAgICJpbXBvcnQgb3NcbnByaW50KGRpY3Qob3MuZW52aXJvbikpIgogICAgICAgICAgICApLAogICAgICAgICAgICAiZGFuZ2Vyb3VzIiwKICAgICAgICApCgogICAgZGVmIHRlc3RfdW5rbm93bl9pbXBvcnRfaXNfZGFuZ2Vyb3VzKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoCiAgICAgICAgICAgIGNvZGVfc2FmZXR5LmNoZWNrX2NvZGVfc2FmZXR5KCJpbXBvcnQgaHR0cHhcbnByaW50KDEpIiksCiAgICAgICAgICAgICJkYW5nZXJvdXMiLAogICAgICAgICkKCiAgICBkZWYgdGVzdF9mb3JiaWRkZW5fZm9ybWF0KHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoCiAgICAgICAgICAgIHBvd2Vyc2hlbGxfc2FmZXR5LmNsYXNzaWZ5X3Bvd2Vyc2hlbGxfcmlzaygiRm9ybWF0LVZvbHVtZSBDOiIpLAogICAgICAgICAgICAiZm9yYmlkZGVuIiwKICAgICAgICApCgogICAgZGVmIHRlc3RfZm9yYmlkZGVuX3NodXRkb3duKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoCiAgICAgICAgICAgIHBvd2Vyc2hlbGxfc2FmZXR5LmNsYXNzaWZ5X3Bvd2Vyc2hlbGxfcmlzaygic2h1dGRvd24gL3MiKSwKICAgICAgICAgICAgImZvcmJpZGRlbiIsCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X2RvdG5ldF9kZWxldGVfaXNfZGFuZ2Vyb3VzKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoCiAgICAgICAgICAgIHBvd2Vyc2hlbGxfc2FmZXR5LmNsYXNzaWZ5X3Bvd2Vyc2hlbGxfcmlzaygKICAgICAgICAgICAgICAgICJbU3lzdGVtLklPLkZpbGVdOjpEZWxldGUoJ3gnKSIKICAgICAgICAgICAgKSwKICAgICAgICAgICAgImRhbmdlcm91cyIsCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X2R5bmFtaWNfaW52b2NhdGlvbl9pc19kYW5nZXJvdXMoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgKICAgICAgICAgICAgcG93ZXJzaGVsbF9zYWZldHkuY2xhc3NpZnlfcG93ZXJzaGVsbF9yaXNrKAogICAgICAgICAgICAgICAgIkdldC1DaGlsZEl0ZW0gfCBJbnZva2UtRXhwcmVzc2lvbiIKICAgICAgICAgICAgKSwKICAgICAgICAgICAgImRhbmdlcm91cyIsCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X3Vua25vd25fY29tbWFuZF9pc19kYW5nZXJvdXMoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgKICAgICAgICAgICAgcG93ZXJzaGVsbF9zYWZldHkuY2xhc3NpZnlfcG93ZXJzaGVsbF9yaXNrKCJTb21lLVVua25vd24tQ21kbGV0IiksCiAgICAgICAgICAgICJkYW5nZXJvdXMiLAogICAgICAgICkKCgpjbGFzcyBUZXN0RXhlY3V0ZVB5dGhvbkNvbmZpcm1hdGlvbih1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9uZWVkc19jb25maXJtYXRpb25fc2FmZShzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKGV4ZWN1dGVfcHl0aG9uLm5lZWRzX2NvbmZpcm1hdGlvbih7ImNvZGUiOiAicHJpbnQoMSkifSkpCgogICAgZGVmIHRlc3RfbmVlZHNfY29uZmlybWF0aW9uX2Rhbmdlcm91cyhzZWxmKToKICAgICAgICBzZWxmLmFzc2VydFRydWUoCiAgICAgICAgICAgIGV4ZWN1dGVfcHl0aG9uLm5lZWRzX2NvbmZpcm1hdGlvbigKICAgICAgICAgICAgICAgIHsiY29kZSI6ICJpbXBvcnQgc3VicHJvY2Vzczsgc3VicHJvY2Vzcy5ydW4oJ3gnKSJ9CiAgICAgICAgICAgICkKICAgICAgICApCgogICAgZGVmIHRlc3RfcnVuX3NhZmVfY29kZShzZWxmKToKICAgICAgICByZXN1bHQgPSBleGVjdXRlX3B5dGhvbi5ydW4oInByaW50KCdoZWxsbycpIikKICAgICAgICBzZWxmLmFzc2VydEluKCJoZWxsbyIsIHJlc3VsdCkKCiAgICBkZWYgdGVzdF9ydW5fZG9lc19ub3RfaW5oZXJpdF9zZWNyZXRzKHNlbGYpOgogICAgICAgIHdpdGggcGF0Y2guZGljdChvcy5lbnZpcm9uLCB7IkRFRVBTRUVLX0FQSV9LRVkiOiAibXVzdC1ub3QtbGVhayJ9KToKICAgICAgICAgICAgcmVzdWx0ID0gZXhlY3V0ZV9weXRob24ucnVuKAogICAgICAgICAgICAgICAgImltcG9ydCBvczsgcHJpbnQob3MuZW52aXJvbi5nZXQoJ0RFRVBTRUVLX0FQSV9LRVknLCAnTUlTU0lORycpKSIKICAgICAgICAgICAgKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIk1JU1NJTkciLCByZXN1bHQpCiAgICAgICAgc2VsZi5hc3NlcnROb3RJbigibXVzdC1ub3QtbGVhayIsIHJlc3VsdCkKCiAgICBkZWYgdGVzdF9ydW5uaW5nX3Byb2Nlc3NfY2FuX2JlX2NhbmNlbGxlZChzZWxmKToKICAgICAgICBzdGFydGVkID0gdGltZS5tb25vdG9uaWMoKQogICAgICAgIHdpdGggdXNlX2NhbmNlbF9jaGVja2VyKAogICAgICAgICAgICBsYW1iZGE6IHRpbWUubW9ub3RvbmljKCkgLSBzdGFydGVkID4gMC4yCiAgICAgICAgKToKICAgICAgICAgICAgcmVzdWx0ID0gcnVuX2NhcHR1cmVkKAogICAgICAgICAgICAgICAgW3N5cy5leGVjdXRhYmxlLCAiLWMiLCAiaW1wb3J0IHRpbWU7IHRpbWUuc2xlZXAoNSkiXSwKICAgICAgICAgICAgICAgIHRpbWVvdXRfc2Vjb25kcz01LAogICAgICAgICAgICAgICAgbWF4X291dHB1dD0xMDAsCiAgICAgICAgICAgICkKICAgICAgICBzZWxmLmFzc2VydEluKCLlt7Llj5bmtogiLCByZXN1bHQpCiAgICAgICAgc2VsZi5hc3NlcnRMZXNzKHRpbWUubW9ub3RvbmljKCkgLSBzdGFydGVkLCAzKQoKICAgIEB1bml0dGVzdC5za2lwVW5sZXNzKG9zLm5hbWUgPT0gIm50IiwgIuS7hemqjOivgSBXaW5kb3dzIOi/m+eoi+agkSIpCiAgICBkZWYgdGVzdF9ydW5uaW5nX3Byb2Nlc3NfdHJlZV9jYW5fYmVfY2FuY2VsbGVkKHNlbGYpOgogICAgICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdGVtcGRpcjoKICAgICAgICAgICAgcGlkX3BhdGggPSBvcy5wYXRoLmpvaW4odGVtcGRpciwgImNoaWxkLnBpZCIpCiAgICAgICAgICAgIGNvZGUgPSAoCiAgICAgICAgICAgICAgICAiaW1wb3J0IHBhdGhsaWIsIHN1YnByb2Nlc3MsIHN5cywgdGltZVxuIgogICAgICAgICAgICAgICAgImNoaWxkID0gc3VicHJvY2Vzcy5Qb3Blbihbc3lzLmV4ZWN1dGFibGUsICctYycsICIKICAgICAgICAgICAgICAgICInaW1wb3J0IHRpbWU7IHRpbWUuc2xlZXAoMzApJ10pXG4iCiAgICAgICAgICAgICAgICBmInBhdGhsaWIuUGF0aCh7cGlkX3BhdGghcn0pLndyaXRlX3RleHQoIgogICAgICAgICAgICAgICAgInN0cihjaGlsZC5waWQpLCBlbmNvZGluZz0nYXNjaWknKVxuIgogICAgICAgICAgICAgICAgInRpbWUuc2xlZXAoMzApXG4iCiAgICAgICAgICAgICkKICAgICAgICAgICAgY2hpbGRfcGlkID0gTm9uZQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICB3aXRoIHVzZV9jYW5jZWxfY2hlY2tlcigKICAgICAgICAgICAgICAgICAgICBsYW1iZGE6IG9zLnBhdGguZXhpc3RzKHBpZF9wYXRoKQogICAgICAgICAgICAgICAgKToKICAgICAgICAgICAgICAgICAgICByZXN1bHQgPSBydW5fY2FwdHVyZWQoCiAgICAgICAgICAgICAgICAgICAgICAgIFtzeXMuZXhlY3V0YWJsZSwgIi1jIiwgY29kZV0sCiAgICAgICAgICAgICAgICAgICAgICAgIHRpbWVvdXRfc2Vjb25kcz0xMCwKICAgICAgICAgICAgICAgICAgICAgICAgbWF4X291dHB1dD0xMDAsCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgc2VsZi5hc3NlcnRJbigi5bey5Y+W5raIIiwgcmVzdWx0KQogICAgICAgICAgICAgICAgd2l0aCBvcGVuKHBpZF9wYXRoLCBlbmNvZGluZz0iYXNjaWkiKSBhcyBmOgogICAgICAgICAgICAgICAgICAgIGNoaWxkX3BpZCA9IGludChmLnJlYWQoKSkKCiAgICAgICAgICAgICAgICBkZWFkbGluZSA9IHRpbWUubW9ub3RvbmljKCkgKyAyCiAgICAgICAgICAgICAgICB3aGlsZSBfcHJvY2Vzc19pc19hbGl2ZShjaGlsZF9waWQpIGFuZCB0aW1lLm1vbm90b25pYygpIDwgZGVhZGxpbmU6CiAgICAgICAgICAgICAgICAgICAgdGltZS5zbGVlcCgwLjA1KQogICAgICAgICAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShfcHJvY2Vzc19pc19hbGl2ZShjaGlsZF9waWQpKQogICAgICAgICAgICBmaW5hbGx5OgogICAgICAgICAgICAgICAgaWYgY2hpbGRfcGlkIGFuZCBfcHJvY2Vzc19pc19hbGl2ZShjaGlsZF9waWQpOgogICAgICAgICAgICAgICAgICAgIG9zLmtpbGwoY2hpbGRfcGlkLCBzaWduYWwuU0lHVEVSTSkKCgpjbGFzcyBUZXN0RXhlY3V0ZVBvd2Vyc2hlbGxDb25maXJtYXRpb24odW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHRlc3Rfc2FmZV9jb21tYW5kX25vX2NvbmZpcm1hdGlvbihzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKAogICAgICAgICAgICBleGVjdXRlX3Bvd2Vyc2hlbGwubmVlZHNfY29uZmlybWF0aW9uKHsiY29tbWFuZCI6ICJHZXQtRGF0ZSJ9KQogICAgICAgICkKCiAgICBkZWYgdGVzdF9kYW5nZXJvdXNfY29tbWFuZF9jb25maXJtYXRpb24oc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKAogICAgICAgICAgICBleGVjdXRlX3Bvd2Vyc2hlbGwubmVlZHNfY29uZmlybWF0aW9uKHsiY29tbWFuZCI6ICJSZW1vdmUtSXRlbSBhLnR4dCJ9KQogICAgICAgICkKCiAgICBkZWYgdGVzdF9mb3JiaWRkZW5fY29tbWFuZChzZWxmKToKICAgICAgICBzZWxmLmFzc2VydFRydWUoCiAgICAgICAgICAgIGV4ZWN1dGVfcG93ZXJzaGVsbC5pc19mb3JiaWRkZW4oeyJjb21tYW5kIjogIkZvcm1hdC1Wb2x1bWUgQzoifSkKICAgICAgICApCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4oKQo=
+"""Python/PowerShell 安全分级与执行工具的单元测试。"""
+import ctypes
+import os
+import signal
+import sys
+import tempfile
+import time
+import unittest
+from unittest.mock import patch
+
+from agent.tools import code_safety, powershell_safety
+from agent.tools import execute_python, execute_powershell
+from agent.tools.cancellation import use_cancel_checker
+from agent.tools.subprocess_safety import run_captured
+
+
+def _process_is_alive(pid: int) -> bool:
+    """在 Windows 上检查指定 PID 是否仍存活。"""
+    if os.name != "nt":
+        return False
+    kernel32 = ctypes.windll.kernel32
+    kernel32.OpenProcess.restype = ctypes.c_void_p
+    handle = kernel32.OpenProcess(0x1000, False, pid)
+    if not handle:
+        return False
+    try:
+        exit_code = ctypes.c_ulong()
+        kernel32.GetExitCodeProcess.argtypes = [
+            ctypes.c_void_p,
+            ctypes.POINTER(ctypes.c_ulong),
+        ]
+        if not kernel32.GetExitCodeProcess(handle, ctypes.byref(exit_code)):
+            return False
+        return exit_code.value == 259
+    finally:
+        kernel32.CloseHandle(ctypes.c_void_p(handle))
+
+
+class TestCodeSafety(unittest.TestCase):
+    def test_safe_code(self):
+        self.assertEqual(code_safety.check_code_safety("print(1+1)"), "safe")
+
+    def test_dangerous_subprocess(self):
+        self.assertEqual(
+            code_safety.check_code_safety("import subprocess; subprocess.run('x')"),
+            "dangerous",
+        )
+
+    def test_dangerous_os_system(self):
+        self.assertEqual(
+            code_safety.check_code_safety("os.system('del x')"), "dangerous"
+        )
+
+    def test_dangerous_eval(self):
+        self.assertEqual(
+            code_safety.check_code_safety("eval('1+1')"), "dangerous"
+        )
+
+
+class TestPowershellSafety(unittest.TestCase):
+    def test_safe_get_process(self):
+        self.assertEqual(
+            powershell_safety.classify_powershell_risk("Get-Process"),
+            "safe",
+        )
+
+    def test_dangerous_remove_item(self):
+        self.assertEqual(
+            powershell_safety.classify_powershell_risk("Remove-Item test.txt"),
+            "dangerous",
+        )
+
+    def test_pathlib_delete_is_dangerous(self):
+        self.assertEqual(
+            code_safety.check_code_safety(
+                "from pathlib import Path\nPath('x').unlink()"
+            ),
+            "dangerous",
+        )
+
+    def test_environment_access_is_dangerous(self):
+        self.assertEqual(
+            code_safety.check_code_safety(
+                "import os\nprint(dict(os.environ))"
+            ),
+            "dangerous",
+        )
+
+    def test_unknown_import_is_dangerous(self):
+        self.assertEqual(
+            code_safety.check_code_safety("import httpx\nprint(1)"),
+            "dangerous",
+        )
+
+    def test_forbidden_format(self):
+        self.assertEqual(
+            powershell_safety.classify_powershell_risk("Format-Volume C:"),
+            "forbidden",
+        )
+
+    def test_forbidden_shutdown(self):
+        self.assertEqual(
+            powershell_safety.classify_powershell_risk("shutdown /s"),
+            "forbidden",
+        )
+
+    def test_dotnet_delete_is_dangerous(self):
+        self.assertEqual(
+            powershell_safety.classify_powershell_risk(
+                "[System.IO.File]::Delete('x')"
+            ),
+            "dangerous",
+        )
+
+    def test_dynamic_invocation_is_dangerous(self):
+        self.assertEqual(
+            powershell_safety.classify_powershell_risk(
+                "Get-ChildItem | Invoke-Expression"
+            ),
+            "dangerous",
+        )
+
+    def test_unknown_command_is_dangerous(self):
+        self.assertEqual(
+            powershell_safety.classify_powershell_risk("Some-Unknown-Cmdlet"),
+            "dangerous",
+        )
+
+
+class TestExecutePythonConfirmation(unittest.TestCase):
+    def test_needs_confirmation_safe(self):
+        self.assertFalse(execute_python.needs_confirmation({"code": "print(1)"}))
+
+    def test_needs_confirmation_dangerous(self):
+        self.assertTrue(
+            execute_python.needs_confirmation(
+                {"code": "import subprocess; subprocess.run('x')"}
+            )
+        )
+
+    def test_run_safe_code(self):
+        result = execute_python.run("print('hello')")
+        self.assertIn("hello", result)
+
+    def test_run_does_not_inherit_secrets(self):
+        with patch.dict(os.environ, {"DEEPSEEK_API_KEY": "must-not-leak"}):
+            result = execute_python.run(
+                "import os; print(os.environ.get('DEEPSEEK_API_KEY', 'MISSING'))"
+            )
+        self.assertIn("MISSING", result)
+        self.assertNotIn("must-not-leak", result)
+
+    def test_running_process_can_be_cancelled(self):
+        started = time.monotonic()
+        with use_cancel_checker(
+            lambda: time.monotonic() - started > 0.2
+        ):
+            result = run_captured(
+                [sys.executable, "-c", "import time; time.sleep(5)"],
+                timeout_seconds=5,
+                max_output=100,
+            )
+        self.assertIn("已取消", result)
+        self.assertLess(time.monotonic() - started, 3)
+
+    @unittest.skipUnless(os.name == "nt", "仅验证 Windows 进程树")
+    def test_running_process_tree_can_be_cancelled(self):
+        with tempfile.TemporaryDirectory() as tempdir:
+            pid_path = os.path.join(tempdir, "child.pid")
+            code = (
+                "import pathlib, subprocess, sys, time\n"
+                "child = subprocess.Popen([sys.executable, '-c', "
+                "'import time; time.sleep(30)'])\n"
+                f"pathlib.Path({pid_path!r}).write_text("
+                "str(child.pid), encoding='ascii')\n"
+                "time.sleep(30)\n"
+            )
+            child_pid = None
+            try:
+                with use_cancel_checker(
+                    lambda: os.path.exists(pid_path)
+                ):
+                    result = run_captured(
+                        [sys.executable, "-c", code],
+                        timeout_seconds=10,
+                        max_output=100,
+                    )
+                self.assertIn("已取消", result)
+                with open(pid_path, encoding="ascii") as f:
+                    child_pid = int(f.read())
+
+                deadline = time.monotonic() + 2
+                while _process_is_alive(child_pid) and time.monotonic() < deadline:
+                    time.sleep(0.05)
+                self.assertFalse(_process_is_alive(child_pid))
+            finally:
+                if child_pid and _process_is_alive(child_pid):
+                    os.kill(child_pid, signal.SIGTERM)
+
+
+class TestExecutePowershellConfirmation(unittest.TestCase):
+    def test_safe_command_no_confirmation(self):
+        self.assertFalse(
+            execute_powershell.needs_confirmation({"command": "Get-Date"})
+        )
+
+    def test_dangerous_command_confirmation(self):
+        self.assertTrue(
+            execute_powershell.needs_confirmation({"command": "Remove-Item a.txt"})
+        )
+
+    def test_forbidden_command(self):
+        self.assertTrue(
+            execute_powershell.is_forbidden({"command": "Format-Volume C:"})
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

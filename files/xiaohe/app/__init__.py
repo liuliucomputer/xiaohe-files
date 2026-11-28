@@ -1,1 +1,1 @@
-IiIi5bCP5L2V77yIeGlhb2hl77yJ5pm66IO95Yqp5omL5YWl5Y+j5bGC77yI6KGo546w5bGC77yMUHlTaWRlNiBVSSAvIOijhemFjSAvIOaJk+WMhe+8ieOAgiIiIgo=
+"""小何（xiaohe）智能助手入口层（表现层，PySide6 UI / 装配 / 打包）。"""

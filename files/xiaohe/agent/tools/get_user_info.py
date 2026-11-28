@@ -1,1 +1,20 @@
-IiIiYWdlbnQvdG9vbHMvZ2V0X3VzZXJfaW5mby5wee+8muivu+WPlueUqOaIt+S/oeaBr+W3peWFt++8iOmVv+acn+iusOW/hu+8ieOAgiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpOQU1FID0gImdldF91c2VyX2luZm8iCkRFU0NSSVBUSU9OID0gIuS7jumVv+acn+iusOW/huS4reivu+WPluafkOadoeeUqOaIt+S4quS6uuS/oeaBr+aIluS5oOaDr+OAgiIKUEFSQU1FVEVSUyA9IHsKICAgICJ0eXBlIjogIm9iamVjdCIsCiAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAia2V5IjogeyJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICLopoHmn6Xor6LnmoTkv6Hmga/plK7lkI3vvIzlpoLjgIzlp5PlkI3jgI3jgIzogYzkuJrjgI3jgIzllpzmrKLnmoTpopzoibLjgI0ifSwKICAgIH0sCiAgICAicmVxdWlyZWQiOiBbImtleSJdLAp9CgoKZGVmIHJ1bihrZXk6IHN0ciwgbWVtb3J5PU5vbmUsICoqX2t3YXJncykgLT4gc3RyOgogICAgIiIi5LuO6ZW/5pyf6K6w5b+G6K+75Y+W5oyH5a6aIGtlee+8jOacquaJvuWIsOaXtui/lOWbnuaPkOekuuOAgiIiIgogICAgdmFsdWUgPSBtZW1vcnkuZ2V0KGtleSkgaWYgbWVtb3J5IGVsc2UgTm9uZQogICAgaWYgdmFsdWUgaXMgTm9uZToKICAgICAgICByZXR1cm4gZiLmnKrmib7liLDlhbPkuo7jgIx7a2V5feOAjeeahOiusOW9leOAgiIKICAgIHJldHVybiBmIntrZXl977yae3ZhbHVlfSIK
+"""agent/tools/get_user_info.py：读取用户信息工具（长期记忆）。"""
+from __future__ import annotations
+
+NAME = "get_user_info"
+DESCRIPTION = "从长期记忆中读取某条用户个人信息或习惯。"
+PARAMETERS = {
+    "type": "object",
+    "properties": {
+        "key": {"type": "string", "description": "要查询的信息键名，如「姓名」「职业」「喜欢的颜色」"},
+    },
+    "required": ["key"],
+}
+
+
+def run(key: str, memory=None, **_kwargs) -> str:
+    """从长期记忆读取指定 key，未找到时返回提示。"""
+    value = memory.get(key) if memory else None
+    if value is None:
+        return f"未找到关于「{key}」的记录。"
+    return f"{key}：{value}"

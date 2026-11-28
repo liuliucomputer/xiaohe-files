@@ -1,1 +1,43 @@
-IiIiY29yZS9lbnYucHnvvJouZW52IOaWh+S7tuivu+WPluS4juWGmeWFpeOAggoK5oqKIC5lbnYg5Lit55qE6ZSu5YC85a+56Kej5p6Q5ZCO5YaZ5YWlIG9zLmVudmlyb27vvIjmlofku7blgLzkvJjlhYjkuo7lt7LmnInnjq/looPlj5jph4/vvInjgIIK5LuF5aSE55CGIGBLRVk9VkFMVUVgIOS4jiBgI2Ag5rOo6YeK6KGM77yb5LiN5YGa57G75Z6L5o6o5pat77yM5omA5pyJ5YC85L+d5oyB5a2X56ym5Liy44CCCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBPcHRpb25hbAoKCmRlZiBsb2FkX2VudihwYXRoOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gTm9uZToKICAgICIiIuino+aekCAuZW52IOaWh+S7tuW5tuaKiumUruWAvOWGmeWFpSBvcy5lbnZpcm9u77yI5paH5Lu25YC85LyY5YWI77yJ44CCCgogICAg5Y+C5pWw77yaCiAgICAgICAgcGF0aDogLmVudiDmlofku7bot6/lvoTvvJvnvLrnnIHml7bkuLogTm9uZe+8jOihqOekuuS4jeivu+S7u+S9leaWh+S7tuOAggogICAg6KGM5Li677yaCiAgICAgICAgLSDmlofku7bkuI3lrZjlnKjml7bpnZnpu5jov5Tlm57vvIzkuI3mipvlvILluLjjgIIKICAgICAgICAtIOi3s+i/h+epuuihjOS4juS7pSBgI2Ag5byA5aS055qE5rOo6YeK6KGM44CCCiAgICAgICAgLSBgS0VZPVZBTFVFYCDlvaLlvI/lhpnlhaUgb3MuZW52aXJvbu+8m+iLpeW3suWtmOWcqOWQjOWQjeeOr+Wig+WPmOmHj++8jOaWh+S7tuWAvOimhuebluS5i+OAggogICAgICAgIC0g6KGM5YaFIGAjIOazqOmHimDvvIjlgLzlkI7luKbnqbrmoLzlho3mjqUgYCNg77yJ5Lya6KKr5Yml56a744CCCiAgICAiIiIKICAgIGlmIG5vdCBwYXRoOgogICAgICAgIHJldHVybgogICAgcCA9IFBhdGgocGF0aCkKICAgIGlmIG5vdCBwLmlzX2ZpbGUoKToKICAgICAgICByZXR1cm4KICAgIGZvciByYXcgaW4gcC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04Iikuc3BsaXRsaW5lcygpOgogICAgICAgIGxpbmUgPSByYXcuc3RyaXAoKQogICAgICAgIGlmIG5vdCBsaW5lIG9yIGxpbmUuc3RhcnRzd2l0aCgiIyIpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgICMg5Yml56a76KGM5YaF5rOo6YeK77yI5YC85ZCO56m65qC8ICsgIyDop4bkuLrms6jph4rvvIkKICAgICAgICBpZiAiICMiIGluIGxpbmU6CiAgICAgICAgICAgIGxpbmUgPSBsaW5lLnNwbGl0KCIgIyIsIDEpWzBdLnN0cmlwKCkKICAgICAgICBpZiAiPSIgbm90IGluIGxpbmU6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAga2V5LCBfLCB2YWx1ZSA9IGxpbmUucGFydGl0aW9uKCI9IikKICAgICAgICBrZXkgPSBrZXkuc3RyaXAoKQogICAgICAgIHZhbHVlID0gdmFsdWUuc3RyaXAoKQogICAgICAgIGlmIG5vdCBrZXk6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgb3MuZW52aXJvbltrZXldID0gdmFsdWUK
+"""core/env.py：.env 文件读取与写入。
+
+把 .env 中的键值对解析后写入 os.environ（文件值优先于已有环境变量）。
+仅处理 `KEY=VALUE` 与 `#` 注释行；不做类型推断，所有值保持字符串。
+"""
+from __future__ import annotations
+
+import os
+from pathlib import Path
+from typing import Optional
+
+
+def load_env(path: Optional[str] = None) -> None:
+    """解析 .env 文件并把键值写入 os.environ（文件值优先）。
+
+    参数：
+        path: .env 文件路径；缺省时为 None，表示不读任何文件。
+    行为：
+        - 文件不存在时静默返回，不抛异常。
+        - 跳过空行与以 `#` 开头的注释行。
+        - `KEY=VALUE` 形式写入 os.environ；若已存在同名环境变量，文件值覆盖之。
+        - 行内 `# 注释`（值后带空格再接 `#`）会被剥离。
+    """
+    if not path:
+        return
+    p = Path(path)
+    if not p.is_file():
+        return
+    for raw in p.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        # 剥离行内注释（值后空格 + # 视为注释）
+        if " #" in line:
+            line = line.split(" #", 1)[0].strip()
+        if "=" not in line:
+            continue
+        key, _, value = line.partition("=")
+        key = key.strip()
+        value = value.strip()
+        if not key:
+            continue
+        os.environ[key] = value

@@ -1,1 +1,23 @@
-QGVjaG8gb2ZmDQpzZXRsb2NhbA0KY2hjcCA2NTAwMSA+bnVsDQp0aXRsZSBYaWFvaGUgRGV2DQpjZCAvZCAiJX5kcDAiDQoNCmlmIG5vdCBleGlzdCAiLnZlbnZcU2NyaXB0c1xweXRob24uZXhlIiAoDQogICAgZWNobyBbRVJST1JdIFZpcnR1YWwgZW52aXJvbm1lbnQgbm90IGZvdW5kOg0KICAgIGVjaG8gJX5kcDAudmVudg0KICAgIHBhdXNlDQogICAgZXhpdCAvYiAxDQopDQoNCiIudmVudlxTY3JpcHRzXHB5dGhvbi5leGUiICJzY3JpcHRzXGxhdW5jaF9jaGF0LnB5IiAlKg0Kc2V0ICJleGl0X2NvZGU9JWVycm9ybGV2ZWwlIg0KDQppZiBub3QgIiVleGl0X2NvZGUlIj09IjAiICgNCiAgICBlY2hvLg0KICAgIGVjaG8gW0VSUk9SXSBYaWFvaGUgZXhpdGVkIHdpdGggY29kZSAlZXhpdF9jb2RlJS4NCiAgICBwYXVzZQ0KKQ0KDQpleGl0IC9iICVleGl0X2NvZGUlDQo=
+@echo off
+setlocal
+chcp 65001 >nul
+title Xiaohe Dev
+cd /d "%~dp0"
+
+if not exist ".venv\Scripts\python.exe" (
+    echo [ERROR] Virtual environment not found:
+    echo %~dp0.venv
+    pause
+    exit /b 1
+)
+
+".venv\Scripts\python.exe" "scripts\launch_chat.py" %*
+set "exit_code=%errorlevel%"
+
+if not "%exit_code%"=="0" (
+    echo.
+    echo [ERROR] Xiaohe exited with code %exit_code%.
+    pause
+)
+
+exit /b %exit_code%

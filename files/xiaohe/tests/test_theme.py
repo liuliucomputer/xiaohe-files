@@ -1,1 +1,45 @@
-IiIiYXBwLnVpLnRoZW1lIOeahOWNleWFg+a1i+ivleOAgiIiIgppbXBvcnQgdW5pdHRlc3QKCmZyb20gYXBwLnVpIGltcG9ydCB0aGVtZQoKCmNsYXNzIFRlc3RUaGVtZSh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9saWdodF90aGVtZV9rZXlfdmFsdWVzKHNlbGYpOgogICAgICAgIHQgPSB0aGVtZS5MSUdIVAogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwodFsid2luZG93X2JnIl0sICIjRjVGNkZBIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHRbInVzZXJfYmciXSwgIiNFOEVBRUYiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwodFsidXNlcl9mZyJdLCAiIzFGMjMyOSIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh0WyJ1c2VyX3JhZGl1cyJdLCAiNXB4IikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHRbInVzZXJfcGFkZGluZyJdLCAiM3B4IDhweCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh0WyJzZW5kX2JnIl0sICIjMDA3OEQ0IikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHRbImNvbWJvX2hvdmVyX2JnIl0sICIjRDhEQ0U1IikKCiAgICBkZWYgdGVzdF9kYXJrX3RoZW1lX2tleV92YWx1ZXMoc2VsZik6CiAgICAgICAgZCA9IHRoZW1lLkRBUksKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGRbIndpbmRvd19iZyJdLCAiIzFFMUUxRSIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChkWyJ1c2VyX2JnIl0sICIjMzgzODM4IikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGRbInVzZXJfZmciXSwgIiNGRkZGRkYiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZFsiYXNzaXN0YW50X2ZnIl0sICIjRThFOEU4IikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGRbImNvbWJvX2hvdmVyX2JnIl0sICIjNEU0RTUyIikKCiAgICBkZWYgdGVzdF9nZXRfdGhlbWUoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRJcyh0aGVtZS5nZXRfdGhlbWUoVHJ1ZSksIHRoZW1lLkRBUkspCiAgICAgICAgc2VsZi5hc3NlcnRJcyh0aGVtZS5nZXRfdGhlbWUoRmFsc2UpLCB0aGVtZS5MSUdIVCkKCiAgICBkZWYgdGVzdF9hY2NlbnRfaG92ZXJfbGlnaHRlbl8xMihzZWxmKToKICAgICAgICAjICMwMDc4RDQg5LquMTIlID0+ICgwLDEyMCwyMTIpIC0+IOWKoCAoMjU1LSopICogMC4xMgogICAgICAgIHIgPSByb3VuZCgwICsgMjU1ICogMC4xMikgICMgMzEKICAgICAgICBnID0gcm91bmQoMTIwICsgMTM1ICogMC4xMikgICMgMTM2CiAgICAgICAgYiA9IHJvdW5kKDIxMiArIDQzICogMC4xMikgICMgMjE3CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh0aGVtZS5hY2NlbnRfaG92ZXIoKSwgIiN7OjAyWH17OjAyWH17OjAyWH0iLmZvcm1hdChyLCBnLCBiKSkKCiAgICBkZWYgdGVzdF9hY2NlbnRfcHJlc3NlZF9kYXJrZW5fMjAoc2VsZik6CiAgICAgICAgciA9IHJvdW5kKDAgKiAwLjgpCiAgICAgICAgZyA9IHJvdW5kKDEyMCAqIDAuOCkKICAgICAgICBiID0gcm91bmQoMjEyICogMC44KQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwodGhlbWUuYWNjZW50X3ByZXNzZWQoKSwgIiN7OjAyWH17OjAyWH17OjAyWH0iLmZvcm1hdChyLCBnLCBiKSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdW5pdHRlc3QubWFpbigpCg==
+"""app.ui.theme 的单元测试。"""
+import unittest
+
+from app.ui import theme
+
+
+class TestTheme(unittest.TestCase):
+    def test_light_theme_key_values(self):
+        t = theme.LIGHT
+        self.assertEqual(t["window_bg"], "#F5F6FA")
+        self.assertEqual(t["user_bg"], "#E8EAEF")
+        self.assertEqual(t["user_fg"], "#1F2329")
+        self.assertEqual(t["user_radius"], "5px")
+        self.assertEqual(t["user_padding"], "3px 8px")
+        self.assertEqual(t["send_bg"], "#0078D4")
+        self.assertEqual(t["combo_hover_bg"], "#D8DCE5")
+
+    def test_dark_theme_key_values(self):
+        d = theme.DARK
+        self.assertEqual(d["window_bg"], "#1E1E1E")
+        self.assertEqual(d["user_bg"], "#383838")
+        self.assertEqual(d["user_fg"], "#FFFFFF")
+        self.assertEqual(d["assistant_fg"], "#E8E8E8")
+        self.assertEqual(d["combo_hover_bg"], "#4E4E52")
+
+    def test_get_theme(self):
+        self.assertIs(theme.get_theme(True), theme.DARK)
+        self.assertIs(theme.get_theme(False), theme.LIGHT)
+
+    def test_accent_hover_lighten_12(self):
+        # #0078D4 亮12% => (0,120,212) -> 加 (255-*) * 0.12
+        r = round(0 + 255 * 0.12)  # 31
+        g = round(120 + 135 * 0.12)  # 136
+        b = round(212 + 43 * 0.12)  # 217
+        self.assertEqual(theme.accent_hover(), "#{:02X}{:02X}{:02X}".format(r, g, b))
+
+    def test_accent_pressed_darken_20(self):
+        r = round(0 * 0.8)
+        g = round(120 * 0.8)
+        b = round(212 * 0.8)
+        self.assertEqual(theme.accent_pressed(), "#{:02X}{:02X}{:02X}".format(r, g, b))
+
+
+if __name__ == "__main__":
+    unittest.main()

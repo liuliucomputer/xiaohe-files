@@ -1,1 +1,1 @@
-IiIic2FmZV9wcmludOOAgXN0ZGlvIFVURi04IOmHjemFjeOAgiIiIgo=
+"""safe_print、stdio UTF-8 重配。"""

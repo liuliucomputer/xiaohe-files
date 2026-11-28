@@ -1,1 +1,196 @@
-IiIi5Y+X5o6n5a2Q6L+b56iL5omn6KGM5LiO5Y+W5raI5aSE55CG44CCIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBjdHlwZXMKaW1wb3J0IG9zCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0aW1lCmZyb20gdHlwaW5nIGltcG9ydCBTZXF1ZW5jZQoKZnJvbSBhZ2VudC50b29scy5jYW5jZWxsYXRpb24gaW1wb3J0IGlzX2NhbmNlbGxlZAoKCl9FTlZfQUxMT1dMSVNUID0gewogICAgIkNPTVNQRUMiLAogICAgIk5VTUJFUl9PRl9QUk9DRVNTT1JTIiwKICAgICJPUyIsCiAgICAiUEFUSCIsCiAgICAiUEFUSEVYVCIsCiAgICAiUFJPQ0VTU09SX0FSQ0hJVEVDVFVSRSIsCiAgICAiUFJPQ0VTU09SX0lERU5USUZJRVIiLAogICAgIlNZU1RFTURSSVZFIiwKICAgICJTWVNURU1ST09UIiwKICAgICJURU1QIiwKICAgICJUTVAiLAogICAgIldJTkRJUiIsCn0KCgpjbGFzcyBfV2luZG93c0pvYjoKICAgICIiIldpbmRvd3MgSm9iIE9iamVjdO+8jOehruS/neWPlua2iOaXtue7iOatouaVtOajteWtkOi/m+eoi+agkeOAgiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmKSAtPiBOb25lOgogICAgICAgIHNlbGYuX2hhbmRsZSA9IE5vbmUKICAgICAgICBpZiBvcy5uYW1lICE9ICJudCI6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIGtlcm5lbDMyID0gY3R5cGVzLndpbmRsbC5rZXJuZWwzMgogICAgICAgIGtlcm5lbDMyLkNyZWF0ZUpvYk9iamVjdFcucmVzdHlwZSA9IGN0eXBlcy5jX3ZvaWRfcAogICAgICAgIGhhbmRsZSA9IGtlcm5lbDMyLkNyZWF0ZUpvYk9iamVjdFcoTm9uZSwgTm9uZSkKICAgICAgICBpZiBub3QgaGFuZGxlOgogICAgICAgICAgICByZXR1cm4KCiAgICAgICAgaW5mb3JtYXRpb24gPSBfSk9CT0JKRUNUX0VYVEVOREVEX0xJTUlUX0lORk9STUFUSU9OKCkKICAgICAgICBpbmZvcm1hdGlvbi5CYXNpY0xpbWl0SW5mb3JtYXRpb24uTGltaXRGbGFncyA9IDB4MDAwMDIwMDAKICAgICAgICBjb25maWd1cmVkID0ga2VybmVsMzIuU2V0SW5mb3JtYXRpb25Kb2JPYmplY3QoCiAgICAgICAgICAgIGN0eXBlcy5jX3ZvaWRfcChoYW5kbGUpLAogICAgICAgICAgICA5LAogICAgICAgICAgICBjdHlwZXMuYnlyZWYoaW5mb3JtYXRpb24pLAogICAgICAgICAgICBjdHlwZXMuc2l6ZW9mKGluZm9ybWF0aW9uKSwKICAgICAgICApCiAgICAgICAgaWYgbm90IGNvbmZpZ3VyZWQ6CiAgICAgICAgICAgIGtlcm5lbDMyLkNsb3NlSGFuZGxlKGN0eXBlcy5jX3ZvaWRfcChoYW5kbGUpKQogICAgICAgICAgICByZXR1cm4KICAgICAgICBzZWxmLl9oYW5kbGUgPSBoYW5kbGUKCiAgICBkZWYgYXNzaWduKHNlbGYsIHByb2M6IHN1YnByb2Nlc3MuUG9wZW4pIC0+IE5vbmU6CiAgICAgICAgIiIi5oqK5Yia5ZCv5Yqo55qE6L+b56iL5Yqg5YWlIEpvYuOAgiIiIgogICAgICAgIGlmIG5vdCBzZWxmLl9oYW5kbGU6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIGtlcm5lbDMyID0gY3R5cGVzLndpbmRsbC5rZXJuZWwzMgogICAgICAgIGFzc2lnbmVkID0ga2VybmVsMzIuQXNzaWduUHJvY2Vzc1RvSm9iT2JqZWN0KAogICAgICAgICAgICBjdHlwZXMuY192b2lkX3Aoc2VsZi5faGFuZGxlKSwKICAgICAgICAgICAgY3R5cGVzLmNfdm9pZF9wKGludChwcm9jLl9oYW5kbGUpKSwKICAgICAgICApCiAgICAgICAgaWYgbm90IGFzc2lnbmVkOgogICAgICAgICAgICBzZWxmLmNsb3NlKCkKCiAgICBkZWYgdGVybWluYXRlKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgIiIi57uI5q2iIEpvYiDkuK3lhajpg6jov5vnqIvlubblhbPpl63lj6Xmn4TjgIIiIiIKICAgICAgICBpZiBub3Qgc2VsZi5faGFuZGxlOgogICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICBrZXJuZWwzMiA9IGN0eXBlcy53aW5kbGwua2VybmVsMzIKICAgICAgICB0ZXJtaW5hdGVkID0gYm9vbCgKICAgICAgICAgICAga2VybmVsMzIuVGVybWluYXRlSm9iT2JqZWN0KAogICAgICAgICAgICAgICAgY3R5cGVzLmNfdm9pZF9wKHNlbGYuX2hhbmRsZSksCiAgICAgICAgICAgICAgICAxLAogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIHNlbGYuY2xvc2UoKQogICAgICAgIHJldHVybiB0ZXJtaW5hdGVkCgogICAgZGVmIGNsb3NlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgaWYgc2VsZi5faGFuZGxlOgogICAgICAgICAgICBjdHlwZXMud2luZGxsLmtlcm5lbDMyLkNsb3NlSGFuZGxlKGN0eXBlcy5jX3ZvaWRfcChzZWxmLl9oYW5kbGUpKQogICAgICAgICAgICBzZWxmLl9oYW5kbGUgPSBOb25lCgoKY2xhc3MgX0lPX0NPVU5URVJTKGN0eXBlcy5TdHJ1Y3R1cmUpOgogICAgX2ZpZWxkc18gPSBbCiAgICAgICAgKCJSZWFkT3BlcmF0aW9uQ291bnQiLCBjdHlwZXMuY191bG9uZ2xvbmcpLAogICAgICAgICgiV3JpdGVPcGVyYXRpb25Db3VudCIsIGN0eXBlcy5jX3Vsb25nbG9uZyksCiAgICAgICAgKCJPdGhlck9wZXJhdGlvbkNvdW50IiwgY3R5cGVzLmNfdWxvbmdsb25nKSwKICAgICAgICAoIlJlYWRUcmFuc2ZlckNvdW50IiwgY3R5cGVzLmNfdWxvbmdsb25nKSwKICAgICAgICAoIldyaXRlVHJhbnNmZXJDb3VudCIsIGN0eXBlcy5jX3Vsb25nbG9uZyksCiAgICAgICAgKCJPdGhlclRyYW5zZmVyQ291bnQiLCBjdHlwZXMuY191bG9uZ2xvbmcpLAogICAgXQoKCmNsYXNzIF9KT0JPQkpFQ1RfQkFTSUNfTElNSVRfSU5GT1JNQVRJT04oY3R5cGVzLlN0cnVjdHVyZSk6CiAgICBfZmllbGRzXyA9IFsKICAgICAgICAoIlBlclByb2Nlc3NVc2VyVGltZUxpbWl0IiwgY3R5cGVzLmNfbG9uZ2xvbmcpLAogICAgICAgICgiUGVySm9iVXNlclRpbWVMaW1pdCIsIGN0eXBlcy5jX2xvbmdsb25nKSwKICAgICAgICAoIkxpbWl0RmxhZ3MiLCBjdHlwZXMuY191bG9uZyksCiAgICAgICAgKCJNaW5pbXVtV29ya2luZ1NldFNpemUiLCBjdHlwZXMuY19zaXplX3QpLAogICAgICAgICgiTWF4aW11bVdvcmtpbmdTZXRTaXplIiwgY3R5cGVzLmNfc2l6ZV90KSwKICAgICAgICAoIkFjdGl2ZVByb2Nlc3NMaW1pdCIsIGN0eXBlcy5jX3Vsb25nKSwKICAgICAgICAoIkFmZmluaXR5IiwgY3R5cGVzLmNfc2l6ZV90KSwKICAgICAgICAoIlByaW9yaXR5Q2xhc3MiLCBjdHlwZXMuY191bG9uZyksCiAgICAgICAgKCJTY2hlZHVsaW5nQ2xhc3MiLCBjdHlwZXMuY191bG9uZyksCiAgICBdCgoKY2xhc3MgX0pPQk9CSkVDVF9FWFRFTkRFRF9MSU1JVF9JTkZPUk1BVElPTihjdHlwZXMuU3RydWN0dXJlKToKICAgIF9maWVsZHNfID0gWwogICAgICAgICgiQmFzaWNMaW1pdEluZm9ybWF0aW9uIiwgX0pPQk9CSkVDVF9CQVNJQ19MSU1JVF9JTkZPUk1BVElPTiksCiAgICAgICAgKCJJb0luZm8iLCBfSU9fQ09VTlRFUlMpLAogICAgICAgICgiUHJvY2Vzc01lbW9yeUxpbWl0IiwgY3R5cGVzLmNfc2l6ZV90KSwKICAgICAgICAoIkpvYk1lbW9yeUxpbWl0IiwgY3R5cGVzLmNfc2l6ZV90KSwKICAgICAgICAoIlBlYWtQcm9jZXNzTWVtb3J5VXNlZCIsIGN0eXBlcy5jX3NpemVfdCksCiAgICAgICAgKCJQZWFrSm9iTWVtb3J5VXNlZCIsIGN0eXBlcy5jX3NpemVfdCksCiAgICBdCgoKZGVmIHNhZmVfZW52aXJvbm1lbnQoKSAtPiBkaWN0W3N0ciwgc3RyXToKICAgICIiIuaehOmAoOS4jeWMheWQq+W6lOeUqOWvhumSpeetieaVj+aEn+WAvOeahOWtkOi/m+eoi+eOr+Wig+OAgiIiIgogICAgZW52ID0gewogICAgICAgIGtleTogdmFsdWUKICAgICAgICBmb3Iga2V5LCB2YWx1ZSBpbiBvcy5lbnZpcm9uLml0ZW1zKCkKICAgICAgICBpZiBrZXkudXBwZXIoKSBpbiBfRU5WX0FMTE9XTElTVAogICAgfQogICAgZW52WyJQWVRIT05JT0VOQ09ESU5HIl0gPSAidXRmLTgiCiAgICBlbnZbIlBZVEhPTlVURjgiXSA9ICIxIgogICAgcmV0dXJuIGVudgoKCmRlZiBydW5fY2FwdHVyZWQoCiAgICBhcmdzOiBTZXF1ZW5jZVtzdHJdLAogICAgKiwKICAgIHRpbWVvdXRfc2Vjb25kczogZmxvYXQsCiAgICBtYXhfb3V0cHV0OiBpbnQsCikgLT4gc3RyOgogICAgIiIi6L+Q6KGM5a2Q6L+b56iL77yM5pSv5oyB6LaF5pe244CB5Y+W5raI5ZKM6L6T5Ye65oiq5pat44CCIiIiCiAgICBjcmVhdGlvbmZsYWdzID0gKAogICAgICAgIGdldGF0dHIoc3VicHJvY2VzcywgIkNSRUFURV9OT19XSU5ET1ciLCAwKQogICAgICAgIGlmIG9zLm5hbWUgPT0gIm50IgogICAgICAgIGVsc2UgMAogICAgKQogICAgam9iID0gX1dpbmRvd3NKb2IoKQogICAgdHJ5OgogICAgICAgIHByb2MgPSBzdWJwcm9jZXNzLlBvcGVuKAogICAgICAgICAgICBsaXN0KGFyZ3MpLAogICAgICAgICAgICBzdGRvdXQ9c3VicHJvY2Vzcy5QSVBFLAogICAgICAgICAgICBzdGRlcnI9c3VicHJvY2Vzcy5QSVBFLAogICAgICAgICAgICB0ZXh0PVRydWUsCiAgICAgICAgICAgIGVuY29kaW5nPSJ1dGYtOCIsCiAgICAgICAgICAgIGVycm9ycz0icmVwbGFjZSIsCiAgICAgICAgICAgIGVudj1zYWZlX2Vudmlyb25tZW50KCksCiAgICAgICAgICAgIGNyZWF0aW9uZmxhZ3M9Y3JlYXRpb25mbGFncywKICAgICAgICApCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIGpvYi5jbG9zZSgpCiAgICAgICAgcmFpc2UKICAgIGpvYi5hc3NpZ24ocHJvYykKICAgIHN0YXJ0ZWQgPSB0aW1lLm1vbm90b25pYygpCgogICAgd2hpbGUgVHJ1ZToKICAgICAgICBpZiBpc19jYW5jZWxsZWQoKToKICAgICAgICAgICAgX2tpbGwocHJvYywgam9iKQogICAgICAgICAgICByZXR1cm4gIumUmeivr++8muaJp+ihjOW3suWPlua2iOOAgiIKICAgICAgICByZW1haW5pbmcgPSB0aW1lb3V0X3NlY29uZHMgLSAodGltZS5tb25vdG9uaWMoKSAtIHN0YXJ0ZWQpCiAgICAgICAgaWYgcmVtYWluaW5nIDw9IDA6CiAgICAgICAgICAgIF9raWxsKHByb2MsIGpvYikKICAgICAgICAgICAgcmV0dXJuIGYi6ZSZ6K+v77ya5omn6KGM6LaF5pe277yIPnt0aW1lb3V0X3NlY29uZHM6Z31z77yJIgogICAgICAgIHRyeToKICAgICAgICAgICAgc3Rkb3V0LCBzdGRlcnIgPSBwcm9jLmNvbW11bmljYXRlKHRpbWVvdXQ9bWluKDAuMiwgcmVtYWluaW5nKSkKICAgICAgICAgICAgYnJlYWsKICAgICAgICBleGNlcHQgc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZDoKICAgICAgICAgICAgY29udGludWUKCiAgICBqb2IuY2xvc2UoKQogICAgb3V0cHV0ID0gc3Rkb3V0IG9yICIiCiAgICBpZiBwcm9jLnJldHVybmNvZGUgIT0gMDoKICAgICAgICBvdXRwdXQgKz0gZiJcblvpgIDlh7rnoIEge3Byb2MucmV0dXJuY29kZX1dICIgKyAoc3RkZXJyIG9yICIiKQogICAgaWYgbGVuKG91dHB1dCkgPiBtYXhfb3V0cHV0OgogICAgICAgIG91dHB1dCA9IG91dHB1dFs6bWF4X291dHB1dF0gKyBmIlxuLi4uKOW3suaIquaWre+8jOWOnyB7bGVuKG91dHB1dCl9IOWtlykiCiAgICByZXR1cm4gb3V0cHV0LnN0cmlwKCkgb3IgIijml6DovpPlh7opIgoKCmRlZiBfa2lsbChwcm9jOiBzdWJwcm9jZXNzLlBvcGVuLCBqb2I6IF9XaW5kb3dzSm9iKSAtPiBOb25lOgogICAgIiIi57uI5q2iIEpvYiDkuK3mlbTmo7Xov5vnqIvmoJHvvIzlubblm57mlLblvZPliY3lrZDov5vnqIvlj6Xmn4TjgIIiIiIKICAgIHRlcm1pbmF0ZWQgPSBqb2IudGVybWluYXRlKCkKICAgIGlmIG5vdCB0ZXJtaW5hdGVkIGFuZCBwcm9jLnBvbGwoKSBpcyBOb25lOgogICAgICAgIHByb2Mua2lsbCgpCiAgICB0cnk6CiAgICAgICAgcHJvYy5jb21tdW5pY2F0ZSh0aW1lb3V0PTIpCiAgICBleGNlcHQgc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZDoKICAgICAgICBwcm9jLmtpbGwoKQo=
+"""受控子进程执行与取消处理。"""
+from __future__ import annotations
+
+import ctypes
+import os
+import subprocess
+import time
+from typing import Sequence
+
+from agent.tools.cancellation import is_cancelled
+
+
+_ENV_ALLOWLIST = {
+    "COMSPEC",
+    "NUMBER_OF_PROCESSORS",
+    "OS",
+    "PATH",
+    "PATHEXT",
+    "PROCESSOR_ARCHITECTURE",
+    "PROCESSOR_IDENTIFIER",
+    "SYSTEMDRIVE",
+    "SYSTEMROOT",
+    "TEMP",
+    "TMP",
+    "WINDIR",
+}
+
+
+class _WindowsJob:
+    """Windows Job Object，确保取消时终止整棵子进程树。"""
+
+    def __init__(self) -> None:
+        self._handle = None
+        if os.name != "nt":
+            return
+        kernel32 = ctypes.windll.kernel32
+        kernel32.CreateJobObjectW.restype = ctypes.c_void_p
+        handle = kernel32.CreateJobObjectW(None, None)
+        if not handle:
+            return
+
+        information = _JOBOBJECT_EXTENDED_LIMIT_INFORMATION()
+        information.BasicLimitInformation.LimitFlags = 0x00002000
+        configured = kernel32.SetInformationJobObject(
+            ctypes.c_void_p(handle),
+            9,
+            ctypes.byref(information),
+            ctypes.sizeof(information),
+        )
+        if not configured:
+            kernel32.CloseHandle(ctypes.c_void_p(handle))
+            return
+        self._handle = handle
+
+    def assign(self, proc: subprocess.Popen) -> None:
+        """把刚启动的进程加入 Job。"""
+        if not self._handle:
+            return
+        kernel32 = ctypes.windll.kernel32
+        assigned = kernel32.AssignProcessToJobObject(
+            ctypes.c_void_p(self._handle),
+            ctypes.c_void_p(int(proc._handle)),
+        )
+        if not assigned:
+            self.close()
+
+    def terminate(self) -> bool:
+        """终止 Job 中全部进程并关闭句柄。"""
+        if not self._handle:
+            return False
+        kernel32 = ctypes.windll.kernel32
+        terminated = bool(
+            kernel32.TerminateJobObject(
+                ctypes.c_void_p(self._handle),
+                1,
+            )
+        )
+        self.close()
+        return terminated
+
+    def close(self) -> None:
+        if self._handle:
+            ctypes.windll.kernel32.CloseHandle(ctypes.c_void_p(self._handle))
+            self._handle = None
+
+
+class _IO_COUNTERS(ctypes.Structure):
+    _fields_ = [
+        ("ReadOperationCount", ctypes.c_ulonglong),
+        ("WriteOperationCount", ctypes.c_ulonglong),
+        ("OtherOperationCount", ctypes.c_ulonglong),
+        ("ReadTransferCount", ctypes.c_ulonglong),
+        ("WriteTransferCount", ctypes.c_ulonglong),
+        ("OtherTransferCount", ctypes.c_ulonglong),
+    ]
+
+
+class _JOBOBJECT_BASIC_LIMIT_INFORMATION(ctypes.Structure):
+    _fields_ = [
+        ("PerProcessUserTimeLimit", ctypes.c_longlong),
+        ("PerJobUserTimeLimit", ctypes.c_longlong),
+        ("LimitFlags", ctypes.c_ulong),
+        ("MinimumWorkingSetSize", ctypes.c_size_t),
+        ("MaximumWorkingSetSize", ctypes.c_size_t),
+        ("ActiveProcessLimit", ctypes.c_ulong),
+        ("Affinity", ctypes.c_size_t),
+        ("PriorityClass", ctypes.c_ulong),
+        ("SchedulingClass", ctypes.c_ulong),
+    ]
+
+
+class _JOBOBJECT_EXTENDED_LIMIT_INFORMATION(ctypes.Structure):
+    _fields_ = [
+        ("BasicLimitInformation", _JOBOBJECT_BASIC_LIMIT_INFORMATION),
+        ("IoInfo", _IO_COUNTERS),
+        ("ProcessMemoryLimit", ctypes.c_size_t),
+        ("JobMemoryLimit", ctypes.c_size_t),
+        ("PeakProcessMemoryUsed", ctypes.c_size_t),
+        ("PeakJobMemoryUsed", ctypes.c_size_t),
+    ]
+
+
+def safe_environment() -> dict[str, str]:
+    """构造不包含应用密钥等敏感值的子进程环境。"""
+    env = {
+        key: value
+        for key, value in os.environ.items()
+        if key.upper() in _ENV_ALLOWLIST
+    }
+    env["PYTHONIOENCODING"] = "utf-8"
+    env["PYTHONUTF8"] = "1"
+    return env
+
+
+def run_captured(
+    args: Sequence[str],
+    *,
+    timeout_seconds: float,
+    max_output: int,
+) -> str:
+    """运行子进程，支持超时、取消和输出截断。"""
+    creationflags = (
+        getattr(subprocess, "CREATE_NO_WINDOW", 0)
+        if os.name == "nt"
+        else 0
+    )
+    job = _WindowsJob()
+    try:
+        proc = subprocess.Popen(
+            list(args),
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            env=safe_environment(),
+            creationflags=creationflags,
+        )
+    except Exception:
+        job.close()
+        raise
+    job.assign(proc)
+    started = time.monotonic()
+
+    while True:
+        if is_cancelled():
+            _kill(proc, job)
+            return "错误：执行已取消。"
+        remaining = timeout_seconds - (time.monotonic() - started)
+        if remaining <= 0:
+            _kill(proc, job)
+            return f"错误：执行超时（>{timeout_seconds:g}s）"
+        try:
+            stdout, stderr = proc.communicate(timeout=min(0.2, remaining))
+            break
+        except subprocess.TimeoutExpired:
+            continue
+
+    job.close()
+    output = stdout or ""
+    if proc.returncode != 0:
+        output += f"\n[退出码 {proc.returncode}] " + (stderr or "")
+    if len(output) > max_output:
+        output = output[:max_output] + f"\n...(已截断，原 {len(output)} 字)"
+    return output.strip() or "(无输出)"
+
+
+def _kill(proc: subprocess.Popen, job: _WindowsJob) -> None:
+    """终止 Job 中整棵进程树，并回收当前子进程句柄。"""
+    terminated = job.terminate()
+    if not terminated and proc.poll() is None:
+        proc.kill()
+    try:
+        proc.communicate(timeout=2)
+    except subprocess.TimeoutExpired:
+        proc.kill()

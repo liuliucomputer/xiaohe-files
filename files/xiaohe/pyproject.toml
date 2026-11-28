@@ -1,1 +1,25 @@
-W3Byb2plY3RdCm5hbWUgPSAieGlhb2hlIgp2ZXJzaW9uID0gIjAuMS4wIgpkZXNjcmlwdGlvbiA9ICLlpb3or77kvJjpgIkt5bCP5L2V77yaV2luZG93cyDmoYzpnaLmmbrog73liqnmiYvvvIhQeVNpZGU2ICsgTExNICsg6K+t6Z+z77yJIgpyZXF1aXJlcy1weXRob24gPSAiPj0zLjEwIgpkZXBlbmRlbmNpZXMgPSBbCiAgICAiUHlTaWRlNj49Ni41IiwKICAgICJvcGVuYWk+PTEuMCIsCiAgICAiaHR0cHg+PTAuMjciLAogICAgIndlYnNvY2tldHM+PTEyIiwKICAgICJudW1weT49MS4yNCIsCiAgICAic291bmRkZXZpY2U+PTAuNC42IiwKICAgICJrZXlyaW5nPj0yNCIsCiAgICAibWNwPj0yLjAsPDMiLAogICAgInNoZXJwYS1vbm54Pj0xLjEwIiwKXQoKW3Byb2plY3Qub3B0aW9uYWwtZGVwZW5kZW5jaWVzXQpidWlsZCA9IFsKICAgICJweWluc3RhbGxlcj49NiIsCl0KClt0b29sLnB5aW5zdGFsbGVyXQpub2NvbmZpcm0gPSB0cnVlCmNvbnNvbGUgPSBmYWxzZQo=
+[project]
+name = "xiaohe"
+version = "0.1.0"
+description = "好课优选-小何：Windows 桌面智能助手（PySide6 + LLM + 语音）"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.5",
+    "openai>=1.0",
+    "httpx>=0.27",
+    "websockets>=12",
+    "numpy>=1.24",
+    "sounddevice>=0.4.6",
+    "keyring>=24",
+    "mcp>=2.0,<3",
+    "sherpa-onnx>=1.10",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6",
+]
+
+[tool.pyinstaller]
+noconfirm = true
+console = false

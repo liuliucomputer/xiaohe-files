@@ -1,1 +1,1 @@
-IiIi572R57uc5pCc57Si5bel5YW377yI5b2T5YmN5Li65qih5ouf5pWw5o2u5a6e546w77yJ44CCIiIiCg==
+"""网络搜索工具（当前为模拟数据实现）。"""

@@ -1,1 +1,51 @@
-IiIiY29yZS5jb25maWcg5qih5Z2X55qE5Y2V5YWD5rWL6K+V44CCIiIiCmltcG9ydCBvcwppbXBvcnQgdW5pdHRlc3QKCmZyb20gY29yZSBpbXBvcnQgY29uZmlnCgoKY2xhc3MgVGVzdENvbmZpZyh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgc2V0VXAoc2VsZik6CiAgICAgICAgIyDkv53lrZjlubbmuIXnkIbnm7jlhbPnjq/looPlj5jph4/vvIzpgb/lhY3mtYvor5Xpl7Tnm7jkupLmsaHmn5MKICAgICAgICBzZWxmLl9zYXZlZCA9IHt9CiAgICAgICAgZm9yIGtleSBpbiAoIkRFRVBTRUVLX0FQSV9LRVkiLCAiREVFUFNFRUtfQkFTRSIsICJERUVQU0VFS19NT0RFTCIpOgogICAgICAgICAgICBzZWxmLl9zYXZlZFtrZXldID0gb3MuZW52aXJvbi5nZXQoa2V5KQogICAgICAgICAgICBvcy5lbnZpcm9uLnBvcChrZXksIE5vbmUpCgogICAgZGVmIHRlYXJEb3duKHNlbGYpOgogICAgICAgIGZvciBrZXksIHZhbCBpbiBzZWxmLl9zYXZlZC5pdGVtcygpOgogICAgICAgICAgICBpZiB2YWwgaXMgTm9uZToKICAgICAgICAgICAgICAgIG9zLmVudmlyb24ucG9wKGtleSwgTm9uZSkKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIG9zLmVudmlyb25ba2V5XSA9IHZhbAoKICAgIGRlZiB0ZXN0X2RlZmF1bHRzKHNlbGYpOgogICAgICAgICIiIuaOpeWPo+S4juaooeWei+e8uuecgeaXtuWbnuiQveWIsOaetuaehOaWh+aho+eahOm7mOiupOWAvOOAgiIiIgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoY29uZmlnLmRlZXBzZWVrX2Jhc2UoKSwgImh0dHBzOi8vYXBpLmRlZXBzZWVrLmNvbSIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChjb25maWcuZGVlcHNlZWtfbW9kZWwoKSwgImRlZXBzZWVrLWNoYXQiKQoKICAgIGRlZiB0ZXN0X2FwaV9rZXlfcGxhY2Vob2xkZXJfZW1wdHlfYnlfZGVmYXVsdChzZWxmKToKICAgICAgICAiIiJrZXkg5bCa5pyq5o+Q5L6b5pe26L+U5Zue56m65a2X56ym5Liy5Y2g5L2N44CCIiIiCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChjb25maWcuZGVlcHNlZWtfYXBpX2tleSgpLCAiIikKCiAgICBkZWYgdGVzdF92YWx1ZXNfZnJvbV9lbnYoc2VsZik6CiAgICAgICAgb3MuZW52aXJvblsiREVFUFNFRUtfQVBJX0tFWSJdID0gInNrLXRlc3QtMTIzIgogICAgICAgIG9zLmVudmlyb25bIkRFRVBTRUVLX0JBU0UiXSA9ICJodHRwczovL2N1c3RvbS5leGFtcGxlLmNvbS92MSIKICAgICAgICBvcy5lbnZpcm9uWyJERUVQU0VFS19NT0RFTCJdID0gImRlZXBzZWVrLXYzIgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoY29uZmlnLmRlZXBzZWVrX2FwaV9rZXkoKSwgInNrLXRlc3QtMTIzIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNvbmZpZy5kZWVwc2Vla19iYXNlKCksICJodHRwczovL2N1c3RvbS5leGFtcGxlLmNvbS92MSIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChjb25maWcuZGVlcHNlZWtfbW9kZWwoKSwgImRlZXBzZWVrLXYzIikKCiAgICBkZWYgdGVzdF9iYXNlX2VtcHR5X2Vudl9mYWxsc19iYWNrX3RvX2RlZmF1bHQoc2VsZik6CiAgICAgICAgb3MuZW52aXJvblsiREVFUFNFRUtfQkFTRSJdID0gIiIKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNvbmZpZy5kZWVwc2Vla19iYXNlKCksICJodHRwczovL2FwaS5kZWVwc2Vlay5jb20iKQoKICAgIGRlZiB0ZXN0X21pc3NpbmdfYXBpX2tleShzZWxmKToKICAgICAgICAiIiLnvLrlsJEgQVBJIGtleSDml7YgbWlzc2luZ19lbnYg5bqU5oql5ZGK6K+l6ZSu44CCIiIiCiAgICAgICAgbWlzc2luZyA9IGNvbmZpZy5taXNzaW5nX3JlcXVpcmVkX3N0YXJ0KCkKICAgICAgICBzZWxmLmFzc2VydEluKCJERUVQU0VFS19BUElfS0VZIiwgbWlzc2luZykKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdW5pdHRlc3QubWFpbigpCg==
+"""core.config 模块的单元测试。"""
+import os
+import unittest
+
+from core import config
+
+
+class TestConfig(unittest.TestCase):
+    def setUp(self):
+        # 保存并清理相关环境变量，避免测试间相互污染
+        self._saved = {}
+        for key in ("DEEPSEEK_API_KEY", "DEEPSEEK_BASE", "DEEPSEEK_MODEL"):
+            self._saved[key] = os.environ.get(key)
+            os.environ.pop(key, None)
+
+    def tearDown(self):
+        for key, val in self._saved.items():
+            if val is None:
+                os.environ.pop(key, None)
+            else:
+                os.environ[key] = val
+
+    def test_defaults(self):
+        """接口与模型缺省时回落到架构文档的默认值。"""
+        self.assertEqual(config.deepseek_base(), "https://api.deepseek.com")
+        self.assertEqual(config.deepseek_model(), "deepseek-chat")
+
+    def test_api_key_placeholder_empty_by_default(self):
+        """key 尚未提供时返回空字符串占位。"""
+        self.assertEqual(config.deepseek_api_key(), "")
+
+    def test_values_from_env(self):
+        os.environ["DEEPSEEK_API_KEY"] = "sk-test-123"
+        os.environ["DEEPSEEK_BASE"] = "https://custom.example.com/v1"
+        os.environ["DEEPSEEK_MODEL"] = "deepseek-v3"
+        self.assertEqual(config.deepseek_api_key(), "sk-test-123")
+        self.assertEqual(config.deepseek_base(), "https://custom.example.com/v1")
+        self.assertEqual(config.deepseek_model(), "deepseek-v3")
+
+    def test_base_empty_env_falls_back_to_default(self):
+        os.environ["DEEPSEEK_BASE"] = ""
+        self.assertEqual(config.deepseek_base(), "https://api.deepseek.com")
+
+    def test_missing_api_key(self):
+        """缺少 API key 时 missing_env 应报告该键。"""
+        missing = config.missing_required_start()
+        self.assertIn("DEEPSEEK_API_KEY", missing)
+
+
+if __name__ == "__main__":
+    unittest.main()

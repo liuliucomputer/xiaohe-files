@@ -1,1 +1,1 @@
-IiIi5ZSx5q2M6IO95Yqb6YCC6YWN44CCIiIiCg==
+"""唱歌能力适配。"""

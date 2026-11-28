@@ -1,1 +1,1 @@
-IiIiQVNSIOaKveixoeaOpeWPo++8iEFTUlByb3ZpZGVy77yJ44CCIiIiCg==
+"""ASR 抽象接口（ASRProvider）。"""

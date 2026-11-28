@@ -1,1 +1,38 @@
-IiIiYWdlbnQvdG9vbHMvZXhlY3V0ZV9weXRob24ucHnvvJpQeXRob24g6ISa5pys5omn6KGM5bel5YW344CCIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBzeXMKCmZyb20gYWdlbnQudG9vbHMuY29kZV9zYWZldHkgaW1wb3J0IGNoZWNrX2NvZGVfc2FmZXR5CmZyb20gYWdlbnQudG9vbHMuc3VicHJvY2Vzc19zYWZldHkgaW1wb3J0IHJ1bl9jYXB0dXJlZAoKTkFNRSA9ICJleGVjdXRlX3B5dGhvbiIKREVTQ1JJUFRJT04gPSAi5omn6KGM5LiA5q61IFB5dGhvbiDohJrmnKzku6PnoIHvvIzov5Tlm57ovpPlh7rnu5PmnpzjgILmiafooYzliY3lu7rorq7lhYjosIPnlKggc3lzdGVtX2luZm8g5LqG6Kej546v5aKD44CCIgpQQVJBTUVURVJTID0gewogICAgInR5cGUiOiAib2JqZWN0IiwKICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICJjb2RlIjogeyJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICLopoHmiafooYznmoQgUHl0aG9uIOS7o+eggSJ9LAogICAgfSwKICAgICJyZXF1aXJlZCI6IFsiY29kZSJdLAp9CgpUSU1FT1VUX1NFQ09ORFMgPSAxMApNQVhfT1VUUFVUID0gMjAwMAoKCmRlZiBuZWVkc19jb25maXJtYXRpb24oYXJndW1lbnRzOiBkaWN0KSAtPiBib29sOgogICAgIiIi5Yik5pat6K+l5Luj56CB5piv5ZCm5bGe5Y2x6Zmp5pON5L2c44CB5omn6KGM5YmN6ZyA56Gu6K6k44CCIiIiCiAgICBjb2RlID0gYXJndW1lbnRzLmdldCgiY29kZSIsICIiKQogICAgcmV0dXJuIGNoZWNrX2NvZGVfc2FmZXR5KGNvZGUpID09ICJkYW5nZXJvdXMiCgoKZGVmIHJ1bihjb2RlOiBzdHIsICoqX2t3YXJncykgLT4gc3RyOgogICAgIiIi5omn6KGMIFB5dGhvbiDku6PnoIHlubbov5Tlm57ovpPlh7rmlofmnKzvvIjotoXml7bmiKrmlq3vvInjgIIiIiIKICAgIHRyeToKICAgICAgICByZXR1cm4gcnVuX2NhcHR1cmVkKAogICAgICAgICAgICBbc3lzLmV4ZWN1dGFibGUsICItYyIsIGNvZGVdLAogICAgICAgICAgICB0aW1lb3V0X3NlY29uZHM9VElNRU9VVF9TRUNPTkRTLAogICAgICAgICAgICBtYXhfb3V0cHV0PU1BWF9PVVRQVVQsCiAgICAgICAgKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6ICAjIG5vcWE6IEJMRTAwMQogICAgICAgIHJldHVybiBmIumUmeivr++8mntleGN9Igo=
+"""agent/tools/execute_python.py：Python 脚本执行工具。"""
+from __future__ import annotations
+
+import sys
+
+from agent.tools.code_safety import check_code_safety
+from agent.tools.subprocess_safety import run_captured
+
+NAME = "execute_python"
+DESCRIPTION = "执行一段 Python 脚本代码，返回输出结果。执行前建议先调用 system_info 了解环境。"
+PARAMETERS = {
+    "type": "object",
+    "properties": {
+        "code": {"type": "string", "description": "要执行的 Python 代码"},
+    },
+    "required": ["code"],
+}
+
+TIMEOUT_SECONDS = 10
+MAX_OUTPUT = 2000
+
+
+def needs_confirmation(arguments: dict) -> bool:
+    """判断该代码是否属危险操作、执行前需确认。"""
+    code = arguments.get("code", "")
+    return check_code_safety(code) == "dangerous"
+
+
+def run(code: str, **_kwargs) -> str:
+    """执行 Python 代码并返回输出文本（超时截断）。"""
+    try:
+        return run_captured(
+            [sys.executable, "-c", code],
+            timeout_seconds=TIMEOUT_SECONDS,
+            max_output=MAX_OUTPUT,
+        )
+    except Exception as exc:  # noqa: BLE001
+        return f"错误：{exc}"

@@ -1,1 +1,136 @@
-IiIiYWJpbGl0aWVzL2xsbS9kZWVwc2Vlay5wee+8mkRlZXBTZWVrIExMTSDlrp7njrDvvIhPcGVuQUkg5YW85a6577yJ44CCCgrln7rkuo4gb3BlbmFpIFNES++8jOmAmui/hyBEZWVwU2VlayDnmoQgT3BlbkFJIOWFvOWuueaOpeWPo+iwg+eUqOOAggpiYXNlIC8gbW9kZWwgLyBhcGlfa2V5IOWdh+S7jiBjb3JlLmNvbmZpZyDor7vlj5bvvIjlhbblgLzmnaXoh6rnjq/looPlj5jph4/vvInvvIwK5pys5qih5Z2X5LiN56Gs57yW56CB5Lu75L2V55yf5a6e5a+G6ZKl5oiW5o6l5Y+j44CCCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQganNvbgpmcm9tIHR5cGluZyBpbXBvcnQgSXRlcmF0b3IsIExpc3QKCmZyb20gY29yZSBpbXBvcnQgY29uZmlnCmZyb20gYWJpbGl0aWVzLmxsbS5iYXNlIGltcG9ydCBMTE1Qcm92aWRlcgoKCmNsYXNzIERlZXBTZWVrUHJvdmlkZXIoTExNUHJvdmlkZXIpOgogICAgIiIiRGVlcFNlZWsg5aSn5qih5Z6L5o+Q5L6b6ICF77yM6YCa6L+HIE9wZW5BSSDlhbzlrrnljY/orq7jgIIKCiAgICDlj4LmlbDvvJoKICAgICAgICBjbGllbnQ6IG9wZW5haS5PcGVuQUkg5a6i5oi356uv5a6e5L6L77yI5L6/5LqO5rWL6K+V5pe25rOo5YWlIGZha2XvvInjgIIKICAgICAgICAgICAgICAg57y655yB5pe25oyJ5o6l5Y+j5Zyw5Z2AICsga2V5IOWIm+W7uuecn+WunuWuouaIt+err+OAggogICAgIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNsaWVudD1Ob25lLCBhcGlfa2V5PU5vbmUsIGJhc2VfdXJsPU5vbmUsIG1vZGVsPU5vbmUpOgogICAgICAgIGlmIGNsaWVudCBpcyBOb25lOgogICAgICAgICAgICBpbXBvcnQgb3BlbmFpCgogICAgICAgICAgICBjbGllbnQgPSBvcGVuYWkuT3BlbkFJKAogICAgICAgICAgICAgICAgYXBpX2tleT1hcGlfa2V5IGlmIGFwaV9rZXkgaXMgbm90IE5vbmUgZWxzZSBjb25maWcuZGVlcHNlZWtfYXBpX2tleSgpLAogICAgICAgICAgICAgICAgYmFzZV91cmw9YmFzZV91cmwgaWYgYmFzZV91cmwgaXMgbm90IE5vbmUgZWxzZSBjb25maWcuZGVlcHNlZWtfYmFzZSgpLAogICAgICAgICAgICApCiAgICAgICAgc2VsZi5fY2xpZW50ID0gY2xpZW50CiAgICAgICAgc2VsZi5fbW9kZWwgPSBtb2RlbCBpZiBtb2RlbCBpcyBub3QgTm9uZSBlbHNlIGNvbmZpZy5kZWVwc2Vla19tb2RlbCgpCgogICAgZGVmIGNoYXQoc2VsZiwgbWVzc2FnZXM6IExpc3RbZGljdF0pIC0+IHN0cjoKICAgICAgICAiIiLpnZ7mtYHlvI/lr7nor53vvIzov5Tlm57lrozmlbTlm57lpI3mlofmnKzjgIIiIiIKICAgICAgICByZXNwb25zZSA9IHNlbGYuX2NsaWVudC5jaGF0LmNvbXBsZXRpb25zLmNyZWF0ZSgKICAgICAgICAgICAgbW9kZWw9c2VsZi5fbW9kZWwsCiAgICAgICAgICAgIG1lc3NhZ2VzPW1lc3NhZ2VzLAogICAgICAgICAgICBzdHJlYW09RmFsc2UsCiAgICAgICAgKQogICAgICAgIHJldHVybiByZXNwb25zZS5jaG9pY2VzWzBdLm1lc3NhZ2UuY29udGVudAoKICAgIGRlZiBnZW5lcmF0ZShzZWxmLCBtZXNzYWdlczogTGlzdFtkaWN0XSwgdG9vbHM9Tm9uZSkgLT4gZGljdDoKICAgICAgICAiIiLpnZ7mtYHlvI/nlJ/miJDvvIzmlK/mjIEgZnVuY3Rpb24gY2FsbGluZ+OAggoKICAgICAgICDov5Tlm54geyJjb250ZW50IjogLi4uLCAidG9vbF9jYWxscyI6IFsuLi5dfeOAggogICAgICAgICIiIgogICAgICAgIGt3YXJncyA9IHsibW9kZWwiOiBzZWxmLl9tb2RlbCwgIm1lc3NhZ2VzIjogbWVzc2FnZXMsICJzdHJlYW0iOiBGYWxzZX0KICAgICAgICBpZiB0b29sczoKICAgICAgICAgICAga3dhcmdzWyJ0b29scyJdID0gdG9vbHMKICAgICAgICByZXNwb25zZSA9IHNlbGYuX2NsaWVudC5jaGF0LmNvbXBsZXRpb25zLmNyZWF0ZSgqKmt3YXJncykKICAgICAgICBtZXNzYWdlID0gcmVzcG9uc2UuY2hvaWNlc1swXS5tZXNzYWdlCgogICAgICAgIGNvbnRlbnQgPSBnZXRhdHRyKG1lc3NhZ2UsICJjb250ZW50IiwgTm9uZSkKICAgICAgICB0b29sX2NhbGxzID0gW10KICAgICAgICByYXdfY2FsbHMgPSBnZXRhdHRyKG1lc3NhZ2UsICJ0b29sX2NhbGxzIiwgTm9uZSkgb3IgW10KICAgICAgICBmb3IgdGMgaW4gcmF3X2NhbGxzOgogICAgICAgICAgICBmbiA9IGdldGF0dHIodGMsICJmdW5jdGlvbiIsIE5vbmUpCiAgICAgICAgICAgIGlmIGZuIGlzIE5vbmU6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBuYW1lID0gZ2V0YXR0cihmbiwgIm5hbWUiLCAiIikKICAgICAgICAgICAgYXJnc19zdHIgPSBnZXRhdHRyKGZuLCAiYXJndW1lbnRzIiwgInt9Iikgb3IgInt9IgogICAgICAgICAgICBhcmd1bWVudHMgPSBfcGFyc2VfYXJndW1lbnRzKGFyZ3Nfc3RyKQogICAgICAgICAgICB0b29sX2NhbGxzLmFwcGVuZCh7Im5hbWUiOiBuYW1lLCAiYXJndW1lbnRzIjogYXJndW1lbnRzfSkKCiAgICAgICAgcmV0dXJuIHsiY29udGVudCI6IGNvbnRlbnQsICJ0b29sX2NhbGxzIjogdG9vbF9jYWxsc30KCiAgICBkZWYgc3RyZWFtKHNlbGYsIG1lc3NhZ2VzOiBMaXN0W2RpY3RdKSAtPiBJdGVyYXRvcltzdHJdOgogICAgICAgICIiIua1geW8j+Wvueivne+8jOmAkOauteS6p+WHuuWbnuWkjeWGheWuueWinumHj+OAgiIiIgogICAgICAgIHJlc3BvbnNlID0gc2VsZi5fY2xpZW50LmNoYXQuY29tcGxldGlvbnMuY3JlYXRlKAogICAgICAgICAgICBtb2RlbD1zZWxmLl9tb2RlbCwKICAgICAgICAgICAgbWVzc2FnZXM9bWVzc2FnZXMsCiAgICAgICAgICAgIHN0cmVhbT1UcnVlLAogICAgICAgICkKICAgICAgICBmb3IgY2h1bmsgaW4gcmVzcG9uc2U6CiAgICAgICAgICAgIGlmIG5vdCBjaHVuay5jaG9pY2VzOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgZGVsdGEgPSBjaHVuay5jaG9pY2VzWzBdLmRlbHRhCiAgICAgICAgICAgIGNvbnRlbnQgPSBnZXRhdHRyKGRlbHRhLCAiY29udGVudCIsIE5vbmUpCiAgICAgICAgICAgIGlmIGNvbnRlbnQ6CiAgICAgICAgICAgICAgICB5aWVsZCBjb250ZW50CgogICAgZGVmIHN0cmVhbV93aXRoX3Rvb2xzKAogICAgICAgIHNlbGYsCiAgICAgICAgbWVzc2FnZXM6IExpc3RbZGljdF0sCiAgICAgICAgdG9vbHM9Tm9uZSwKICAgICkgLT4gSXRlcmF0b3JbZGljdF06CiAgICAgICAgIiIi5Y2V5qyh5rWB5byP6K+35rGC77yM5bm25Zyo57uT5p2f5pe25Lqn5Ye65a6M5pW05bel5YW36LCD55So44CCIiIiCiAgICAgICAga3dhcmdzID0geyJtb2RlbCI6IHNlbGYuX21vZGVsLCAibWVzc2FnZXMiOiBtZXNzYWdlcywgInN0cmVhbSI6IFRydWV9CiAgICAgICAgaWYgdG9vbHM6CiAgICAgICAgICAgIGt3YXJnc1sidG9vbHMiXSA9IHRvb2xzCiAgICAgICAgcmVzcG9uc2UgPSBzZWxmLl9jbGllbnQuY2hhdC5jb21wbGV0aW9ucy5jcmVhdGUoKiprd2FyZ3MpCiAgICAgICAgYnVmZmVycyA9IHt9CgogICAgICAgIGZvciBjaHVuayBpbiByZXNwb25zZToKICAgICAgICAgICAgaWYgbm90IGNodW5rLmNob2ljZXM6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBkZWx0YSA9IGNodW5rLmNob2ljZXNbMF0uZGVsdGEKICAgICAgICAgICAgY29udGVudCA9IGdldGF0dHIoZGVsdGEsICJjb250ZW50IiwgTm9uZSkKICAgICAgICAgICAgaWYgY29udGVudDoKICAgICAgICAgICAgICAgIHlpZWxkIHsidHlwZSI6ICJjb250ZW50IiwgImNvbnRlbnQiOiBjb250ZW50fQogICAgICAgICAgICBmb3IgdG9vbF9jYWxsIGluIGdldGF0dHIoZGVsdGEsICJ0b29sX2NhbGxzIiwgTm9uZSkgb3IgW106CiAgICAgICAgICAgICAgICBpbmRleCA9IGdldGF0dHIodG9vbF9jYWxsLCAiaW5kZXgiLCAwKSBvciAwCiAgICAgICAgICAgICAgICBidWZmZXIgPSBidWZmZXJzLnNldGRlZmF1bHQoCiAgICAgICAgICAgICAgICAgICAgaW5kZXgsCiAgICAgICAgICAgICAgICAgICAgeyJuYW1lIjogIiIsICJhcmd1bWVudHMiOiAiIn0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBmdW5jdGlvbiA9IGdldGF0dHIodG9vbF9jYWxsLCAiZnVuY3Rpb24iLCBOb25lKQogICAgICAgICAgICAgICAgaWYgZnVuY3Rpb24gaXMgTm9uZToKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgbmFtZSA9IGdldGF0dHIoZnVuY3Rpb24sICJuYW1lIiwgTm9uZSkKICAgICAgICAgICAgICAgIGFyZ3VtZW50cyA9IGdldGF0dHIoZnVuY3Rpb24sICJhcmd1bWVudHMiLCBOb25lKQogICAgICAgICAgICAgICAgaWYgbmFtZToKICAgICAgICAgICAgICAgICAgICBidWZmZXJbIm5hbWUiXSArPSBuYW1lCiAgICAgICAgICAgICAgICBpZiBhcmd1bWVudHM6CiAgICAgICAgICAgICAgICAgICAgYnVmZmVyWyJhcmd1bWVudHMiXSArPSBhcmd1bWVudHMKCiAgICAgICAgaWYgYnVmZmVyczoKICAgICAgICAgICAgdG9vbF9jYWxscyA9IFtdCiAgICAgICAgICAgIGZvciBpbmRleCBpbiBzb3J0ZWQoYnVmZmVycyk6CiAgICAgICAgICAgICAgICBidWZmZXIgPSBidWZmZXJzW2luZGV4XQogICAgICAgICAgICAgICAgdG9vbF9jYWxscy5hcHBlbmQoewogICAgICAgICAgICAgICAgICAgICJuYW1lIjogYnVmZmVyWyJuYW1lIl0sCiAgICAgICAgICAgICAgICAgICAgImFyZ3VtZW50cyI6IF9wYXJzZV9hcmd1bWVudHMoYnVmZmVyWyJhcmd1bWVudHMiXSksCiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICB5aWVsZCB7InR5cGUiOiAidG9vbF9jYWxscyIsICJ0b29sX2NhbGxzIjogdG9vbF9jYWxsc30KCgpkZWYgX3BhcnNlX2FyZ3VtZW50cyhyYXc6IHN0cikgLT4gZGljdDoKICAgICIiIuino+aekOW3peWFt+WPguaVsO+8jOmdnuWvueixoSBKU09OIOaMieepuuWPguaVsOWkhOeQhuOAgiIiIgogICAgdHJ5OgogICAgICAgIHZhbHVlID0ganNvbi5sb2FkcyhyYXcpCiAgICBleGNlcHQgKFZhbHVlRXJyb3IsIFR5cGVFcnJvcik6CiAgICAgICAgcmV0dXJuIHt9CiAgICByZXR1cm4gdmFsdWUgaWYgaXNpbnN0YW5jZSh2YWx1ZSwgZGljdCkgZWxzZSB7fQo=
+"""abilities/llm/deepseek.py：DeepSeek LLM 实现（OpenAI 兼容）。
+
+基于 openai SDK，通过 DeepSeek 的 OpenAI 兼容接口调用。
+base / model / api_key 均从 core.config 读取（其值来自环境变量），
+本模块不硬编码任何真实密钥或接口。
+"""
+from __future__ import annotations
+
+import json
+from typing import Iterator, List
+
+from core import config
+from abilities.llm.base import LLMProvider
+
+
+class DeepSeekProvider(LLMProvider):
+    """DeepSeek 大模型提供者，通过 OpenAI 兼容协议。
+
+    参数：
+        client: openai.OpenAI 客户端实例（便于测试时注入 fake）。
+               缺省时按接口地址 + key 创建真实客户端。
+    """
+
+    def __init__(self, client=None, api_key=None, base_url=None, model=None):
+        if client is None:
+            import openai
+
+            client = openai.OpenAI(
+                api_key=api_key if api_key is not None else config.deepseek_api_key(),
+                base_url=base_url if base_url is not None else config.deepseek_base(),
+            )
+        self._client = client
+        self._model = model if model is not None else config.deepseek_model()
+
+    def chat(self, messages: List[dict]) -> str:
+        """非流式对话，返回完整回复文本。"""
+        response = self._client.chat.completions.create(
+            model=self._model,
+            messages=messages,
+            stream=False,
+        )
+        return response.choices[0].message.content
+
+    def generate(self, messages: List[dict], tools=None) -> dict:
+        """非流式生成，支持 function calling。
+
+        返回 {"content": ..., "tool_calls": [...]}。
+        """
+        kwargs = {"model": self._model, "messages": messages, "stream": False}
+        if tools:
+            kwargs["tools"] = tools
+        response = self._client.chat.completions.create(**kwargs)
+        message = response.choices[0].message
+
+        content = getattr(message, "content", None)
+        tool_calls = []
+        raw_calls = getattr(message, "tool_calls", None) or []
+        for tc in raw_calls:
+            fn = getattr(tc, "function", None)
+            if fn is None:
+                continue
+            name = getattr(fn, "name", "")
+            args_str = getattr(fn, "arguments", "{}") or "{}"
+            arguments = _parse_arguments(args_str)
+            tool_calls.append({"name": name, "arguments": arguments})
+
+        return {"content": content, "tool_calls": tool_calls}
+
+    def stream(self, messages: List[dict]) -> Iterator[str]:
+        """流式对话，逐段产出回复内容增量。"""
+        response = self._client.chat.completions.create(
+            model=self._model,
+            messages=messages,
+            stream=True,
+        )
+        for chunk in response:
+            if not chunk.choices:
+                continue
+            delta = chunk.choices[0].delta
+            content = getattr(delta, "content", None)
+            if content:
+                yield content
+
+    def stream_with_tools(
+        self,
+        messages: List[dict],
+        tools=None,
+    ) -> Iterator[dict]:
+        """单次流式请求，并在结束时产出完整工具调用。"""
+        kwargs = {"model": self._model, "messages": messages, "stream": True}
+        if tools:
+            kwargs["tools"] = tools
+        response = self._client.chat.completions.create(**kwargs)
+        buffers = {}
+
+        for chunk in response:
+            if not chunk.choices:
+                continue
+            delta = chunk.choices[0].delta
+            content = getattr(delta, "content", None)
+            if content:
+                yield {"type": "content", "content": content}
+            for tool_call in getattr(delta, "tool_calls", None) or []:
+                index = getattr(tool_call, "index", 0) or 0
+                buffer = buffers.setdefault(
+                    index,
+                    {"name": "", "arguments": ""},
+                )
+                function = getattr(tool_call, "function", None)
+                if function is None:
+                    continue
+                name = getattr(function, "name", None)
+                arguments = getattr(function, "arguments", None)
+                if name:
+                    buffer["name"] += name
+                if arguments:
+                    buffer["arguments"] += arguments
+
+        if buffers:
+            tool_calls = []
+            for index in sorted(buffers):
+                buffer = buffers[index]
+                tool_calls.append({
+                    "name": buffer["name"],
+                    "arguments": _parse_arguments(buffer["arguments"]),
+                })
+            yield {"type": "tool_calls", "tool_calls": tool_calls}
+
+
+def _parse_arguments(raw: str) -> dict:
+    """解析工具参数，非对象 JSON 按空参数处理。"""
+    try:
+        value = json.loads(raw)
+    except (ValueError, TypeError):
+        return {}
+    return value if isinstance(value, dict) else {}

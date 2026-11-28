@@ -1,1 +1,494 @@
-IiIiQWdlbnRSdW50aW1l77yaUmVBY3Qg5b6q546v44CB5p2D6ZmQ56Gu6K6k44CB5Y+W5raI5LiO5bel5YW35omn6KGM44CCIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBqc29uCmZyb20gdHlwaW5nIGltcG9ydCBDYWxsYWJsZSwgSXRlcmF0b3IsIExpc3QsIE9wdGlvbmFsLCBQcm90b2NvbAoKZnJvbSBhYmlsaXRpZXMubGxtLmJhc2UgaW1wb3J0IExMTVByb3ZpZGVyCmZyb20gYWdlbnQudG9vbHMuY2FuY2VsbGF0aW9uIGltcG9ydCB1c2VfY2FuY2VsX2NoZWNrZXIKZnJvbSBhZ2VudC50b29scy5yZWdpc3RyeSBpbXBvcnQgVG9vbFJlZ2lzdHJ5CmZyb20gY29yZSBpbXBvcnQgY29uZmlnCgpQRVJNSVNTSU9OX0FTSyA9ICJhc2siClBFUk1JU1NJT05fRlVMTCA9ICJmdWxsIgpDYW5jZWxDaGVja2VyID0gT3B0aW9uYWxbQ2FsbGFibGVbW10sIGJvb2xdXQpBY3Rpdml0eUNhbGxiYWNrID0gT3B0aW9uYWxbQ2FsbGFibGVbW3N0cl0sIE5vbmVdXQoKX1RPT0xfTEFCRUxTID0gewogICAgInJlYWRfZmlsZSI6ICLmlofku7bor7vlj5YiLAogICAgIndyaXRlX2ZpbGUiOiAi5paH5Lu25YaZ5YWlIiwKICAgICJzeXN0ZW1faW5mbyI6ICLns7vnu5/kv6Hmga/mn6Xor6IiLAogICAgImdldF91c2VyX2luZm8iOiAi6ZW/5pyf6K6w5b+G5p+l6K+iIiwKICAgICJzYXZlX3VzZXJfaW5mbyI6ICLplb/mnJ/orrDlv4bmm7TmlrAiLAogICAgImV4ZWN1dGVfcHl0aG9uIjogIlB5dGhvbiDohJrmnKzmiafooYwiLAogICAgImV4ZWN1dGVfcG93ZXJzaGVsbCI6ICJQb3dlclNoZWxsIOWRveS7pOaJp+ihjCIsCn0KCgpjbGFzcyBDb252ZXJzYXRpb25NZW1vcnkoUHJvdG9jb2wpOgogICAgIiIiQWdlbnRSdW50aW1lIOaJgOmcgOeahOacgOWwj+S8muivneiusOW/huaOpeWPo+OAgiIiIgoKICAgIGRlZiBtZXNzYWdlcyhzZWxmKSAtPiBMaXN0W2RpY3RdOgogICAgICAgIC4uLgoKICAgIGRlZiBzbmFwc2hvdChzZWxmKSAtPiBMaXN0W2RpY3RdOgogICAgICAgIC4uLgoKICAgIGRlZiByZXN0b3JlKHNlbGYsIG1lc3NhZ2VzOiBMaXN0W2RpY3RdKSAtPiBOb25lOgogICAgICAgIC4uLgoKICAgIGRlZiBhZGRfdXNlcihzZWxmLCBjb250ZW50OiBzdHIpIC0+IE5vbmU6CiAgICAgICAgLi4uCgogICAgZGVmIGFkZF9hc3Npc3RhbnQoc2VsZiwgY29udGVudDogc3RyKSAtPiBOb25lOgogICAgICAgIC4uLgoKICAgIGRlZiBhcHBlbmQoc2VsZiwgbWVzc2FnZTogZGljdCkgLT4gTm9uZToKICAgICAgICAuLi4KCgpjbGFzcyBBZ2VudFJ1bnRpbWU6CiAgICAiIiJSZUFjdCDlvqrnjq/ov5DooYzml7bjgIIiIiIKCiAgICBkZWYgX19pbml0X18oCiAgICAgICAgc2VsZiwKICAgICAgICBsbG06IExMTVByb3ZpZGVyLAogICAgICAgIHJlZ2lzdHJ5OiBUb29sUmVnaXN0cnksCiAgICAgICAgbWVtb3J5OiBDb252ZXJzYXRpb25NZW1vcnksCiAgICAgICAgbWF4X2l0ZXJhdGlvbnM6IE9wdGlvbmFsW2ludF0gPSBOb25lLAogICAgICAgIHBlcm1pc3Npb25fbW9kZTogc3RyID0gUEVSTUlTU0lPTl9BU0ssCiAgICApIC0+IE5vbmU6CiAgICAgICAgc2VsZi5fbGxtID0gbGxtCiAgICAgICAgc2VsZi5fcmVnaXN0cnkgPSByZWdpc3RyeQogICAgICAgIHNlbGYuX21lbW9yeSA9IG1lbW9yeQogICAgICAgIHNlbGYuX21heF9pdGVyYXRpb25zID0gKAogICAgICAgICAgICBtYXhfaXRlcmF0aW9ucyBpZiBtYXhfaXRlcmF0aW9ucyBpcyBub3QgTm9uZQogICAgICAgICAgICBlbHNlIGNvbmZpZy5tYXhfaXRlcmF0aW9ucygpCiAgICAgICAgKQogICAgICAgIHNlbGYuX3Blcm1pc3Npb25fbW9kZSA9IHBlcm1pc3Npb25fbW9kZQogICAgICAgIHNlbGYucGVuZGluZzogT3B0aW9uYWxbTGlzdFtkaWN0XV0gPSBOb25lCgogICAgZGVmIHNldF9wZXJtaXNzaW9uX21vZGUoc2VsZiwgbW9kZTogc3RyKSAtPiBOb25lOgogICAgICAgIHNlbGYuX3Blcm1pc3Npb25fbW9kZSA9IG1vZGUKCiAgICBkZWYgcGVybWlzc2lvbl9tb2RlKHNlbGYpIC0+IHN0cjoKICAgICAgICByZXR1cm4gc2VsZi5fcGVybWlzc2lvbl9tb2RlCgogICAgZGVmIGhhc19wZW5kaW5nKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIHNlbGYucGVuZGluZyBpcyBub3QgTm9uZQoKICAgIGRlZiBydW4oc2VsZiwgdXNlcl90ZXh0OiBzdHIpIC0+IHN0cjoKICAgICAgICAiIiLpnZ7mtYHlvI/miafooYzkuIDova7lr7nor53jgIIiIiIKICAgICAgICBpZiBzZWxmLmhhc19wZW5kaW5nKCk6CiAgICAgICAgICAgIHJldHVybiBzZWxmLl9wZW5kaW5nX3Byb21wdCgpCgogICAgICAgIHNlbGYuX21lbW9yeS5hZGRfdXNlcih1c2VyX3RleHQpCgogICAgICAgIGZvciBfIGluIHJhbmdlKHNlbGYuX21heF9pdGVyYXRpb25zKToKICAgICAgICAgICAgcmVzdWx0ID0gc2VsZi5fbGxtLmdlbmVyYXRlKAogICAgICAgICAgICAgICAgc2VsZi5fbWVtb3J5Lm1lc3NhZ2VzKCksCiAgICAgICAgICAgICAgICB0b29scz1zZWxmLl9yZWdpc3RyeS5vcGVuYWlfc2NoZW1hcygpIG9yIE5vbmUsCiAgICAgICAgICAgICkKICAgICAgICAgICAgdG9vbF9jYWxscyA9IHJlc3VsdC5nZXQoInRvb2xfY2FsbHMiKSBvciBbXQogICAgICAgICAgICBpZiB0b29sX2NhbGxzOgogICAgICAgICAgICAgICAgc3RhdHVzID0gc2VsZi5fdHJ5X2V4ZWN1dGVfdG9vbHMoCiAgICAgICAgICAgICAgICAgICAgdG9vbF9jYWxscywKICAgICAgICAgICAgICAgICAgICBjb250ZW50PXJlc3VsdC5nZXQoImNvbnRlbnQiKSBvciAiIiwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGlmIHN0YXR1cyA9PSAicGF1c2VkIjoKICAgICAgICAgICAgICAgICAgICByZXR1cm4gc2VsZi5fcGVuZGluZ19wcm9tcHQoKQogICAgICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgICAgIGNvbnRlbnQgPSByZXN1bHQuZ2V0KCJjb250ZW50Iikgb3IgIiIKICAgICAgICAgICAgc2VsZi5fbWVtb3J5LmFkZF9hc3Npc3RhbnQoY29udGVudCkKICAgICAgICAgICAgcmV0dXJuIGNvbnRlbnQKCiAgICAgICAgcmV0dXJuIHNlbGYuX2ZhbGxiYWNrKCkKCiAgICBkZWYgcnVuX3N0cmVhbSgKICAgICAgICBzZWxmLAogICAgICAgIHVzZXJfdGV4dDogc3RyLAogICAgICAgIGlzX2NhbmNlbGxlZDogQ2FuY2VsQ2hlY2tlciA9IE5vbmUsCiAgICAgICAgb25fYWN0aXZpdHk6IEFjdGl2aXR5Q2FsbGJhY2sgPSBOb25lLAogICAgKSAtPiBJdGVyYXRvcltzdHJdOgogICAgICAgICIiIua1geW8j+aJp+ihjOS4gOi9ruWvueivne+8m+WPlua2iOaXtuWbnua7muacrOi9ruacquaPkOS6pOeahOiusOW/huOAgiIiIgogICAgICAgIGlmIHNlbGYuaGFzX3BlbmRpbmcoKToKICAgICAgICAgICAgeWllbGQgc2VsZi5fcGVuZGluZ19wcm9tcHQoKQogICAgICAgICAgICByZXR1cm4KCiAgICAgICAgc25hcHNob3QgPSBzZWxmLl9tZW1vcnkuc25hcHNob3QoKQogICAgICAgIHNlbGYuX21lbW9yeS5hZGRfdXNlcih1c2VyX3RleHQpCiAgICAgICAgX25vdGlmeShvbl9hY3Rpdml0eSwgIuato+WcqOWIhuaekOS7u+WKoeimgeaxguOAgiIpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBmb3IgaXRlcmF0aW9uIGluIHJhbmdlKHNlbGYuX21heF9pdGVyYXRpb25zKToKICAgICAgICAgICAgICAgIGlmIF9pc19jYW5jZWxsZWQoaXNfY2FuY2VsbGVkKToKICAgICAgICAgICAgICAgICAgICBzZWxmLl9tZW1vcnkucmVzdG9yZShzbmFwc2hvdCkKICAgICAgICAgICAgICAgICAgICByZXR1cm4KCiAgICAgICAgICAgICAgICBfbm90aWZ5KAogICAgICAgICAgICAgICAgICAgIG9uX2FjdGl2aXR5LAogICAgICAgICAgICAgICAgICAgICLmraPlnKjor7fmsYLmqKHlnovliIbmnpDku7vliqHjgIIiCiAgICAgICAgICAgICAgICAgICAgaWYgaXRlcmF0aW9uID09IDAKICAgICAgICAgICAgICAgICAgICBlbHNlICLmraPlnKjnu5PlkIjlt6Xlhbfnu5Pmnpznu6fnu63liIbmnpDjgIIiLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgcGFydHM6IExpc3Rbc3RyXSA9IFtdCiAgICAgICAgICAgICAgICB0b29sX2NhbGxzOiBMaXN0W2RpY3RdID0gW10KICAgICAgICAgICAgICAgIGFuc3dlcl9ub3RpZmllZCA9IEZhbHNlCiAgICAgICAgICAgICAgICBzdHJlYW0gPSBzZWxmLl9sbG0uc3RyZWFtX3dpdGhfdG9vbHMoCiAgICAgICAgICAgICAgICAgICAgc2VsZi5fbWVtb3J5Lm1lc3NhZ2VzKCksCiAgICAgICAgICAgICAgICAgICAgdG9vbHM9c2VsZi5fcmVnaXN0cnkub3BlbmFpX3NjaGVtYXMoKSBvciBOb25lLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgIGZvciBldmVudCBpbiBzdHJlYW06CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIF9pc19jYW5jZWxsZWQoaXNfY2FuY2VsbGVkKToKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGYuX21lbW9yeS5yZXN0b3JlKHNuYXBzaG90KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICAgICAgICAgIGV2ZW50X3R5cGUgPSBldmVudC5nZXQoInR5cGUiKQogICAgICAgICAgICAgICAgICAgICAgICBpZiBldmVudF90eXBlID09ICJjb250ZW50IjoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnQgPSBldmVudC5nZXQoImNvbnRlbnQiKSBvciAiIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgY29udGVudDoKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiBub3QgYW5zd2VyX25vdGlmaWVkOgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBfbm90aWZ5KG9uX2FjdGl2aXR5LCAi5q2j5Zyo55Sf5oiQ5Zue5aSN44CCIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5zd2VyX25vdGlmaWVkID0gVHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhcnRzLmFwcGVuZChjb250ZW50KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHlpZWxkIGNvbnRlbnQKICAgICAgICAgICAgICAgICAgICAgICAgZWxpZiBldmVudF90eXBlID09ICJ0b29sX2NhbGxzIjoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xfY2FsbHMuZXh0ZW5kKGV2ZW50LmdldCgidG9vbF9jYWxscyIpIG9yIFtdKQogICAgICAgICAgICAgICAgZmluYWxseToKICAgICAgICAgICAgICAgICAgICBfY2xvc2Vfc3RyZWFtKHN0cmVhbSkKCiAgICAgICAgICAgICAgICBpZiBfaXNfY2FuY2VsbGVkKGlzX2NhbmNlbGxlZCk6CiAgICAgICAgICAgICAgICAgICAgc2VsZi5fbWVtb3J5LnJlc3RvcmUoc25hcHNob3QpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuCgogICAgICAgICAgICAgICAgaWYgdG9vbF9jYWxsczoKICAgICAgICAgICAgICAgICAgICBzdGF0dXMgPSBzZWxmLl90cnlfZXhlY3V0ZV90b29scygKICAgICAgICAgICAgICAgICAgICAgICAgdG9vbF9jYWxscywKICAgICAgICAgICAgICAgICAgICAgICAgaXNfY2FuY2VsbGVkPWlzX2NhbmNlbGxlZCwKICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudD0iIi5qb2luKHBhcnRzKSwKICAgICAgICAgICAgICAgICAgICAgICAgb25fYWN0aXZpdHk9b25fYWN0aXZpdHksCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIGlmIHN0YXR1cyA9PSAicGF1c2VkIjoKICAgICAgICAgICAgICAgICAgICAgICAgeWllbGQgc2VsZi5fcGVuZGluZ19wcm9tcHQoKQogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgICAgICBpZiBzdGF0dXMgPT0gImNhbmNlbGxlZCI6CiAgICAgICAgICAgICAgICAgICAgICAgIHNlbGYuX21lbW9yeS5yZXN0b3JlKHNuYXBzaG90KQogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgICAgICBjb250aW51ZQoKICAgICAgICAgICAgICAgIGNvbnRlbnQgPSAiIi5qb2luKHBhcnRzKQogICAgICAgICAgICAgICAgaWYgY29udGVudDoKICAgICAgICAgICAgICAgICAgICBzZWxmLl9tZW1vcnkuYWRkX2Fzc2lzdGFudChjb250ZW50KQogICAgICAgICAgICAgICAgICAgIHJldHVybgoKICAgICAgICAgICAgaWYgX2lzX2NhbmNlbGxlZChpc19jYW5jZWxsZWQpOgogICAgICAgICAgICAgICAgc2VsZi5fbWVtb3J5LnJlc3RvcmUoc25hcHNob3QpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgeWllbGQgc2VsZi5fZmFsbGJhY2soKQogICAgICAgIGV4Y2VwdCBHZW5lcmF0b3JFeGl0OgogICAgICAgICAgICBzZWxmLl9tZW1vcnkucmVzdG9yZShzbmFwc2hvdCkKICAgICAgICAgICAgcmFpc2UKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBzZWxmLl9tZW1vcnkucmVzdG9yZShzbmFwc2hvdCkKICAgICAgICAgICAgcmFpc2UKCiAgICBkZWYgcmVzb2x2ZV9wZW5kaW5nKAogICAgICAgIHNlbGYsCiAgICAgICAgY29uZmlybWVkOiBib29sLAogICAgICAgIGlzX2NhbmNlbGxlZDogQ2FuY2VsQ2hlY2tlciA9IE5vbmUsCiAgICAgICAgb25fYWN0aXZpdHk6IEFjdGl2aXR5Q2FsbGJhY2sgPSBOb25lLAogICAgKSAtPiBzdHI6CiAgICAgICAgIiIi5aSE55CG5b6F56Gu6K6k5pON5L2c77ya56Gu6K6k5ZCO5omn6KGM77yM5Y+W5raI5YiZ5Lii5byD44CCIiIiCiAgICAgICAgaWYgbm90IHNlbGYuaGFzX3BlbmRpbmcoKToKICAgICAgICAgICAgcmV0dXJuICLlvZPliY3msqHmnInlvoXnoa7orqTnmoTmk43kvZzjgIIiCiAgICAgICAgaWYgbm90IGNvbmZpcm1lZDoKICAgICAgICAgICAgc2VsZi5wZW5kaW5nID0gTm9uZQogICAgICAgICAgICByZXBseSA9ICLlt7Llj5bmtojmk43kvZzjgIIiCiAgICAgICAgICAgIHNlbGYuX21lbW9yeS5hZGRfYXNzaXN0YW50KHJlcGx5KQogICAgICAgICAgICByZXR1cm4gcmVwbHkKCiAgICAgICAgdG9vbF9jYWxscyA9IHNlbGYucGVuZGluZyBvciBbXQogICAgICAgIHNlbGYucGVuZGluZyA9IE5vbmUKICAgICAgICBfbm90aWZ5KG9uX2FjdGl2aXR5LCAi5q2j5Zyo5omn6KGM5L2g56Gu6K6k55qE5pON5L2c44CCIikKICAgICAgICBpZiBzZWxmLl9leGVjdXRlX3Rvb2xzKAogICAgICAgICAgICB0b29sX2NhbGxzLAogICAgICAgICAgICBpc19jYW5jZWxsZWQ9aXNfY2FuY2VsbGVkLAogICAgICAgICAgICBvbl9hY3Rpdml0eT1vbl9hY3Rpdml0eSwKICAgICAgICApOgogICAgICAgICAgICByZXBseSA9ICLlt7LlgZzmraLmiafooYzjgIIiCiAgICAgICAgICAgIHNlbGYuX21lbW9yeS5hZGRfYXNzaXN0YW50KHJlcGx5KQogICAgICAgICAgICByZXR1cm4gcmVwbHkKICAgICAgICBpZiBfaXNfY2FuY2VsbGVkKGlzX2NhbmNlbGxlZCk6CiAgICAgICAgICAgIHJlcGx5ID0gIuW3suWBnOatouaJp+ihjOOAgiIKICAgICAgICAgICAgc2VsZi5fbWVtb3J5LmFkZF9hc3Npc3RhbnQocmVwbHkpCiAgICAgICAgICAgIHJldHVybiByZXBseQoKICAgICAgICBmb3IgXyBpbiByYW5nZShzZWxmLl9tYXhfaXRlcmF0aW9ucyk6CiAgICAgICAgICAgIF9ub3RpZnkob25fYWN0aXZpdHksICLmraPlnKjmlbTnkIbmk43kvZznu5PmnpzjgIIiKQogICAgICAgICAgICByZXN1bHQgPSBzZWxmLl9sbG0uZ2VuZXJhdGUoCiAgICAgICAgICAgICAgICBzZWxmLl9tZW1vcnkubWVzc2FnZXMoKSwKICAgICAgICAgICAgICAgIHRvb2xzPXNlbGYuX3JlZ2lzdHJ5Lm9wZW5haV9zY2hlbWFzKCkgb3IgTm9uZSwKICAgICAgICAgICAgKQogICAgICAgICAgICBpZiBfaXNfY2FuY2VsbGVkKGlzX2NhbmNlbGxlZCk6CiAgICAgICAgICAgICAgICByZXBseSA9ICLlt7LlgZzmraLmiafooYzjgIIiCiAgICAgICAgICAgICAgICBzZWxmLl9tZW1vcnkuYWRkX2Fzc2lzdGFudChyZXBseSkKICAgICAgICAgICAgICAgIHJldHVybiByZXBseQoKICAgICAgICAgICAgdG9vbF9jYWxscyA9IHJlc3VsdC5nZXQoInRvb2xfY2FsbHMiKSBvciBbXQogICAgICAgICAgICBpZiB0b29sX2NhbGxzOgogICAgICAgICAgICAgICAgc3RhdHVzID0gc2VsZi5fdHJ5X2V4ZWN1dGVfdG9vbHMoCiAgICAgICAgICAgICAgICAgICAgdG9vbF9jYWxscywKICAgICAgICAgICAgICAgICAgICBpc19jYW5jZWxsZWQ9aXNfY2FuY2VsbGVkLAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnQ9cmVzdWx0LmdldCgiY29udGVudCIpIG9yICIiLAogICAgICAgICAgICAgICAgICAgIG9uX2FjdGl2aXR5PW9uX2FjdGl2aXR5LAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgaWYgc3RhdHVzID09ICJwYXVzZWQiOgogICAgICAgICAgICAgICAgICAgIHJldHVybiBzZWxmLl9wZW5kaW5nX3Byb21wdCgpCiAgICAgICAgICAgICAgICBpZiBzdGF0dXMgPT0gImNhbmNlbGxlZCI6CiAgICAgICAgICAgICAgICAgICAgcmVwbHkgPSAi5bey5YGc5q2i5omn6KGM44CCIgogICAgICAgICAgICAgICAgICAgIHNlbGYuX21lbW9yeS5hZGRfYXNzaXN0YW50KHJlcGx5KQogICAgICAgICAgICAgICAgICAgIHJldHVybiByZXBseQogICAgICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgICAgIGNvbnRlbnQgPSByZXN1bHQuZ2V0KCJjb250ZW50Iikgb3IgIiIKICAgICAgICAgICAgc2VsZi5fbWVtb3J5LmFkZF9hc3Npc3RhbnQoY29udGVudCkKICAgICAgICAgICAgcmV0dXJuIGNvbnRlbnQKICAgICAgICByZXR1cm4gc2VsZi5fZmFsbGJhY2soKQoKICAgIGRlZiBfdHJ5X2V4ZWN1dGVfdG9vbHMoCiAgICAgICAgc2VsZiwKICAgICAgICB0b29sX2NhbGxzOiBMaXN0W2RpY3RdLAogICAgICAgICosCiAgICAgICAgaXNfY2FuY2VsbGVkOiBDYW5jZWxDaGVja2VyID0gTm9uZSwKICAgICAgICBjb250ZW50OiBzdHIgPSAiIiwKICAgICAgICBvbl9hY3Rpdml0eTogQWN0aXZpdHlDYWxsYmFjayA9IE5vbmUsCiAgICApIC0+IHN0cjoKICAgICAgICAiIiLpooTmo4DlubbmiafooYzlt6XlhbfvvIzov5Tlm54gZXhlY3V0ZWQgLyBwYXVzZWQgLyByZWplY3RlZCAvIGNhbmNlbGxlZOOAgiIiIgogICAgICAgIGlmIF9pc19jYW5jZWxsZWQoaXNfY2FuY2VsbGVkKToKICAgICAgICAgICAgcmV0dXJuICJjYW5jZWxsZWQiCgogICAgICAgIGZvcmJpZGRlbl9uYW1lcyA9IHNldCgpCiAgICAgICAgY29uZmlybV9uYW1lcyA9IHNldCgpCiAgICAgICAgZm9yIHRvb2xfY2FsbCBpbiB0b29sX2NhbGxzOgogICAgICAgICAgICBuYW1lLCBhcmd1bWVudHMgPSBfbm9ybWFsaXplX3Rvb2xfY2FsbCh0b29sX2NhbGwpCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGlmIHNlbGYuX3JlZ2lzdHJ5LmlzX2ZvcmJpZGRlbihuYW1lLCBhcmd1bWVudHMpOgogICAgICAgICAgICAgICAgICAgIGZvcmJpZGRlbl9uYW1lcy5hZGQobmFtZSkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgICAgICMg6aOO6Zmp5qOA5p+l5aSx6LSl5pe25oyJ56aB5q2i5pON5L2c5aSE55CG44CCCiAgICAgICAgICAgICAgICBmb3JiaWRkZW5fbmFtZXMuYWRkKG5hbWUpCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIG5lZWRzX2NvbmZpcm1hdGlvbiA9IHNlbGYuX3JlZ2lzdHJ5Lm5lZWRzX2NvbmZpcm1hdGlvbigKICAgICAgICAgICAgICAgICAgICBuYW1lLCBhcmd1bWVudHMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgICAgIG5lZWRzX2NvbmZpcm1hdGlvbiA9IFRydWUKICAgICAgICAgICAgaWYgbmVlZHNfY29uZmlybWF0aW9uOgogICAgICAgICAgICAgICAgY29uZmlybV9uYW1lcy5hZGQobmFtZSkKCiAgICAgICAgaWYgZm9yYmlkZGVuX25hbWVzOgogICAgICAgICAgICBfbm90aWZ5KG9uX2FjdGl2aXR5LCAi5qOA5rWL5Yiw56aB5q2i5pON5L2c77yM5q2j5Zyo6LCD5pW05aSE55CG5pa55byP44CCIikKICAgICAgICAgICAgc2VsZi5fcmVjb3JkX3JlamVjdGVkX2JhdGNoKAogICAgICAgICAgICAgICAgdG9vbF9jYWxscywKICAgICAgICAgICAgICAgIGZvcmJpZGRlbl9uYW1lcywKICAgICAgICAgICAgICAgIGNvbnRlbnQ9Y29udGVudCwKICAgICAgICAgICAgKQogICAgICAgICAgICByZXR1cm4gInJlamVjdGVkIgoKICAgICAgICBpZiBzZWxmLl9wZXJtaXNzaW9uX21vZGUgPT0gUEVSTUlTU0lPTl9BU0sgYW5kIGNvbmZpcm1fbmFtZXM6CiAgICAgICAgICAgIF9ub3RpZnkob25fYWN0aXZpdHksICLov5nkuIDmraXpnIDopoHkvaDnoa7orqTlkI7miY3og73nu6fnu63jgIIiKQogICAgICAgICAgICBzZWxmLnBlbmRpbmcgPSBsaXN0KHRvb2xfY2FsbHMpCiAgICAgICAgICAgIHJldHVybiAicGF1c2VkIgoKICAgICAgICBpZiBfaXNfY2FuY2VsbGVkKGlzX2NhbmNlbGxlZCk6CiAgICAgICAgICAgIHJldHVybiAiY2FuY2VsbGVkIgogICAgICAgIHNlbGYuX2V4ZWN1dGVfdG9vbHMoCiAgICAgICAgICAgIHRvb2xfY2FsbHMsCiAgICAgICAgICAgIGlzX2NhbmNlbGxlZD1pc19jYW5jZWxsZWQsCiAgICAgICAgICAgIGNvbnRlbnQ9Y29udGVudCwKICAgICAgICAgICAgb25fYWN0aXZpdHk9b25fYWN0aXZpdHksCiAgICAgICAgKQogICAgICAgIHJldHVybiAiY2FuY2VsbGVkIiBpZiBfaXNfY2FuY2VsbGVkKGlzX2NhbmNlbGxlZCkgZWxzZSAiZXhlY3V0ZWQiCgogICAgZGVmIF9leGVjdXRlX3Rvb2xzKAogICAgICAgIHNlbGYsCiAgICAgICAgdG9vbF9jYWxsczogTGlzdFtkaWN0XSwKICAgICAgICAqLAogICAgICAgIGlzX2NhbmNlbGxlZDogQ2FuY2VsQ2hlY2tlciA9IE5vbmUsCiAgICAgICAgY29udGVudDogc3RyID0gIiIsCiAgICAgICAgb25fYWN0aXZpdHk6IEFjdGl2aXR5Q2FsbGJhY2sgPSBOb25lLAogICAgKSAtPiBib29sOgogICAgICAgICIiIuaJp+ihjOW3peWFt+W5tuWGmeWbnuWujOaVtCB0b29sIOa2iOaBr+e7hO+8jOi/lOWbnuaYr+WQpuiiq+WPlua2iOOAgiIiIgogICAgICAgIHNlbGYuX21lbW9yeS5hcHBlbmQoX2Fzc2lzdGFudF90b29sX21lc3NhZ2UodG9vbF9jYWxscywgY29udGVudCkpCiAgICAgICAgY2FuY2VsbGVkID0gRmFsc2UKICAgICAgICB3aXRoIHVzZV9jYW5jZWxfY2hlY2tlcihpc19jYW5jZWxsZWQpOgogICAgICAgICAgICBmb3IgaW5kZXgsIHRvb2xfY2FsbCBpbiBlbnVtZXJhdGUodG9vbF9jYWxscyk6CiAgICAgICAgICAgICAgICBuYW1lLCBhcmd1bWVudHMgPSBfbm9ybWFsaXplX3Rvb2xfY2FsbCh0b29sX2NhbGwpCiAgICAgICAgICAgICAgICBpZiBjYW5jZWxsZWQgb3IgX2lzX2NhbmNlbGxlZChpc19jYW5jZWxsZWQpOgogICAgICAgICAgICAgICAgICAgIGNhbmNlbGxlZCA9IFRydWUKICAgICAgICAgICAgICAgICAgICBvdXRwdXQgPSAi6ZSZ6K+v77ya5pON5L2c5bey5Y+W5raI44CCIgogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICBfbm90aWZ5KG9uX2FjdGl2aXR5LCBfdG9vbF9zdGFydF90ZXh0KG5hbWUsIGFyZ3VtZW50cykpCiAgICAgICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgICAgICBvdXRwdXQgPSBzZWxmLl9yZWdpc3RyeS5jYWxsKG5hbWUsIGFyZ3VtZW50cykKICAgICAgICAgICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzogICMgbm9xYTogQkxFMDAxCiAgICAgICAgICAgICAgICAgICAgICAgIG91dHB1dCA9IGYi6ZSZ6K+v77yae2V4Y30iCiAgICAgICAgICAgICAgICAgICAgY2FuY2VsbGVkID0gX2lzX2NhbmNlbGxlZChpc19jYW5jZWxsZWQpCiAgICAgICAgICAgICAgICAgICAgaWYgbm90IGNhbmNlbGxlZDoKICAgICAgICAgICAgICAgICAgICAgICAgX25vdGlmeSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uX2FjdGl2aXR5LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgX3Rvb2xfcmVzdWx0X3RleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmYWlsZWQ9c3RyKG91dHB1dCkuc3RhcnRzd2l0aCgi6ZSZ6K+vIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBzZWxmLl9tZW1vcnkuYXBwZW5kKHsKICAgICAgICAgICAgICAgICAgICAicm9sZSI6ICJ0b29sIiwKICAgICAgICAgICAgICAgICAgICAidG9vbF9jYWxsX2lkIjogZiJjYWxsX3tpbmRleH0iLAogICAgICAgICAgICAgICAgICAgICJjb250ZW50Ijogc3RyKG91dHB1dCksCiAgICAgICAgICAgICAgICB9KQogICAgICAgIHJldHVybiBjYW5jZWxsZWQKCiAgICBkZWYgX3JlY29yZF9yZWplY3RlZF9iYXRjaCgKICAgICAgICBzZWxmLAogICAgICAgIHRvb2xfY2FsbHM6IExpc3RbZGljdF0sCiAgICAgICAgZm9yYmlkZGVuX25hbWVzOiBzZXQsCiAgICAgICAgKiwKICAgICAgICBjb250ZW50OiBzdHIsCiAgICApIC0+IE5vbmU6CiAgICAgICAgIiIi5Li65pW05om56LCD55So5YaZ5YWl5LiA6Ie055qE5ouS57ud57uT5p6c77yM6YG/5YWN5oKs56m6IHRvb2xfY2FsbF9pZOOAgiIiIgogICAgICAgIHNlbGYuX21lbW9yeS5hcHBlbmQoX2Fzc2lzdGFudF90b29sX21lc3NhZ2UodG9vbF9jYWxscywgY29udGVudCkpCiAgICAgICAgZm9yIGluZGV4LCB0b29sX2NhbGwgaW4gZW51bWVyYXRlKHRvb2xfY2FsbHMpOgogICAgICAgICAgICBuYW1lLCBfID0gX25vcm1hbGl6ZV90b29sX2NhbGwodG9vbF9jYWxsKQogICAgICAgICAgICBvdXRwdXQgPSAoCiAgICAgICAgICAgICAgICAi6ZSZ6K+v77ya6K+l5pON5L2c6KKr5ouS57ud5omn6KGM77yI56aB5q2i5pON5L2c77yJ44CCIgogICAgICAgICAgICAgICAgaWYgbmFtZSBpbiBmb3JiaWRkZW5fbmFtZXMKICAgICAgICAgICAgICAgIGVsc2UgIuacquaJp+ihjO+8muWQjOS4gOaJueW3peWFt+iwg+eUqOS4reWMheWQq+emgeatouaTjeS9nOOAgiIKICAgICAgICAgICAgKQogICAgICAgICAgICBzZWxmLl9tZW1vcnkuYXBwZW5kKHsKICAgICAgICAgICAgICAgICJyb2xlIjogInRvb2wiLAogICAgICAgICAgICAgICAgInRvb2xfY2FsbF9pZCI6IGYiY2FsbF97aW5kZXh9IiwKICAgICAgICAgICAgICAgICJjb250ZW50Ijogb3V0cHV0LAogICAgICAgICAgICB9KQoKICAgIGRlZiBfcGVuZGluZ19wcm9tcHQoc2VsZikgLT4gc3RyOgogICAgICAgIGlmIG5vdCBzZWxmLnBlbmRpbmc6CiAgICAgICAgICAgIHJldHVybiAi5b2T5YmN5rKh5pyJ5b6F56Gu6K6k55qE5pON5L2c44CCIgogICAgICAgIGxpbmVzID0gWyLmo4DmtYvliLDpnIDopoHnoa7orqTnmoTlt6XlhbfosIPnlKjjgILnoa7orqTlkI7lsIbkvp3mrKHmiafooYzku6XkuIvlhajpg6jmk43kvZzvvJoiXQogICAgICAgIGZvciB0b29sX2NhbGwgaW4gc2VsZi5wZW5kaW5nOgogICAgICAgICAgICBuYW1lLCBhcmd1bWVudHMgPSBfbm9ybWFsaXplX3Rvb2xfY2FsbCh0b29sX2NhbGwpCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIG5lZWRzX2NvbmZpcm1hdGlvbiA9IHNlbGYuX3JlZ2lzdHJ5Lm5lZWRzX2NvbmZpcm1hdGlvbigKICAgICAgICAgICAgICAgICAgICBuYW1lLCBhcmd1bWVudHMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgICAgIG5lZWRzX2NvbmZpcm1hdGlvbiA9IFRydWUKICAgICAgICAgICAgbWFya2VyID0gIumcgOehruiupCIgaWYgbmVlZHNfY29uZmlybWF0aW9uIGVsc2UgIuWQjOaJueaJp+ihjCIKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiLSB7bmFtZX3vvIh7bWFya2Vyfe+8ie+8mntfZm9ybWF0X2FyZ3VtZW50cyhhcmd1bWVudHMpfSIpCiAgICAgICAgbGluZXMuYXBwZW5kKCLor7flm57lpI3jgIznoa7orqTjgI3nu6fnu63vvIzmiJbjgIzlj5bmtojjgI3mlL7lvIPjgIIiKQogICAgICAgIHJldHVybiAiXG4iLmpvaW4obGluZXMpCgogICAgZGVmIF9mYWxsYmFjayhzZWxmKSAtPiBzdHI6CiAgICAgICAgcmVwbHkgPSAi5oqx5q2J77yM5aSE55CG5Lit6YGH5Yiw6Zeu6aKY77yM6K+356iN5ZCO5YaN6K+V44CCIgogICAgICAgIHNlbGYuX21lbW9yeS5hZGRfYXNzaXN0YW50KHJlcGx5KQogICAgICAgIHJldHVybiByZXBseQoKCmRlZiBfYXNzaXN0YW50X3Rvb2xfbWVzc2FnZSh0b29sX2NhbGxzOiBMaXN0W2RpY3RdLCBjb250ZW50OiBzdHIpIC0+IGRpY3Q6CiAgICAiIiLmnoTpgKDljIXlkKvlrozmlbQgdG9vbF9jYWxscyDnmoQgYXNzaXN0YW50IOa2iOaBr+OAgiIiIgogICAgbm9ybWFsaXplZCA9IFtfbm9ybWFsaXplX3Rvb2xfY2FsbCh0b29sX2NhbGwpIGZvciB0b29sX2NhbGwgaW4gdG9vbF9jYWxsc10KICAgIHJldHVybiB7CiAgICAgICAgInJvbGUiOiAiYXNzaXN0YW50IiwKICAgICAgICAiY29udGVudCI6IGNvbnRlbnQgb3IgTm9uZSwKICAgICAgICAidG9vbF9jYWxscyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgImlkIjogZiJjYWxsX3tpbmRleH0iLAogICAgICAgICAgICAgICAgInR5cGUiOiAiZnVuY3Rpb24iLAogICAgICAgICAgICAgICAgImZ1bmN0aW9uIjogewogICAgICAgICAgICAgICAgICAgICJuYW1lIjogbmFtZSwKICAgICAgICAgICAgICAgICAgICAiYXJndW1lbnRzIjogX2R1bXBzKGFyZ3VtZW50cyksCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvciBpbmRleCwgKG5hbWUsIGFyZ3VtZW50cykgaW4gZW51bWVyYXRlKG5vcm1hbGl6ZWQpCiAgICAgICAgXSwKICAgIH0KCgpkZWYgX25vcm1hbGl6ZV90b29sX2NhbGwodG9vbF9jYWxsOiBkaWN0KSAtPiB0dXBsZVtzdHIsIGRpY3RdOgogICAgbmFtZSA9IHN0cih0b29sX2NhbGwuZ2V0KCJuYW1lIiwgIiIpKQogICAgYXJndW1lbnRzID0gdG9vbF9jYWxsLmdldCgiYXJndW1lbnRzIiwge30pCiAgICBpZiBub3QgaXNpbnN0YW5jZShhcmd1bWVudHMsIGRpY3QpOgogICAgICAgIGFyZ3VtZW50cyA9IHt9CiAgICByZXR1cm4gbmFtZSwgYXJndW1lbnRzCgoKZGVmIF9mb3JtYXRfYXJndW1lbnRzKGFyZ3VtZW50czogZGljdCkgLT4gc3RyOgogICAgdGV4dCA9IF9kdW1wcyhhcmd1bWVudHMpCiAgICByZXR1cm4gdGV4dCBpZiBsZW4odGV4dCkgPD0gMTYwIGVsc2UgdGV4dFs6MTU3XSArICIuLi4iCgoKZGVmIF9pc19jYW5jZWxsZWQoY2hlY2tlcjogQ2FuY2VsQ2hlY2tlcikgLT4gYm9vbDoKICAgIHJldHVybiBib29sKGNoZWNrZXIgYW5kIGNoZWNrZXIoKSkKCgpkZWYgX25vdGlmeShjYWxsYmFjazogQWN0aXZpdHlDYWxsYmFjaywgdGV4dDogc3RyKSAtPiBOb25lOgogICAgaWYgbm90IGNhbGxiYWNrOgogICAgICAgIHJldHVybgogICAgdHJ5OgogICAgICAgIGNhbGxiYWNrKHRleHQpCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICMg54q25oCB5bGV56S65aSx6LSl5LiN6IO95Lit5pat5b2T5YmN5Lu75Yqh44CCCiAgICAgICAgcmV0dXJuCgoKZGVmIF90b29sX3N0YXJ0X3RleHQobmFtZTogc3RyLCBhcmd1bWVudHM6IGRpY3QpIC0+IHN0cjoKICAgIHRhcmdldCA9IF9zaG9ydF90YXJnZXQoYXJndW1lbnRzKQogICAgaWYgbmFtZSA9PSAicmVhZF9maWxlIjoKICAgICAgICByZXR1cm4gZiLmiJHlhYjor7vlj5bmlofku7bvvJp7dGFyZ2V0feOAgiIgaWYgdGFyZ2V0IGVsc2UgIuaIkeWFiOivu+WPluaWh+S7tuOAgiIKICAgIGlmIG5hbWUgPT0gIndyaXRlX2ZpbGUiOgogICAgICAgIHJldHVybiBmIuaIkeWFiOWGmeWFpeaWh+S7tu+8mnt0YXJnZXR944CCIiBpZiB0YXJnZXQgZWxzZSAi5oiR5YWI5YaZ5YWl5paH5Lu244CCIgogICAgaWYgbmFtZSA9PSAic3lzdGVtX2luZm8iOgogICAgICAgIHJldHVybiAi5oiR5YWI5p+l55yL57O757uf5L+h5oGv44CCIgogICAgaWYgbmFtZSA9PSAiZ2V0X3VzZXJfaW5mbyI6CiAgICAgICAgcmV0dXJuICgKICAgICAgICAgICAgZiLmiJHlhYjmn6Xor6Lplb/mnJ/orrDlv4bkuK3nmoTjgIx7dGFyZ2V0feOAjeOAgiIKICAgICAgICAgICAgaWYgdGFyZ2V0IGVsc2UgIuaIkeWFiOafpeivoumVv+acn+iusOW/huOAgiIKICAgICAgICApCiAgICBpZiBuYW1lID09ICJzYXZlX3VzZXJfaW5mbyI6CiAgICAgICAgcmV0dXJuICgKICAgICAgICAgICAgZiLmiJHlhYjmm7TmlrDplb/mnJ/orrDlv4bkuK3nmoTjgIx7dGFyZ2V0feOAjeOAgiIKICAgICAgICAgICAgaWYgdGFyZ2V0IGVsc2UgIuaIkeWFiOabtOaWsOmVv+acn+iusOW/huOAgiIKICAgICAgICApCiAgICBpZiBuYW1lID09ICJleGVjdXRlX3B5dGhvbiI6CiAgICAgICAgcmV0dXJuICLmiJHlhYjov5DooYwgUHl0aG9uIOiEmuacrOOAgiIKICAgIGlmIG5hbWUgPT0gImV4ZWN1dGVfcG93ZXJzaGVsbCI6CiAgICAgICAgcmV0dXJuICLmiJHlhYjmiafooYwgUG93ZXJTaGVsbCDlkb3ku6TjgIIiCiAgICByZXR1cm4gZiLmiJHlhYjmiafooYzlt6XlhbfvvJp7bmFtZX3jgIIiCgoKZGVmIF90b29sX3Jlc3VsdF90ZXh0KG5hbWU6IHN0ciwgKiwgZmFpbGVkOiBib29sKSAtPiBzdHI6CiAgICBsYWJlbCA9IF9UT09MX0xBQkVMUy5nZXQobmFtZSwgbmFtZSkKICAgIGlmIGZhaWxlZDoKICAgICAgICByZXR1cm4gZiJ7bGFiZWx95pe25Ye66ZSZ77yM5oiR5q2j5Zyo5YiG5p6Q5Y6f5Zug44CCIgogICAgcmV0dXJuIGYie2xhYmVsfeWujOaIkO+8jOaIkee7p+e7reaVtOeQhuOAgiIKCgpkZWYgX3Nob3J0X3RhcmdldChhcmd1bWVudHM6IGRpY3QpIC0+IHN0cjoKICAgIGZvciBrZXkgaW4gKCJwYXRoIiwgImtleSIpOgogICAgICAgIHZhbHVlID0gYXJndW1lbnRzLmdldChrZXkpCiAgICAgICAgaWYgbm90IHZhbHVlOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHRleHQgPSBzdHIodmFsdWUpLnJlcGxhY2UoIlxcIiwgIi8iKS5yc3RyaXAoIi8iKQogICAgICAgIHRleHQgPSB0ZXh0LnJzcGxpdCgiLyIsIDEpWy0xXSBpZiBrZXkgPT0gInBhdGgiIGVsc2UgdGV4dAogICAgICAgIHJldHVybiB0ZXh0IGlmIGxlbih0ZXh0KSA8PSA0MCBlbHNlIHRleHRbOjM3XSArICIuLi4iCiAgICByZXR1cm4gIiIKCgpkZWYgX2Nsb3NlX3N0cmVhbShzdHJlYW0pIC0+IE5vbmU6CiAgICBjbG9zZSA9IGdldGF0dHIoc3RyZWFtLCAiY2xvc2UiLCBOb25lKQogICAgaWYgY2FsbGFibGUoY2xvc2UpOgogICAgICAgIGNsb3NlKCkKCgpkZWYgX2R1bXBzKGFyZ3VtZW50czogZGljdCkgLT4gc3RyOgogICAgcmV0dXJuIGpzb24uZHVtcHMoYXJndW1lbnRzLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGRlZmF1bHQ9c3RyKQo=
+"""AgentRuntime：ReAct 循环、权限确认、取消与工具执行。"""
+from __future__ import annotations
+
+import json
+from typing import Callable, Iterator, List, Optional, Protocol
+
+from abilities.llm.base import LLMProvider
+from agent.tools.cancellation import use_cancel_checker
+from agent.tools.registry import ToolRegistry
+from core import config
+
+PERMISSION_ASK = "ask"
+PERMISSION_FULL = "full"
+CancelChecker = Optional[Callable[[], bool]]
+ActivityCallback = Optional[Callable[[str], None]]
+
+_TOOL_LABELS = {
+    "read_file": "文件读取",
+    "write_file": "文件写入",
+    "system_info": "系统信息查询",
+    "get_user_info": "长期记忆查询",
+    "save_user_info": "长期记忆更新",
+    "execute_python": "Python 脚本执行",
+    "execute_powershell": "PowerShell 命令执行",
+}
+
+
+class ConversationMemory(Protocol):
+    """AgentRuntime 所需的最小会话记忆接口。"""
+
+    def messages(self) -> List[dict]:
+        ...
+
+    def snapshot(self) -> List[dict]:
+        ...
+
+    def restore(self, messages: List[dict]) -> None:
+        ...
+
+    def add_user(self, content: str) -> None:
+        ...
+
+    def add_assistant(self, content: str) -> None:
+        ...
+
+    def append(self, message: dict) -> None:
+        ...
+
+
+class AgentRuntime:
+    """ReAct 循环运行时。"""
+
+    def __init__(
+        self,
+        llm: LLMProvider,
+        registry: ToolRegistry,
+        memory: ConversationMemory,
+        max_iterations: Optional[int] = None,
+        permission_mode: str = PERMISSION_ASK,
+    ) -> None:
+        self._llm = llm
+        self._registry = registry
+        self._memory = memory
+        self._max_iterations = (
+            max_iterations if max_iterations is not None
+            else config.max_iterations()
+        )
+        self._permission_mode = permission_mode
+        self.pending: Optional[List[dict]] = None
+
+    def set_permission_mode(self, mode: str) -> None:
+        self._permission_mode = mode
+
+    def permission_mode(self) -> str:
+        return self._permission_mode
+
+    def has_pending(self) -> bool:
+        return self.pending is not None
+
+    def run(self, user_text: str) -> str:
+        """非流式执行一轮对话。"""
+        if self.has_pending():
+            return self._pending_prompt()
+
+        self._memory.add_user(user_text)
+
+        for _ in range(self._max_iterations):
+            result = self._llm.generate(
+                self._memory.messages(),
+                tools=self._registry.openai_schemas() or None,
+            )
+            tool_calls = result.get("tool_calls") or []
+            if tool_calls:
+                status = self._try_execute_tools(
+                    tool_calls,
+                    content=result.get("content") or "",
+                )
+                if status == "paused":
+                    return self._pending_prompt()
+                continue
+
+            content = result.get("content") or ""
+            self._memory.add_assistant(content)
+            return content
+
+        return self._fallback()
+
+    def run_stream(
+        self,
+        user_text: str,
+        is_cancelled: CancelChecker = None,
+        on_activity: ActivityCallback = None,
+    ) -> Iterator[str]:
+        """流式执行一轮对话；取消时回滚本轮未提交的记忆。"""
+        if self.has_pending():
+            yield self._pending_prompt()
+            return
+
+        snapshot = self._memory.snapshot()
+        self._memory.add_user(user_text)
+        _notify(on_activity, "正在分析任务要求。")
+        try:
+            for iteration in range(self._max_iterations):
+                if _is_cancelled(is_cancelled):
+                    self._memory.restore(snapshot)
+                    return
+
+                _notify(
+                    on_activity,
+                    "正在请求模型分析任务。"
+                    if iteration == 0
+                    else "正在结合工具结果继续分析。",
+                )
+                parts: List[str] = []
+                tool_calls: List[dict] = []
+                answer_notified = False
+                stream = self._llm.stream_with_tools(
+                    self._memory.messages(),
+                    tools=self._registry.openai_schemas() or None,
+                )
+                try:
+                    for event in stream:
+                        if _is_cancelled(is_cancelled):
+                            self._memory.restore(snapshot)
+                            return
+                        event_type = event.get("type")
+                        if event_type == "content":
+                            content = event.get("content") or ""
+                            if content:
+                                if not answer_notified:
+                                    _notify(on_activity, "正在生成回复。")
+                                    answer_notified = True
+                                parts.append(content)
+                                yield content
+                        elif event_type == "tool_calls":
+                            tool_calls.extend(event.get("tool_calls") or [])
+                finally:
+                    _close_stream(stream)
+
+                if _is_cancelled(is_cancelled):
+                    self._memory.restore(snapshot)
+                    return
+
+                if tool_calls:
+                    status = self._try_execute_tools(
+                        tool_calls,
+                        is_cancelled=is_cancelled,
+                        content="".join(parts),
+                        on_activity=on_activity,
+                    )
+                    if status == "paused":
+                        yield self._pending_prompt()
+                        return
+                    if status == "cancelled":
+                        self._memory.restore(snapshot)
+                        return
+                    continue
+
+                content = "".join(parts)
+                if content:
+                    self._memory.add_assistant(content)
+                    return
+
+            if _is_cancelled(is_cancelled):
+                self._memory.restore(snapshot)
+                return
+            yield self._fallback()
+        except GeneratorExit:
+            self._memory.restore(snapshot)
+            raise
+        except Exception:
+            self._memory.restore(snapshot)
+            raise
+
+    def resolve_pending(
+        self,
+        confirmed: bool,
+        is_cancelled: CancelChecker = None,
+        on_activity: ActivityCallback = None,
+    ) -> str:
+        """处理待确认操作：确认后执行，取消则丢弃。"""
+        if not self.has_pending():
+            return "当前没有待确认的操作。"
+        if not confirmed:
+            self.pending = None
+            reply = "已取消操作。"
+            self._memory.add_assistant(reply)
+            return reply
+
+        tool_calls = self.pending or []
+        self.pending = None
+        _notify(on_activity, "正在执行你确认的操作。")
+        if self._execute_tools(
+            tool_calls,
+            is_cancelled=is_cancelled,
+            on_activity=on_activity,
+        ):
+            reply = "已停止执行。"
+            self._memory.add_assistant(reply)
+            return reply
+        if _is_cancelled(is_cancelled):
+            reply = "已停止执行。"
+            self._memory.add_assistant(reply)
+            return reply
+
+        for _ in range(self._max_iterations):
+            _notify(on_activity, "正在整理操作结果。")
+            result = self._llm.generate(
+                self._memory.messages(),
+                tools=self._registry.openai_schemas() or None,
+            )
+            if _is_cancelled(is_cancelled):
+                reply = "已停止执行。"
+                self._memory.add_assistant(reply)
+                return reply
+
+            tool_calls = result.get("tool_calls") or []
+            if tool_calls:
+                status = self._try_execute_tools(
+                    tool_calls,
+                    is_cancelled=is_cancelled,
+                    content=result.get("content") or "",
+                    on_activity=on_activity,
+                )
+                if status == "paused":
+                    return self._pending_prompt()
+                if status == "cancelled":
+                    reply = "已停止执行。"
+                    self._memory.add_assistant(reply)
+                    return reply
+                continue
+
+            content = result.get("content") or ""
+            self._memory.add_assistant(content)
+            return content
+        return self._fallback()
+
+    def _try_execute_tools(
+        self,
+        tool_calls: List[dict],
+        *,
+        is_cancelled: CancelChecker = None,
+        content: str = "",
+        on_activity: ActivityCallback = None,
+    ) -> str:
+        """预检并执行工具，返回 executed / paused / rejected / cancelled。"""
+        if _is_cancelled(is_cancelled):
+            return "cancelled"
+
+        forbidden_names = set()
+        confirm_names = set()
+        for tool_call in tool_calls:
+            name, arguments = _normalize_tool_call(tool_call)
+            try:
+                if self._registry.is_forbidden(name, arguments):
+                    forbidden_names.add(name)
+            except Exception:
+                # 风险检查失败时按禁止操作处理。
+                forbidden_names.add(name)
+            try:
+                needs_confirmation = self._registry.needs_confirmation(
+                    name, arguments
+                )
+            except Exception:
+                needs_confirmation = True
+            if needs_confirmation:
+                confirm_names.add(name)
+
+        if forbidden_names:
+            _notify(on_activity, "检测到禁止操作，正在调整处理方式。")
+            self._record_rejected_batch(
+                tool_calls,
+                forbidden_names,
+                content=content,
+            )
+            return "rejected"
+
+        if self._permission_mode == PERMISSION_ASK and confirm_names:
+            _notify(on_activity, "这一步需要你确认后才能继续。")
+            self.pending = list(tool_calls)
+            return "paused"
+
+        if _is_cancelled(is_cancelled):
+            return "cancelled"
+        self._execute_tools(
+            tool_calls,
+            is_cancelled=is_cancelled,
+            content=content,
+            on_activity=on_activity,
+        )
+        return "cancelled" if _is_cancelled(is_cancelled) else "executed"
+
+    def _execute_tools(
+        self,
+        tool_calls: List[dict],
+        *,
+        is_cancelled: CancelChecker = None,
+        content: str = "",
+        on_activity: ActivityCallback = None,
+    ) -> bool:
+        """执行工具并写回完整 tool 消息组，返回是否被取消。"""
+        self._memory.append(_assistant_tool_message(tool_calls, content))
+        cancelled = False
+        with use_cancel_checker(is_cancelled):
+            for index, tool_call in enumerate(tool_calls):
+                name, arguments = _normalize_tool_call(tool_call)
+                if cancelled or _is_cancelled(is_cancelled):
+                    cancelled = True
+                    output = "错误：操作已取消。"
+                else:
+                    _notify(on_activity, _tool_start_text(name, arguments))
+                    try:
+                        output = self._registry.call(name, arguments)
+                    except Exception as exc:  # noqa: BLE001
+                        output = f"错误：{exc}"
+                    cancelled = _is_cancelled(is_cancelled)
+                    if not cancelled:
+                        _notify(
+                            on_activity,
+                            _tool_result_text(
+                                name,
+                                failed=str(output).startswith("错误"),
+                            ),
+                        )
+                self._memory.append({
+                    "role": "tool",
+                    "tool_call_id": f"call_{index}",
+                    "content": str(output),
+                })
+        return cancelled
+
+    def _record_rejected_batch(
+        self,
+        tool_calls: List[dict],
+        forbidden_names: set,
+        *,
+        content: str,
+    ) -> None:
+        """为整批调用写入一致的拒绝结果，避免悬空 tool_call_id。"""
+        self._memory.append(_assistant_tool_message(tool_calls, content))
+        for index, tool_call in enumerate(tool_calls):
+            name, _ = _normalize_tool_call(tool_call)
+            output = (
+                "错误：该操作被拒绝执行（禁止操作）。"
+                if name in forbidden_names
+                else "未执行：同一批工具调用中包含禁止操作。"
+            )
+            self._memory.append({
+                "role": "tool",
+                "tool_call_id": f"call_{index}",
+                "content": output,
+            })
+
+    def _pending_prompt(self) -> str:
+        if not self.pending:
+            return "当前没有待确认的操作。"
+        lines = ["检测到需要确认的工具调用。确认后将依次执行以下全部操作："]
+        for tool_call in self.pending:
+            name, arguments = _normalize_tool_call(tool_call)
+            try:
+                needs_confirmation = self._registry.needs_confirmation(
+                    name, arguments
+                )
+            except Exception:
+                needs_confirmation = True
+            marker = "需确认" if needs_confirmation else "同批执行"
+            lines.append(f"- {name}（{marker}）：{_format_arguments(arguments)}")
+        lines.append("请回复「确认」继续，或「取消」放弃。")
+        return "\n".join(lines)
+
+    def _fallback(self) -> str:
+        reply = "抱歉，处理中遇到问题，请稍后再试。"
+        self._memory.add_assistant(reply)
+        return reply
+
+
+def _assistant_tool_message(tool_calls: List[dict], content: str) -> dict:
+    """构造包含完整 tool_calls 的 assistant 消息。"""
+    normalized = [_normalize_tool_call(tool_call) for tool_call in tool_calls]
+    return {
+        "role": "assistant",
+        "content": content or None,
+        "tool_calls": [
+            {
+                "id": f"call_{index}",
+                "type": "function",
+                "function": {
+                    "name": name,
+                    "arguments": _dumps(arguments),
+                },
+            }
+            for index, (name, arguments) in enumerate(normalized)
+        ],
+    }
+
+
+def _normalize_tool_call(tool_call: dict) -> tuple[str, dict]:
+    name = str(tool_call.get("name", ""))
+    arguments = tool_call.get("arguments", {})
+    if not isinstance(arguments, dict):
+        arguments = {}
+    return name, arguments
+
+
+def _format_arguments(arguments: dict) -> str:
+    text = _dumps(arguments)
+    return text if len(text) <= 160 else text[:157] + "..."
+
+
+def _is_cancelled(checker: CancelChecker) -> bool:
+    return bool(checker and checker())
+
+
+def _notify(callback: ActivityCallback, text: str) -> None:
+    if not callback:
+        return
+    try:
+        callback(text)
+    except Exception:
+        # 状态展示失败不能中断当前任务。
+        return
+
+
+def _tool_start_text(name: str, arguments: dict) -> str:
+    target = _short_target(arguments)
+    if name == "read_file":
+        return f"我先读取文件：{target}。" if target else "我先读取文件。"
+    if name == "write_file":
+        return f"我先写入文件：{target}。" if target else "我先写入文件。"
+    if name == "system_info":
+        return "我先查看系统信息。"
+    if name == "get_user_info":
+        return (
+            f"我先查询长期记忆中的「{target}」。"
+            if target else "我先查询长期记忆。"
+        )
+    if name == "save_user_info":
+        return (
+            f"我先更新长期记忆中的「{target}」。"
+            if target else "我先更新长期记忆。"
+        )
+    if name == "execute_python":
+        return "我先运行 Python 脚本。"
+    if name == "execute_powershell":
+        return "我先执行 PowerShell 命令。"
+    return f"我先执行工具：{name}。"
+
+
+def _tool_result_text(name: str, *, failed: bool) -> str:
+    label = _TOOL_LABELS.get(name, name)
+    if failed:
+        return f"{label}时出错，我正在分析原因。"
+    return f"{label}完成，我继续整理。"
+
+
+def _short_target(arguments: dict) -> str:
+    for key in ("path", "key"):
+        value = arguments.get(key)
+        if not value:
+            continue
+        text = str(value).replace("\\", "/").rstrip("/")
+        text = text.rsplit("/", 1)[-1] if key == "path" else text
+        return text if len(text) <= 40 else text[:37] + "..."
+    return ""
+
+
+def _close_stream(stream) -> None:
+    close = getattr(stream, "close", None)
+    if callable(close):
+        close()
+
+
+def _dumps(arguments: dict) -> str:
+    return json.dumps(arguments, ensure_ascii=False, default=str)

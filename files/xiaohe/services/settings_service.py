@@ -1,1 +1,1 @@
-IiIi6K6+572u6K+75YaZ77yaLmVudiAvIGtleXJpbmcgLyDplb/mnJ/orrDlv4bjgIIiIiIK
+"""设置读写：.env / keyring / 长期记忆。"""

@@ -1,1 +1,237 @@
-IiIiRGVlcFNlZWtQcm92aWRlciDnmoTljZXlhYPmtYvor5XjgIIKCmZha2Ug5a+56LGh5Lil5qC85qih5oufIG9wZW5haSBTREsgMy54IOeahOecn+Wunue7k+aehO+8mgogICAgcmVzcG9uc2UuY2hvaWNlc1swXS5tZXNzYWdlLmNvbnRlbnQgICAgICDvvIjpnZ7mtYHlvI/vvIkKICAgIGNodW5rLmNob2ljZXNbMF0uZGVsdGEuY29udGVudCAgICAgICAgICAg77yI5rWB5byP77yJCiIiIgppbXBvcnQgb3MKaW1wb3J0IHVuaXR0ZXN0Cgpmcm9tIGFiaWxpdGllcy5sbG0uZGVlcHNlZWsgaW1wb3J0IERlZXBTZWVrUHJvdmlkZXIKCgpjbGFzcyBfTWVzc2FnZToKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjb250ZW50KToKICAgICAgICBzZWxmLmNvbnRlbnQgPSBjb250ZW50CgoKY2xhc3MgX0Nob2ljZToKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjb250ZW50KToKICAgICAgICBzZWxmLm1lc3NhZ2UgPSBfTWVzc2FnZShjb250ZW50KQoKCmNsYXNzIF9Ub29sQ2FsbDoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBuYW1lLCBhcmd1bWVudHMpOgogICAgICAgIHNlbGYuZnVuY3Rpb24gPSBfRnVuY3Rpb24obmFtZSwgYXJndW1lbnRzKQoKCmNsYXNzIF9GdW5jdGlvbjoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBuYW1lLCBhcmd1bWVudHMpOgogICAgICAgIHNlbGYubmFtZSA9IG5hbWUKICAgICAgICBzZWxmLmFyZ3VtZW50cyA9IGFyZ3VtZW50cwoKCmNsYXNzIF9DaG9pY2VXaXRoVG9vbDoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBtZXNzYWdlKToKICAgICAgICBzZWxmLm1lc3NhZ2UgPSBtZXNzYWdlCgoKY2xhc3MgX1Jlc3BvbnNlOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNob2ljZXMpOgogICAgICAgIHNlbGYuY2hvaWNlcyA9IGNob2ljZXMKCgpjbGFzcyBfU3RyZWFtRGVsdGE6CiAgICBkZWYgX19pbml0X18oc2VsZiwgY29udGVudCwgdG9vbF9jYWxscz1Ob25lKToKICAgICAgICBzZWxmLmNvbnRlbnQgPSBjb250ZW50CiAgICAgICAgc2VsZi5yb2xlID0gTm9uZQogICAgICAgIHNlbGYudG9vbF9jYWxscyA9IHRvb2xfY2FsbHMKCgpjbGFzcyBfU3RyZWFtQ2hvaWNlOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGRlbHRhKToKICAgICAgICBzZWxmLmRlbHRhID0gZGVsdGEKCgpjbGFzcyBfU3RyZWFtQ2h1bms6CiAgICAiIiLmqKHmi58gQ2hhdENvbXBsZXRpb25DaHVua++8muiBmuWQiOS4gOS4qiBjaG9pY2VzIOWIl+ihqOOAgiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjaG9pY2UpOgogICAgICAgIHNlbGYuY2hvaWNlcyA9IFtjaG9pY2VdCgoKY2xhc3MgX1N0cmVhbVRvb2xGdW5jdGlvbjoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBuYW1lPU5vbmUsIGFyZ3VtZW50cz1Ob25lKToKICAgICAgICBzZWxmLm5hbWUgPSBuYW1lCiAgICAgICAgc2VsZi5hcmd1bWVudHMgPSBhcmd1bWVudHMKCgpjbGFzcyBfU3RyZWFtVG9vbENhbGw6CiAgICBkZWYgX19pbml0X18oc2VsZiwgaW5kZXg9MCwgY2FsbF9pZD1Ob25lLCBmdW5jdGlvbj1Ob25lKToKICAgICAgICBzZWxmLmluZGV4ID0gaW5kZXgKICAgICAgICBzZWxmLmlkID0gY2FsbF9pZAogICAgICAgIHNlbGYuZnVuY3Rpb24gPSBmdW5jdGlvbgoKCmNsYXNzIF9GYWtlU3RyZWFtOgogICAgIiIi5qih5ouf5rWB5byP5ZON5bqU6L+t5Luj5Zmo44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNodW5rcyk6CiAgICAgICAgc2VsZi5fY2h1bmtzID0gY2h1bmtzCgogICAgZGVmIF9faXRlcl9fKHNlbGYpOgogICAgICAgIHJldHVybiBpdGVyKHNlbGYuX2NodW5rcykKCgpjbGFzcyBfRmFrZUNvbXBsZXRpb25zOgogICAgIiIi6K6w5b2V6LCD55So5Y+C5pWw5bm26L+U5Zue6aKE6K6+5ZON5bqU44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHJlc3BvbnNlKToKICAgICAgICBzZWxmLmxhc3Rfa3dhcmdzID0gTm9uZQogICAgICAgIHNlbGYuX3Jlc3BvbnNlID0gcmVzcG9uc2UKCiAgICBkZWYgY3JlYXRlKHNlbGYsICoqa3dhcmdzKToKICAgICAgICBzZWxmLmxhc3Rfa3dhcmdzID0ga3dhcmdzCiAgICAgICAgcmV0dXJuIHNlbGYuX3Jlc3BvbnNlCgoKY2xhc3MgX0Zha2VDaGF0OgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNvbXBsZXRpb25zKToKICAgICAgICBzZWxmLmNvbXBsZXRpb25zID0gY29tcGxldGlvbnMKCgpjbGFzcyBfRmFrZUNsaWVudDoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCByZXNwb25zZSk6CiAgICAgICAgc2VsZi5fY29tcGxldGlvbnMgPSBfRmFrZUNvbXBsZXRpb25zKHJlc3BvbnNlKQogICAgICAgIHNlbGYuY2hhdCA9IF9GYWtlQ2hhdChzZWxmLl9jb21wbGV0aW9ucykKCiAgICBAcHJvcGVydHkKICAgIGRlZiBjb21wbGV0aW9ucyhzZWxmKToKICAgICAgICByZXR1cm4gc2VsZi5fY29tcGxldGlvbnMKCgpkZWYgX21ha2Vfc3RyZWFtX2NodW5rKGNvbnRlbnQpOgogICAgcmV0dXJuIF9TdHJlYW1DaHVuayhfU3RyZWFtQ2hvaWNlKF9TdHJlYW1EZWx0YShjb250ZW50KSkpCgoKIyDml6AgY29udGVudCDnmoQgY2h1bmvvvIjlpoLnqbogZGVsdGHvvInvvIznlKjkuo7mtYvor5Xot7Pov4fpgLvovpEKX0VNUFRZX0RFTFRBX0NIVU5LID0gX1N0cmVhbUNodW5rKF9TdHJlYW1DaG9pY2UoX1N0cmVhbURlbHRhKE5vbmUpKSkKCgpjbGFzcyBUZXN0RGVlcFNlZWtQcm92aWRlcih1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgc2V0VXAoc2VsZik6CiAgICAgICAgc2VsZi5fc2F2ZWQgPSB7azogb3MuZW52aXJvbi5nZXQoaykgZm9yIGsgaW4KICAgICAgICAgICAgICAgICAgICAgICAoIkRFRVBTRUVLX0FQSV9LRVkiLCAiREVFUFNFRUtfQkFTRSIsICJERUVQU0VFS19NT0RFTCIpfQogICAgICAgIG9zLmVudmlyb25bIkRFRVBTRUVLX0FQSV9LRVkiXSA9ICJzay10ZXN0IgogICAgICAgIG9zLmVudmlyb25bIkRFRVBTRUVLX0JBU0UiXSA9ICJodHRwczovL2FwaS5kZWVwc2Vlay5jb20iCiAgICAgICAgb3MuZW52aXJvblsiREVFUFNFRUtfTU9ERUwiXSA9ICJkZWVwc2Vlay1jaGF0IgoKICAgIGRlZiB0ZWFyRG93bihzZWxmKToKICAgICAgICBmb3IgaywgdiBpbiBzZWxmLl9zYXZlZC5pdGVtcygpOgogICAgICAgICAgICBpZiB2IGlzIE5vbmU6CiAgICAgICAgICAgICAgICBvcy5lbnZpcm9uLnBvcChrLCBOb25lKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgb3MuZW52aXJvbltrXSA9IHYKCiAgICBkZWYgdGVzdF9jaGF0X2V4dHJhY3RzX2NvbnRlbnQoc2VsZik6CiAgICAgICAgY2xpZW50ID0gX0Zha2VDbGllbnQoX1Jlc3BvbnNlKFtfQ2hvaWNlKCLkvaDlpb3vvIzmiJHmmK/lsI/kvZUiKV0pKQogICAgICAgIHByb3ZpZGVyID0gRGVlcFNlZWtQcm92aWRlcihjbGllbnQpCiAgICAgICAgbXNncyA9IFt7InJvbGUiOiAidXNlciIsICJjb250ZW50IjogIuS9oOWlvSJ9XQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocHJvdmlkZXIuY2hhdChtc2dzKSwgIuS9oOWlve+8jOaIkeaYr+Wwj+S9lSIpCgogICAgZGVmIHRlc3RfY2hhdF9wYXNzZXNfbW9kZWxfYW5kX21lc3NhZ2VzKHNlbGYpOgogICAgICAgIGNsaWVudCA9IF9GYWtlQ2xpZW50KF9SZXNwb25zZShbX0Nob2ljZSgieCIpXSkpCiAgICAgICAgcHJvdmlkZXIgPSBEZWVwU2Vla1Byb3ZpZGVyKGNsaWVudCkKICAgICAgICBtc2dzID0gW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiAi5L2g5aW9In1dCiAgICAgICAgcHJvdmlkZXIuY2hhdChtc2dzKQogICAgICAgIGt3YXJncyA9IGNsaWVudC5jb21wbGV0aW9ucy5sYXN0X2t3YXJncwogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoa3dhcmdzWyJtb2RlbCJdLCAiZGVlcHNlZWstY2hhdCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChrd2FyZ3NbIm1lc3NhZ2VzIl0sIG1zZ3MpCiAgICAgICAgc2VsZi5hc3NlcnRJcyhrd2FyZ3NbInN0cmVhbSJdLCBGYWxzZSkKCiAgICBkZWYgdGVzdF9zdHJlYW1feWllbGRzX2NvbnRlbnRfY2h1bmtzKHNlbGYpOgogICAgICAgIGNodW5rcyA9IFtfbWFrZV9zdHJlYW1fY2h1bmsoIuS9oOWlvSIpLCBfbWFrZV9zdHJlYW1fY2h1bmsoIu+8jOaIkeaYr+Wwj+S9lSIpXQogICAgICAgIGNsaWVudCA9IF9GYWtlQ2xpZW50KF9GYWtlU3RyZWFtKGNodW5rcykpCiAgICAgICAgcHJvdmlkZXIgPSBEZWVwU2Vla1Byb3ZpZGVyKGNsaWVudCkKICAgICAgICBtc2dzID0gW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiAi5L2g5aW9In1dCiAgICAgICAgcGFydHMgPSBsaXN0KHByb3ZpZGVyLnN0cmVhbShtc2dzKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHBhcnRzLCBbIuS9oOWlvSIsICLvvIzmiJHmmK/lsI/kvZUiXSkKCiAgICBkZWYgdGVzdF9zdHJlYW1fc2tpcHNfZW1wdHlfZGVsdGEoc2VsZik6CiAgICAgICAgY2h1bmtzID0gWwogICAgICAgICAgICBfbWFrZV9zdHJlYW1fY2h1bmsoImhpIiksCiAgICAgICAgICAgIF9FTVBUWV9ERUxUQV9DSFVOSywKICAgICAgICAgICAgX21ha2Vfc3RyZWFtX2NodW5rKCIgdGhlcmUiKSwKICAgICAgICBdCiAgICAgICAgY2xpZW50ID0gX0Zha2VDbGllbnQoX0Zha2VTdHJlYW0oY2h1bmtzKSkKICAgICAgICBwcm92aWRlciA9IERlZXBTZWVrUHJvdmlkZXIoY2xpZW50KQogICAgICAgIHBhcnRzID0gbGlzdChwcm92aWRlci5zdHJlYW0oW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiAiaGkifV0pKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocGFydHMsIFsiaGkiLCAiIHRoZXJlIl0pCgogICAgZGVmIHRlc3Rfc3RyZWFtX3JlcXVlc3RzX3N0cmVhbV90cnVlKHNlbGYpOgogICAgICAgIGNodW5rcyA9IFtfbWFrZV9zdHJlYW1fY2h1bmsoIngiKV0KICAgICAgICBjbGllbnQgPSBfRmFrZUNsaWVudChfRmFrZVN0cmVhbShjaHVua3MpKQogICAgICAgIHByb3ZpZGVyID0gRGVlcFNlZWtQcm92aWRlcihjbGllbnQpCiAgICAgICAgbGlzdChwcm92aWRlci5zdHJlYW0oW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiAiaGkifV0pKQogICAgICAgIHNlbGYuYXNzZXJ0SXMoY2xpZW50LmNvbXBsZXRpb25zLmxhc3Rfa3dhcmdzWyJzdHJlYW0iXSwgVHJ1ZSkKCiAgICBkZWYgdGVzdF9nZW5lcmF0ZV93aXRoX3Rvb2xfY2FsbHMoc2VsZik6CiAgICAgICAgIiIiZ2VuZXJhdGUg5bqU6Kej5p6QIHRvb2xfY2FsbHMg5Li6IG5hbWUvYXJndW1lbnRzIOe7k+aehOOAgiIiIgogICAgICAgIG1zZyA9IF9NZXNzYWdlKE5vbmUpCiAgICAgICAgbXNnLnRvb2xfY2FsbHMgPSBbX1Rvb2xDYWxsKCJnZXRfdXNlcl9pbmZvIiwgJ3sia2V5IjogIuWnk+WQjSJ9JyldCiAgICAgICAgY2xpZW50ID0gX0Zha2VDbGllbnQoX1Jlc3BvbnNlKFtfQ2hvaWNlV2l0aFRvb2wobXNnKV0pKQogICAgICAgIHByb3ZpZGVyID0gRGVlcFNlZWtQcm92aWRlcihjbGllbnQpCiAgICAgICAgcmVzdWx0ID0gcHJvdmlkZXIuZ2VuZXJhdGUoW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiAi5p+lIn1dLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzPVt7InR5cGUiOiAiZnVuY3Rpb24ifV0pCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXN1bHRbInRvb2xfY2FsbHMiXVswXVsibmFtZSJdLCAiZ2V0X3VzZXJfaW5mbyIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXN1bHRbInRvb2xfY2FsbHMiXVswXVsiYXJndW1lbnRzIl0sIHsia2V5IjogIuWnk+WQjSJ9KQoKICAgIGRlZiB0ZXN0X3N0cmVhbV93aXRoX3Rvb2xzX3VzZXNfb25lX3JlcXVlc3Qoc2VsZik6CiAgICAgICAgY2h1bmtzID0gWwogICAgICAgICAgICBfU3RyZWFtQ2h1bmsoX1N0cmVhbUNob2ljZShfU3RyZWFtRGVsdGEoIuS9oOWlvSIpKSksCiAgICAgICAgICAgIF9TdHJlYW1DaHVuayhfU3RyZWFtQ2hvaWNlKF9TdHJlYW1EZWx0YSgi77yM5LiW55WMIikpKSwKICAgICAgICBdCiAgICAgICAgY2xpZW50ID0gX0Zha2VDbGllbnQoX0Zha2VTdHJlYW0oY2h1bmtzKSkKICAgICAgICBwcm92aWRlciA9IERlZXBTZWVrUHJvdmlkZXIoY2xpZW50KQogICAgICAgIGV2ZW50cyA9IGxpc3QocHJvdmlkZXIuc3RyZWFtX3dpdGhfdG9vbHMoCiAgICAgICAgICAgIFt7InJvbGUiOiAidXNlciIsICJjb250ZW50IjogImhpIn1dLAogICAgICAgICAgICB0b29scz1beyJ0eXBlIjogImZ1bmN0aW9uIn1dLAogICAgICAgICkpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgKICAgICAgICAgICAgW2V2ZW50WyJjb250ZW50Il0gZm9yIGV2ZW50IGluIGV2ZW50cyBpZiBldmVudFsidHlwZSJdID09ICJjb250ZW50Il0sCiAgICAgICAgICAgIFsi5L2g5aW9IiwgIu+8jOS4lueVjCJdLAogICAgICAgICkKICAgICAgICBzZWxmLmFzc2VydFRydWUoY2xpZW50LmNvbXBsZXRpb25zLmxhc3Rfa3dhcmdzWyJzdHJlYW0iXSkKCiAgICBkZWYgdGVzdF9zdHJlYW1fd2l0aF90b29sc19hY2N1bXVsYXRlc19mcmFnbWVudGVkX2NhbGxzKHNlbGYpOgogICAgICAgIHRvb2xfY2FsbHNfMSA9IFsKICAgICAgICAgICAgX1N0cmVhbVRvb2xDYWxsKAogICAgICAgICAgICAgICAgMCwgImNhbGxfMSIsCiAgICAgICAgICAgICAgICBfU3RyZWFtVG9vbEZ1bmN0aW9uKCJnZXRfdXNlcl9pbmZvIiwgJ3sia2V5IjonKSwKICAgICAgICAgICAgKQogICAgICAgIF0KICAgICAgICB0b29sX2NhbGxzXzIgPSBbCiAgICAgICAgICAgIF9TdHJlYW1Ub29sQ2FsbCgKICAgICAgICAgICAgICAgIDAsIE5vbmUsCiAgICAgICAgICAgICAgICBfU3RyZWFtVG9vbEZ1bmN0aW9uKE5vbmUsICcgIuWnk+WQjSJ9JyksCiAgICAgICAgICAgICkKICAgICAgICBdCiAgICAgICAgY2h1bmtzID0gWwogICAgICAgICAgICBfU3RyZWFtQ2h1bmsoX1N0cmVhbUNob2ljZShfU3RyZWFtRGVsdGEoTm9uZSwgdG9vbF9jYWxsc18xKSkpLAogICAgICAgICAgICBfU3RyZWFtQ2h1bmsoX1N0cmVhbUNob2ljZShfU3RyZWFtRGVsdGEoTm9uZSwgdG9vbF9jYWxsc18yKSkpLAogICAgICAgIF0KICAgICAgICBjbGllbnQgPSBfRmFrZUNsaWVudChfRmFrZVN0cmVhbShjaHVua3MpKQogICAgICAgIHByb3ZpZGVyID0gRGVlcFNlZWtQcm92aWRlcihjbGllbnQpCiAgICAgICAgZXZlbnRzID0gbGlzdChwcm92aWRlci5zdHJlYW1fd2l0aF90b29scygKICAgICAgICAgICAgW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiAi5p+lIn1dLAogICAgICAgICAgICB0b29scz1beyJ0eXBlIjogImZ1bmN0aW9uIn1dLAogICAgICAgICkpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChldmVudHNbLTFdWyJ0eXBlIl0sICJ0b29sX2NhbGxzIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKAogICAgICAgICAgICBldmVudHNbLTFdWyJ0b29sX2NhbGxzIl1bMF0sCiAgICAgICAgICAgIHsibmFtZSI6ICJnZXRfdXNlcl9pbmZvIiwgImFyZ3VtZW50cyI6IHsia2V5IjogIuWnk+WQjSJ9fSwKICAgICAgICApCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4oKQo=
+"""DeepSeekProvider 的单元测试。
+
+fake 对象严格模拟 openai SDK 3.x 的真实结构：
+    response.choices[0].message.content      （非流式）
+    chunk.choices[0].delta.content           （流式）
+"""
+import os
+import unittest
+
+from abilities.llm.deepseek import DeepSeekProvider
+
+
+class _Message:
+    def __init__(self, content):
+        self.content = content
+
+
+class _Choice:
+    def __init__(self, content):
+        self.message = _Message(content)
+
+
+class _ToolCall:
+    def __init__(self, name, arguments):
+        self.function = _Function(name, arguments)
+
+
+class _Function:
+    def __init__(self, name, arguments):
+        self.name = name
+        self.arguments = arguments
+
+
+class _ChoiceWithTool:
+    def __init__(self, message):
+        self.message = message
+
+
+class _Response:
+    def __init__(self, choices):
+        self.choices = choices
+
+
+class _StreamDelta:
+    def __init__(self, content, tool_calls=None):
+        self.content = content
+        self.role = None
+        self.tool_calls = tool_calls
+
+
+class _StreamChoice:
+    def __init__(self, delta):
+        self.delta = delta
+
+
+class _StreamChunk:
+    """模拟 ChatCompletionChunk：聚合一个 choices 列表。"""
+
+    def __init__(self, choice):
+        self.choices = [choice]
+
+
+class _StreamToolFunction:
+    def __init__(self, name=None, arguments=None):
+        self.name = name
+        self.arguments = arguments
+
+
+class _StreamToolCall:
+    def __init__(self, index=0, call_id=None, function=None):
+        self.index = index
+        self.id = call_id
+        self.function = function
+
+
+class _FakeStream:
+    """模拟流式响应迭代器。"""
+
+    def __init__(self, chunks):
+        self._chunks = chunks
+
+    def __iter__(self):
+        return iter(self._chunks)
+
+
+class _FakeCompletions:
+    """记录调用参数并返回预设响应。"""
+
+    def __init__(self, response):
+        self.last_kwargs = None
+        self._response = response
+
+    def create(self, **kwargs):
+        self.last_kwargs = kwargs
+        return self._response
+
+
+class _FakeChat:
+    def __init__(self, completions):
+        self.completions = completions
+
+
+class _FakeClient:
+    def __init__(self, response):
+        self._completions = _FakeCompletions(response)
+        self.chat = _FakeChat(self._completions)
+
+    @property
+    def completions(self):
+        return self._completions
+
+
+def _make_stream_chunk(content):
+    return _StreamChunk(_StreamChoice(_StreamDelta(content)))
+
+
+# 无 content 的 chunk（如空 delta），用于测试跳过逻辑
+_EMPTY_DELTA_CHUNK = _StreamChunk(_StreamChoice(_StreamDelta(None)))
+
+
+class TestDeepSeekProvider(unittest.TestCase):
+    def setUp(self):
+        self._saved = {k: os.environ.get(k) for k in
+                       ("DEEPSEEK_API_KEY", "DEEPSEEK_BASE", "DEEPSEEK_MODEL")}
+        os.environ["DEEPSEEK_API_KEY"] = "sk-test"
+        os.environ["DEEPSEEK_BASE"] = "https://api.deepseek.com"
+        os.environ["DEEPSEEK_MODEL"] = "deepseek-chat"
+
+    def tearDown(self):
+        for k, v in self._saved.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+
+    def test_chat_extracts_content(self):
+        client = _FakeClient(_Response([_Choice("你好，我是小何")]))
+        provider = DeepSeekProvider(client)
+        msgs = [{"role": "user", "content": "你好"}]
+        self.assertEqual(provider.chat(msgs), "你好，我是小何")
+
+    def test_chat_passes_model_and_messages(self):
+        client = _FakeClient(_Response([_Choice("x")]))
+        provider = DeepSeekProvider(client)
+        msgs = [{"role": "user", "content": "你好"}]
+        provider.chat(msgs)
+        kwargs = client.completions.last_kwargs
+        self.assertEqual(kwargs["model"], "deepseek-chat")
+        self.assertEqual(kwargs["messages"], msgs)
+        self.assertIs(kwargs["stream"], False)
+
+    def test_stream_yields_content_chunks(self):
+        chunks = [_make_stream_chunk("你好"), _make_stream_chunk("，我是小何")]
+        client = _FakeClient(_FakeStream(chunks))
+        provider = DeepSeekProvider(client)
+        msgs = [{"role": "user", "content": "你好"}]
+        parts = list(provider.stream(msgs))
+        self.assertEqual(parts, ["你好", "，我是小何"])
+
+    def test_stream_skips_empty_delta(self):
+        chunks = [
+            _make_stream_chunk("hi"),
+            _EMPTY_DELTA_CHUNK,
+            _make_stream_chunk(" there"),
+        ]
+        client = _FakeClient(_FakeStream(chunks))
+        provider = DeepSeekProvider(client)
+        parts = list(provider.stream([{"role": "user", "content": "hi"}]))
+        self.assertEqual(parts, ["hi", " there"])
+
+    def test_stream_requests_stream_true(self):
+        chunks = [_make_stream_chunk("x")]
+        client = _FakeClient(_FakeStream(chunks))
+        provider = DeepSeekProvider(client)
+        list(provider.stream([{"role": "user", "content": "hi"}]))
+        self.assertIs(client.completions.last_kwargs["stream"], True)
+
+    def test_generate_with_tool_calls(self):
+        """generate 应解析 tool_calls 为 name/arguments 结构。"""
+        msg = _Message(None)
+        msg.tool_calls = [_ToolCall("get_user_info", '{"key": "姓名"}')]
+        client = _FakeClient(_Response([_ChoiceWithTool(msg)]))
+        provider = DeepSeekProvider(client)
+        result = provider.generate([{"role": "user", "content": "查"}],
+                                   tools=[{"type": "function"}])
+        self.assertEqual(result["tool_calls"][0]["name"], "get_user_info")
+        self.assertEqual(result["tool_calls"][0]["arguments"], {"key": "姓名"})
+
+    def test_stream_with_tools_uses_one_request(self):
+        chunks = [
+            _StreamChunk(_StreamChoice(_StreamDelta("你好"))),
+            _StreamChunk(_StreamChoice(_StreamDelta("，世界"))),
+        ]
+        client = _FakeClient(_FakeStream(chunks))
+        provider = DeepSeekProvider(client)
+        events = list(provider.stream_with_tools(
+            [{"role": "user", "content": "hi"}],
+            tools=[{"type": "function"}],
+        ))
+        self.assertEqual(
+            [event["content"] for event in events if event["type"] == "content"],
+            ["你好", "，世界"],
+        )
+        self.assertTrue(client.completions.last_kwargs["stream"])
+
+    def test_stream_with_tools_accumulates_fragmented_calls(self):
+        tool_calls_1 = [
+            _StreamToolCall(
+                0, "call_1",
+                _StreamToolFunction("get_user_info", '{"key":'),
+            )
+        ]
+        tool_calls_2 = [
+            _StreamToolCall(
+                0, None,
+                _StreamToolFunction(None, ' "姓名"}'),
+            )
+        ]
+        chunks = [
+            _StreamChunk(_StreamChoice(_StreamDelta(None, tool_calls_1))),
+            _StreamChunk(_StreamChoice(_StreamDelta(None, tool_calls_2))),
+        ]
+        client = _FakeClient(_FakeStream(chunks))
+        provider = DeepSeekProvider(client)
+        events = list(provider.stream_with_tools(
+            [{"role": "user", "content": "查"}],
+            tools=[{"type": "function"}],
+        ))
+        self.assertEqual(events[-1]["type"], "tool_calls")
+        self.assertEqual(
+            events[-1]["tool_calls"][0],
+            {"name": "get_user_info", "arguments": {"key": "姓名"}},
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

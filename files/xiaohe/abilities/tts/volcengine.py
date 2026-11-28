@@ -1,1 +1,1 @@
-IiIi54Gr5bGx5byV5pOOIFRUUyDlrp7njrDvvIhzZWVkLXR0cy0yLjDvvIxTU0Ug5rWB5byP77yJ44CCIiIiCg==
+"""火山引擎 TTS 实现（seed-tts-2.0，SSE 流式）。"""

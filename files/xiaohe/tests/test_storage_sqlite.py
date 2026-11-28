@@ -1,1 +1,69 @@
-IiIic3RvcmFnZS5zcWxpdGUg5LiOIExvbmdUZXJtTWVtb3J5IOeahOWNleWFg+a1i+ivleOAgiIiIgppbXBvcnQgb3MKaW1wb3J0IHRlbXBmaWxlCmltcG9ydCB1bml0dGVzdAoKZnJvbSBzdG9yYWdlLnNxbGl0ZSBpbXBvcnQgU1FMaXRlU3RvcmUKZnJvbSBzZXJ2aWNlcy5tZW1vcnlfc2VydmljZSBpbXBvcnQgTG9uZ1Rlcm1NZW1vcnkKCgpjbGFzcyBUZXN0U1FMaXRlU3RvcmUodW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHNldFVwKHNlbGYpOgogICAgICAgIGZkLCBzZWxmLnBhdGggPSB0ZW1wZmlsZS5ta3N0ZW1wKHN1ZmZpeD0iLmRiIikKICAgICAgICBvcy5jbG9zZShmZCkKICAgICAgICBzZWxmLnN0b3JlID0gU1FMaXRlU3RvcmUoc2VsZi5wYXRoKQoKICAgIGRlZiB0ZWFyRG93bihzZWxmKToKICAgICAgICBzZWxmLnN0b3JlLmNsb3NlKCkKICAgICAgICBpZiBvcy5wYXRoLmV4aXN0cyhzZWxmLnBhdGgpOgogICAgICAgICAgICBvcy5yZW1vdmUoc2VsZi5wYXRoKQoKICAgIGRlZiB0ZXN0X3NldF9hbmRfZ2V0KHNlbGYpOgogICAgICAgIHNlbGYuc3RvcmUuc2V0KCJuYW1lIiwgIuWwj+aYjiIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLnN0b3JlLmdldCgibmFtZSIpLCAi5bCP5piOIikKCiAgICBkZWYgdGVzdF9nZXRfbWlzc2luZ19yZXR1cm5zX25vbmUoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRJc05vbmUoc2VsZi5zdG9yZS5nZXQoIuS4jeWtmOWcqCIpKQoKICAgIGRlZiB0ZXN0X292ZXJ3cml0ZShzZWxmKToKICAgICAgICBzZWxmLnN0b3JlLnNldCgiayIsICJ2MSIpCiAgICAgICAgc2VsZi5zdG9yZS5zZXQoImsiLCAidjIiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5zdG9yZS5nZXQoImsiKSwgInYyIikKCiAgICBkZWYgdGVzdF9hbGxfcmV0dXJuc19lbXB0eV9kaWN0X2luaXRpYWxseShzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYuc3RvcmUuYWxsKCksIHt9KQoKCmNsYXNzIFRlc3RMb25nVGVybU1lbW9yeSh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgc2V0VXAoc2VsZik6CiAgICAgICAgZmQsIHNlbGYucGF0aCA9IHRlbXBmaWxlLm1rc3RlbXAoc3VmZml4PSIuZGIiKQogICAgICAgIG9zLmNsb3NlKGZkKQogICAgICAgIHNlbGYubWVtID0gTG9uZ1Rlcm1NZW1vcnkoc2VsZi5wYXRoKQoKICAgIGRlZiB0ZWFyRG93bihzZWxmKToKICAgICAgICBzZWxmLm1lbS5jbG9zZSgpCiAgICAgICAgaWYgb3MucGF0aC5leGlzdHMoc2VsZi5wYXRoKToKICAgICAgICAgICAgb3MucmVtb3ZlKHNlbGYucGF0aCkKCiAgICBkZWYgdGVzdF9zYXZlX2FuZF9nZXQoc2VsZik6CiAgICAgICAgc2VsZi5tZW0uc2F2ZSgidXNlci5uYW1lIiwgIuadjumbtyIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLm1lbS5nZXQoInVzZXIubmFtZSIpLCAi5p2O6Zu3IikKCiAgICBkZWYgdGVzdF9nZXRfY29udGV4dF9lbXB0eShzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYubWVtLmdldF9jb250ZXh0KCksICIiKQoKICAgIGRlZiB0ZXN0X2dldF9jb250ZXh0X2xpc3RzX2luZm8oc2VsZik6CiAgICAgICAgc2VsZi5tZW0uc2F2ZSgidXNlci5uYW1lIiwgIuadjumbtyIpCiAgICAgICAgc2VsZi5tZW0uc2F2ZSgidXNlci5jaXR5IiwgIuWMl+S6rCIpCiAgICAgICAgY3R4ID0gc2VsZi5tZW0uZ2V0X2NvbnRleHQoKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIuadjumbtyIsIGN0eCkKICAgICAgICBzZWxmLmFzc2VydEluKCLljJfkuqwiLCBjdHgpCgogICAgZGVmIHRlc3RfY2xlYXIoc2VsZik6CiAgICAgICAgc2VsZi5tZW0uc2F2ZSgidXNlci5uYW1lIiwgIuadjumbtyIpCiAgICAgICAgc2VsZi5tZW0uY2xlYXIoKQogICAgICAgIHNlbGYuYXNzZXJ0SXNOb25lKHNlbGYubWVtLmdldCgidXNlci5uYW1lIikpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4oKQo=
+"""storage.sqlite 与 LongTermMemory 的单元测试。"""
+import os
+import tempfile
+import unittest
+
+from storage.sqlite import SQLiteStore
+from services.memory_service import LongTermMemory
+
+
+class TestSQLiteStore(unittest.TestCase):
+    def setUp(self):
+        fd, self.path = tempfile.mkstemp(suffix=".db")
+        os.close(fd)
+        self.store = SQLiteStore(self.path)
+
+    def tearDown(self):
+        self.store.close()
+        if os.path.exists(self.path):
+            os.remove(self.path)
+
+    def test_set_and_get(self):
+        self.store.set("name", "小明")
+        self.assertEqual(self.store.get("name"), "小明")
+
+    def test_get_missing_returns_none(self):
+        self.assertIsNone(self.store.get("不存在"))
+
+    def test_overwrite(self):
+        self.store.set("k", "v1")
+        self.store.set("k", "v2")
+        self.assertEqual(self.store.get("k"), "v2")
+
+    def test_all_returns_empty_dict_initially(self):
+        self.assertEqual(self.store.all(), {})
+
+
+class TestLongTermMemory(unittest.TestCase):
+    def setUp(self):
+        fd, self.path = tempfile.mkstemp(suffix=".db")
+        os.close(fd)
+        self.mem = LongTermMemory(self.path)
+
+    def tearDown(self):
+        self.mem.close()
+        if os.path.exists(self.path):
+            os.remove(self.path)
+
+    def test_save_and_get(self):
+        self.mem.save("user.name", "李雷")
+        self.assertEqual(self.mem.get("user.name"), "李雷")
+
+    def test_get_context_empty(self):
+        self.assertEqual(self.mem.get_context(), "")
+
+    def test_get_context_lists_info(self):
+        self.mem.save("user.name", "李雷")
+        self.mem.save("user.city", "北京")
+        ctx = self.mem.get_context()
+        self.assertIn("李雷", ctx)
+        self.assertIn("北京", ctx)
+
+    def test_clear(self):
+        self.mem.save("user.name", "李雷")
+        self.mem.clear()
+        self.assertIsNone(self.mem.get("user.name"))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,1 +1,61 @@
-IiIi5paH5Lu25bel5YW35YWx55So55qE55uu5b2V5LiO5pWP5oSf5paH5Lu26L6555WM44CCIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IEl0ZXJhYmxlLCBMaXN0LCBVbmlvbgoKClBhdGhMaWtlID0gVW5pb25bc3RyLCBvcy5QYXRoTGlrZV0KCl9TRU5TSVRJVkVfTkFNRVMgPSB7CiAgICAiLmVudiIsCiAgICAiLm5ldHJjIiwKICAgICJjcmVkZW50aWFscyIsCiAgICAiaWRfcnNhIiwKICAgICJpZF9lZDI1NTE5IiwKICAgICJ4aWFvaGVfbWNwLmpzb24iLAogICAgInhpYW9oZV9tb2RlbHMuanNvbiIsCiAgICAieGlhb2hlX21lbW9yeS5kYiIsCn0KX1NFTlNJVElWRV9TVUZGSVhFUyA9IHsiLmtleSIsICIucGVtIiwgIi5wZngiLCAiLnAxMiJ9Cl9TRU5TSVRJVkVfRElSUyA9IHsiLmdpdCIsICIuc3NoIiwgIi5hd3MiLCAiLmdudXBnIn0KCgpkZWYgbm9ybWFsaXplX3Jvb3RzKAogICAgYWxsb3dlZF9yb290czogVW5pb25bUGF0aExpa2UsIEl0ZXJhYmxlW1BhdGhMaWtlXSwgTm9uZV0sCikgLT4gTGlzdFtQYXRoXToKICAgICIiIuinhOiMg+WMluWFgeiuuOebruW9le+8m+acquaMh+WumuaXtuWPquWFgeiuuOW9k+WJjeW3peS9nOebruW9leOAgiIiIgogICAgaWYgYWxsb3dlZF9yb290cyBpcyBOb25lOgogICAgICAgIHJvb3RzID0gW1BhdGguY3dkKCldCiAgICBlbGlmIGlzaW5zdGFuY2UoYWxsb3dlZF9yb290cywgKHN0ciwgb3MuUGF0aExpa2UpKToKICAgICAgICByb290cyA9IFtQYXRoKGFsbG93ZWRfcm9vdHMpXQogICAgZWxzZToKICAgICAgICByb290cyA9IFtQYXRoKHJvb3QpIGZvciByb290IGluIGFsbG93ZWRfcm9vdHNdCiAgICByZXR1cm4gW3Jvb3QuZXhwYW5kdXNlcigpLnJlc29sdmUoc3RyaWN0PUZhbHNlKSBmb3Igcm9vdCBpbiByb290c10KCgpkZWYgcmVzb2x2ZV9hbGxvd2VkX3BhdGgoCiAgICBwYXRoOiBQYXRoTGlrZSwKICAgIGFsbG93ZWRfcm9vdHM6IFVuaW9uW1BhdGhMaWtlLCBJdGVyYWJsZVtQYXRoTGlrZV0sIE5vbmVdLAogICAgKiwKICAgIG11c3RfZXhpc3Q6IGJvb2wsCikgLT4gUGF0aDoKICAgICIiIuino+aekOi3r+W+hO+8jOW5tuehruiupOWug+S9jeS6juWFgeiuuOebruW9leWGheS4lOS4jeaYr+aVj+aEn+aWh+S7tuOAgiIiIgogICAgdGFyZ2V0ID0gUGF0aChwYXRoKS5leHBhbmR1c2VyKCkucmVzb2x2ZShzdHJpY3Q9bXVzdF9leGlzdCkKICAgIHJvb3RzID0gbm9ybWFsaXplX3Jvb3RzKGFsbG93ZWRfcm9vdHMpCiAgICBpZiBub3QgYW55KHRhcmdldCA9PSByb290IG9yIHRhcmdldC5pc19yZWxhdGl2ZV90byhyb290KSBmb3Igcm9vdCBpbiByb290cyk6CiAgICAgICAgcmFpc2UgUGVybWlzc2lvbkVycm9yKCLot6/lvoTkuI3lnKjlhYHorrjnm67lvZXlhoUiKQogICAgaWYgaXNfc2Vuc2l0aXZlX3BhdGgodGFyZ2V0KToKICAgICAgICByYWlzZSBQZXJtaXNzaW9uRXJyb3IoIuaLkue7neiuv+mXruaVj+aEn+aWh+S7tiIpCiAgICByZXR1cm4gdGFyZ2V0CgoKZGVmIGlzX3NlbnNpdGl2ZV9wYXRoKHBhdGg6IFBhdGgpIC0+IGJvb2w6CiAgICAiIiLor4bliKvkuI3lupTkuqTnu5nmqKHlnovnmoTluLjop4Hlr4bpkqXjgIHlh63mja7kuI7np4HkurrmlbDmja7mlofku7bjgIIiIiIKICAgIG5hbWUgPSBwYXRoLm5hbWUubG93ZXIoKQogICAgaWYgbmFtZSBpbiBfU0VOU0lUSVZFX05BTUVTIG9yIG5hbWUuc3RhcnRzd2l0aCgiLmVudi4iKToKICAgICAgICByZXR1cm4gVHJ1ZQogICAgaWYgcGF0aC5zdWZmaXgubG93ZXIoKSBpbiBfU0VOU0lUSVZFX1NVRkZJWEVTOgogICAgICAgIHJldHVybiBUcnVlCiAgICByZXR1cm4gYW55KHBhcnQubG93ZXIoKSBpbiBfU0VOU0lUSVZFX0RJUlMgZm9yIHBhcnQgaW4gcGF0aC5wYXJ0cykK
+"""文件工具共用的目录与敏感文件边界。"""
+from __future__ import annotations
+
+import os
+from pathlib import Path
+from typing import Iterable, List, Union
+
+
+PathLike = Union[str, os.PathLike]
+
+_SENSITIVE_NAMES = {
+    ".env",
+    ".netrc",
+    "credentials",
+    "id_rsa",
+    "id_ed25519",
+    "xiaohe_mcp.json",
+    "xiaohe_models.json",
+    "xiaohe_memory.db",
+}
+_SENSITIVE_SUFFIXES = {".key", ".pem", ".pfx", ".p12"}
+_SENSITIVE_DIRS = {".git", ".ssh", ".aws", ".gnupg"}
+
+
+def normalize_roots(
+    allowed_roots: Union[PathLike, Iterable[PathLike], None],
+) -> List[Path]:
+    """规范化允许目录；未指定时只允许当前工作目录。"""
+    if allowed_roots is None:
+        roots = [Path.cwd()]
+    elif isinstance(allowed_roots, (str, os.PathLike)):
+        roots = [Path(allowed_roots)]
+    else:
+        roots = [Path(root) for root in allowed_roots]
+    return [root.expanduser().resolve(strict=False) for root in roots]
+
+
+def resolve_allowed_path(
+    path: PathLike,
+    allowed_roots: Union[PathLike, Iterable[PathLike], None],
+    *,
+    must_exist: bool,
+) -> Path:
+    """解析路径，并确认它位于允许目录内且不是敏感文件。"""
+    target = Path(path).expanduser().resolve(strict=must_exist)
+    roots = normalize_roots(allowed_roots)
+    if not any(target == root or target.is_relative_to(root) for root in roots):
+        raise PermissionError("路径不在允许目录内")
+    if is_sensitive_path(target):
+        raise PermissionError("拒绝访问敏感文件")
+    return target
+
+
+def is_sensitive_path(path: Path) -> bool:
+    """识别不应交给模型的常见密钥、凭据与私人数据文件。"""
+    name = path.name.lower()
+    if name in _SENSITIVE_NAMES or name.startswith(".env."):
+        return True
+    if path.suffix.lower() in _SENSITIVE_SUFFIXES:
+        return True
+    return any(part.lower() in _SENSITIVE_DIRS for part in path.parts)

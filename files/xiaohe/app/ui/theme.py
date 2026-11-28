@@ -1,1 +1,207 @@
-IiIiYXBwL3VpL3RoZW1lLnB577ya5Li76aKY5LiO6YWN6Imy5bi46YeP77yI5rWF6ImyIC8g5rex6Imy77yJ44CCCgrmjInnlYzpnaLop4TmoLznsr7noa7phY3oibLvvIzmiYDmnInpopzoibLjgIHlrZflj7fjgIHlnIbop5LjgIHpl7Tot53lnKjmraTpm4bkuK3lrprkuYnvvIwK5L6bIENoYXRXaW5kb3cgLyDmsJTms6Hnu4Tku7bkuI4gUVNTIOWFseeUqO+8jOemgeatouWcqOWFtuWug+aooeWdl+aVo+iQvemtlOazleWAvOOAggoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IG9zCgojIOWFqOWxgOWtl+S9k+agiO+8iOinhOagvO+8mk1pY3Jvc29mdCBZYUhlaSBVSSDkvJjlhYjvvIkKRk9OVF9GQU1JTFkgPSAnIk1pY3Jvc29mdCBZYUhlaSBVSSIsICJNaWNyb3NvZnQgWWFIZWkiLCAiU2Vnb2UgVUkiLCBzYW5zLXNlcmlmJwoKIyDmraPmloflrZflj7cKQk9EWV9GT05UX1BYID0gMTQKIyDnirbmgIHlsI/lrZcKU1RBVFVTX0ZPTlRfUFggPSAxMQojIOeKtuaAgeagh+etvgpTVEFUVVNfTEFCRUxfUFggPSAxMgojIOaMiemSriAvIOS4i+aLieWtl+WPtwpDT05UUk9MX0ZPTlRfUFggPSAxMAoKIyDlvLrosIPoibLvvIjnnJ/lrp7lupTnlKjot5/pmo/ns7vnu5/lvLrosIPoibLvvJvmraTlpITkuLrpu5jorqTlgLwgIzAwNzhENO+8iQpBQ0NFTlQgPSAiIzAwNzhENCIKCgpkZWYgX2xpZ2h0ZW4oaGV4X2NvbG9yOiBzdHIsIGZhY3RvcjogZmxvYXQpIC0+IHN0cjoKICAgICIiIuaMieavlOS+i+WQkeeZveiJsuaWueWQkea3t+WQiO+8jGZhY3RvciDiiIggWzAsMV3jgIIiIiIKICAgIGMgPSBoZXhfY29sb3IubHN0cmlwKCIjIikKICAgIHIsIGcsIGIgPSAoaW50KGNbaTppICsgMl0sIDE2KSBmb3IgaSBpbiAoMCwgMiwgNCkpCiAgICByID0gcm91bmQociArICgyNTUgLSByKSAqIGZhY3RvcikKICAgIGcgPSByb3VuZChnICsgKDI1NSAtIGcpICogZmFjdG9yKQogICAgYiA9IHJvdW5kKGIgKyAoMjU1IC0gYikgKiBmYWN0b3IpCiAgICByZXR1cm4gIiN7OjAyWH17OjAyWH17OjAyWH0iLmZvcm1hdChyLCBnLCBiKQoKCmRlZiBfZGFya2VuKGhleF9jb2xvcjogc3RyLCBmYWN0b3I6IGZsb2F0KSAtPiBzdHI6CiAgICAiIiLmjInmr5TkvovlkJHpu5HoibLmlrnlkJHmt7flkIjvvIxmYWN0b3Ig4oiIIFswLDFd44CCIiIiCiAgICBjID0gaGV4X2NvbG9yLmxzdHJpcCgiIyIpCiAgICByLCBnLCBiID0gKGludChjW2k6aSArIDJdLCAxNikgZm9yIGkgaW4gKDAsIDIsIDQpKQogICAgciA9IHJvdW5kKHIgKiAoMSAtIGZhY3RvcikpCiAgICBnID0gcm91bmQoZyAqICgxIC0gZmFjdG9yKSkKICAgIGIgPSByb3VuZChiICogKDEgLSBmYWN0b3IpKQogICAgcmV0dXJuICIjezowMlh9ezowMlh9ezowMlh9Ii5mb3JtYXQociwgZywgYikKCgpkZWYgYWNjZW50X2hvdmVyKCkgLT4gc3RyOgogICAgIiIi5by66LCD6ImyIGhvdmVy77ya5Y+Y5LquIDEyJeOAgiIiIgogICAgcmV0dXJuIF9saWdodGVuKEFDQ0VOVCwgMC4xMikKCgpkZWYgYWNjZW50X3ByZXNzZWQoKSAtPiBzdHI6CiAgICAiIiLlvLrosIPoibIgcHJlc3NlZO+8muWPmOaalyAyMCXjgIIiIiIKICAgIHJldHVybiBfZGFya2VuKEFDQ0VOVCwgMC4yMCkKCgojIOS4u+mimOmFjeiJsuihqO+8iOeyvuehruWvuem9kOinhOagvOesrOS6jOiKgu+8iQpMSUdIVCA9IHsKICAgICJ3aW5kb3dfYmciOiAiI0Y1RjZGQSIsCiAgICAiaGlzdG9yeV9iZyI6ICIjRjVGNkZBIiwKICAgICJ0aXRsZWJhcl9ib3JkZXIiOiAiI0Q4RENFNSIsCiAgICAidXNlcl9iZyI6ICIjRThFQUVGIiwKICAgICJ1c2VyX2ZnIjogIiMxRjIzMjkiLAogICAgInVzZXJfcmFkaXVzIjogIjVweCIsCiAgICAidXNlcl9wYWRkaW5nIjogIjNweCA4cHgiLAogICAgImFzc2lzdGFudF9mZyI6ICIjMUYyMzI5IiwKICAgICJhc3Npc3RhbnRfcGFkZGluZyI6ICI2cHggNHB4IiwKICAgICJzdGF0dXNfc21hbGxfZmciOiAiIzhBOEY5OSIsCiAgICAiaW5wdXRfZnJhbWVfYmciOiAiI0ZGRkZGRiIsCiAgICAiaW5wdXRfZnJhbWVfYm9yZGVyIjogIjFweCBzb2xpZCAjRDhEQ0U1IiwKICAgICJpbnB1dF9mcmFtZV9yYWRpdXMiOiAiNHB4IiwKICAgICJpbnB1dF9iZyI6ICIjRkZGRkZGIiwKICAgICJpbnB1dF9mZyI6ICIjMUYyMzI5IiwKICAgICJpbnB1dF9wYWRkaW5nIjogIjhweCIsCiAgICAic2VuZF9iZyI6ICIjMDA3OEQ0IiwKICAgICJzZW5kX2ZnIjogIiNGRkZGRkYiLAogICAgInNlbmRfcmFkaXVzIjogIjJweCIsCiAgICAic2VuZF9wYWRkaW5nIjogIjJweCAxMnB4IiwKICAgICJzZW5kX21pbl9oIjogIjE2cHgiLAogICAgImNvbWJvX2JnIjogIiNFOEVBRUYiLAogICAgImNvbWJvX2ZnIjogIiMxRjIzMjkiLAogICAgImNvbWJvX3JhZGl1cyI6ICIycHgiLAogICAgImNvbWJvX3BhZGRpbmciOiAiMnB4IDhweCIsCiAgICAiY29tYm9fbWluX2giOiAiMTZweCIsCiAgICAiY29tYm9faG92ZXJfYmciOiAiI0Q4RENFNSIsCiAgICAiY29tYm9fZGlzYWJsZWRfYmciOiAiI0YwRjFGNSIsCiAgICAiY29tYm9fZGlzYWJsZWRfZmciOiAiI0IwQjRCRCIsCiAgICAiY29tYm9fcG9wdXBfYmciOiAiI0ZGRkZGRiIsCiAgICAiY29tYm9fc2VsZWN0ZWRfYmciOiAiI0U4RUFFRiIsCiAgICAiY29tYm9fc2VsZWN0ZWRfZmciOiAiIzFGMjMyOSIsCiAgICAic3RhdHVzX2xhYmVsX2ZnIjogIiM4QThGOTkiLAp9CgpEQVJLID0gewogICAgIndpbmRvd19iZyI6ICIjMUUxRTFFIiwKICAgICJoaXN0b3J5X2JnIjogIiMxRTFFMUUiLAogICAgInRpdGxlYmFyX2JvcmRlciI6ICIjM0UzRTQyIiwKICAgICJ1c2VyX2JnIjogIiMzODM4MzgiLAogICAgInVzZXJfZmciOiAiI0ZGRkZGRiIsCiAgICAidXNlcl9yYWRpdXMiOiAiNXB4IiwKICAgICJ1c2VyX3BhZGRpbmciOiAiM3B4IDhweCIsCiAgICAiYXNzaXN0YW50X2ZnIjogIiNFOEU4RTgiLAogICAgImFzc2lzdGFudF9wYWRkaW5nIjogIjZweCA0cHgiLAogICAgInN0YXR1c19zbWFsbF9mZyI6ICIjOUE5QTlBIiwKICAgICJpbnB1dF9mcmFtZV9iZyI6ICIjMkQyRDMwIiwKICAgICJpbnB1dF9mcmFtZV9ib3JkZXIiOiAiMXB4IHNvbGlkICMzRTNFNDIiLAogICAgImlucHV0X2ZyYW1lX3JhZGl1cyI6ICI0cHgiLAogICAgImlucHV0X2JnIjogIiMyRDJEMzAiLAogICAgImlucHV0X2ZnIjogIiNFOEU4RTgiLAogICAgImlucHV0X3BhZGRpbmciOiAiOHB4IiwKICAgICJzZW5kX2JnIjogIiMwMDc4RDQiLAogICAgInNlbmRfZmciOiAiI0ZGRkZGRiIsCiAgICAic2VuZF9yYWRpdXMiOiAiMnB4IiwKICAgICJzZW5kX3BhZGRpbmciOiAiMnB4IDEycHgiLAogICAgInNlbmRfbWluX2giOiAiMTZweCIsCiAgICAiY29tYm9fYmciOiAiIzNFM0U0MiIsCiAgICAiY29tYm9fZmciOiAiI0JCQkJCQiIsCiAgICAiY29tYm9fcmFkaXVzIjogIjJweCIsCiAgICAiY29tYm9fcGFkZGluZyI6ICIycHggOHB4IiwKICAgICJjb21ib19taW5faCI6ICIxNnB4IiwKICAgICJjb21ib19ob3Zlcl9iZyI6ICIjNEU0RTUyIiwKICAgICJjb21ib19ob3Zlcl9mZyI6ICIjRkZGRkZGIiwKICAgICJjb21ib19kaXNhYmxlZF9iZyI6ICIjMkQyRDMwIiwKICAgICJjb21ib19kaXNhYmxlZF9mZyI6ICIjNjY2NjY2IiwKICAgICJjb21ib19wb3B1cF9iZyI6ICIjMkQyRDMwIiwKICAgICJjb21ib19zZWxlY3RlZF9iZyI6ICIjM0UzRTQyIiwKICAgICJjb21ib19zZWxlY3RlZF9mZyI6ICIjRkZGRkZGIiwKICAgICJzdGF0dXNfbGFiZWxfZmciOiAiIzlBOUE5QSIsCn0KCgpkZWYgZ2V0X3RoZW1lKGRhcms6IGJvb2wpIC0+IGRpY3Q6CiAgICAiIiLmjInmmK/lkKbmt7HoibLov5Tlm57lr7nlupTphY3oibLooajjgIIiIiIKICAgIHJldHVybiBEQVJLIGlmIGRhcmsgZWxzZSBMSUdIVAoKCmRlZiBhcHBseV9uYXRpdmVfdGl0bGViYXIod2luZG93LCBkYXJrOiBib29sKSAtPiBOb25lOgogICAgIiIi6K6pIFdpbmRvd3Mg5Y6f55Sf5qCH6aKY5qCP5LiO5b2T5YmNIFF0IOWGheWuueS4u+mimOS4gOiHtOOAgiIiIgogICAgaWYgb3MubmFtZSAhPSAibnQiOgogICAgICAgIHJldHVybgogICAgdHJ5OgogICAgICAgIGltcG9ydCBjdHlwZXMKCiAgICAgICAgaHduZCA9IGludCh3aW5kb3cud2luSWQoKSkKICAgICAgICBkd21hcGkgPSBjdHlwZXMud2luZGxsLmR3bWFwaQogICAgICAgIGR3bV9zZXQgPSBkd21hcGkuRHdtU2V0V2luZG93QXR0cmlidXRlCiAgICAgICAgZHdtX3NldC5hcmd0eXBlcyA9IFsKICAgICAgICAgICAgY3R5cGVzLmNfdm9pZF9wLAogICAgICAgICAgICBjdHlwZXMuY191aW50LAogICAgICAgICAgICBjdHlwZXMuY192b2lkX3AsCiAgICAgICAgICAgIGN0eXBlcy5jX3VpbnQsCiAgICAgICAgXQogICAgICAgIGR3bV9zZXQucmVzdHlwZSA9IGN0eXBlcy5jX2xvbmcKCiAgICAgICAgZW5hYmxlZCA9IGN0eXBlcy5jX2ludCgxIGlmIGRhcmsgZWxzZSAwKQogICAgICAgIGZvciBhdHRyaWJ1dGUgaW4gKDIwLCAxOSk6CiAgICAgICAgICAgIGlmIGR3bV9zZXQoCiAgICAgICAgICAgICAgICBjdHlwZXMuY192b2lkX3AoaHduZCksCiAgICAgICAgICAgICAgICBhdHRyaWJ1dGUsCiAgICAgICAgICAgICAgICBjdHlwZXMuYnlyZWYoZW5hYmxlZCksCiAgICAgICAgICAgICAgICBjdHlwZXMuc2l6ZW9mKGVuYWJsZWQpLAogICAgICAgICAgICApID09IDA6CiAgICAgICAgICAgICAgICBicmVhawoKICAgICAgICBwYWxldHRlID0gZ2V0X3RoZW1lKGRhcmspCiAgICAgICAgZm9yIGF0dHJpYnV0ZSwgY29sb3IgaW4gKAogICAgICAgICAgICAoMzUsIHBhbGV0dGVbIndpbmRvd19iZyJdKSwKICAgICAgICAgICAgKDM2LCBwYWxldHRlWyJhc3Npc3RhbnRfZmciXSksCiAgICAgICAgICAgICgzNywgcGFsZXR0ZVsidGl0bGViYXJfYm9yZGVyIl0pLAogICAgICAgICk6CiAgICAgICAgICAgIHZhbHVlID0gY3R5cGVzLmNfdWludChfY29sb3JyZWYoY29sb3IpKQogICAgICAgICAgICBkd21fc2V0KAogICAgICAgICAgICAgICAgY3R5cGVzLmNfdm9pZF9wKGh3bmQpLAogICAgICAgICAgICAgICAgYXR0cmlidXRlLAogICAgICAgICAgICAgICAgY3R5cGVzLmJ5cmVmKHZhbHVlKSwKICAgICAgICAgICAgICAgIGN0eXBlcy5zaXplb2YodmFsdWUpLAogICAgICAgICAgICApCgogICAgICAgIHNldF93aW5kb3dfcG9zID0gY3R5cGVzLndpbmRsbC51c2VyMzIuU2V0V2luZG93UG9zCiAgICAgICAgc2V0X3dpbmRvd19wb3MuYXJndHlwZXMgPSBbCiAgICAgICAgICAgIGN0eXBlcy5jX3ZvaWRfcCwKICAgICAgICAgICAgY3R5cGVzLmNfdm9pZF9wLAogICAgICAgICAgICBjdHlwZXMuY19pbnQsCiAgICAgICAgICAgIGN0eXBlcy5jX2ludCwKICAgICAgICAgICAgY3R5cGVzLmNfaW50LAogICAgICAgICAgICBjdHlwZXMuY19pbnQsCiAgICAgICAgICAgIGN0eXBlcy5jX3VpbnQsCiAgICAgICAgXQogICAgICAgIHNldF93aW5kb3dfcG9zKAogICAgICAgICAgICBjdHlwZXMuY192b2lkX3AoaHduZCksCiAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgIDB4MDAwMSB8IDB4MDAwMiB8IDB4MDAwNCB8IDB4MDAyMCwKICAgICAgICApCiAgICBleGNlcHQgRXhjZXB0aW9uOiAgIyBub3FhOiBCTEUwMDEg4oCU4oCUIOWOn+eUn+agh+mimOagj+S4jeWPr+eUqOaXtuW6lOmdmem7mOmZjee6pwogICAgICAgIHJldHVybgoKCmRlZiBfY29sb3JyZWYoaGV4X2NvbG9yOiBzdHIpIC0+IGludDoKICAgICIiIuaKiiAjUlJHR0JCIOi9rOS4uiBXaW5kb3dzIENPTE9SUkVGIOeahCBCR1Ig5pW05pWw44CCIiIiCiAgICB2YWx1ZSA9IGhleF9jb2xvci5sc3RyaXAoIiMiKQogICAgcmVkID0gaW50KHZhbHVlWzA6Ml0sIDE2KQogICAgZ3JlZW4gPSBpbnQodmFsdWVbMjo0XSwgMTYpCiAgICBibHVlID0gaW50KHZhbHVlWzQ6Nl0sIDE2KQogICAgcmV0dXJuIHJlZCB8IChncmVlbiA8PCA4KSB8IChibHVlIDw8IDE2KQo=
+"""app/ui/theme.py：主题与配色常量（浅色 / 深色）。
+
+按界面规格精确配色，所有颜色、字号、圆角、间距在此集中定义，
+供 ChatWindow / 气泡组件与 QSS 共用，禁止在其它模块散落魔法值。
+"""
+from __future__ import annotations
+
+import os
+
+# 全局字体栈（规格：Microsoft YaHei UI 优先）
+FONT_FAMILY = '"Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI", sans-serif'
+
+# 正文字号
+BODY_FONT_PX = 14
+# 状态小字
+STATUS_FONT_PX = 11
+# 状态标签
+STATUS_LABEL_PX = 12
+# 按钮 / 下拉字号
+CONTROL_FONT_PX = 10
+
+# 强调色（真实应用跟随系统强调色；此处为默认值 #0078D4）
+ACCENT = "#0078D4"
+
+
+def _lighten(hex_color: str, factor: float) -> str:
+    """按比例向白色方向混合，factor ∈ [0,1]。"""
+    c = hex_color.lstrip("#")
+    r, g, b = (int(c[i:i + 2], 16) for i in (0, 2, 4))
+    r = round(r + (255 - r) * factor)
+    g = round(g + (255 - g) * factor)
+    b = round(b + (255 - b) * factor)
+    return "#{:02X}{:02X}{:02X}".format(r, g, b)
+
+
+def _darken(hex_color: str, factor: float) -> str:
+    """按比例向黑色方向混合，factor ∈ [0,1]。"""
+    c = hex_color.lstrip("#")
+    r, g, b = (int(c[i:i + 2], 16) for i in (0, 2, 4))
+    r = round(r * (1 - factor))
+    g = round(g * (1 - factor))
+    b = round(b * (1 - factor))
+    return "#{:02X}{:02X}{:02X}".format(r, g, b)
+
+
+def accent_hover() -> str:
+    """强调色 hover：变亮 12%。"""
+    return _lighten(ACCENT, 0.12)
+
+
+def accent_pressed() -> str:
+    """强调色 pressed：变暗 20%。"""
+    return _darken(ACCENT, 0.20)
+
+
+# 主题配色表（精确对齐规格第二节）
+LIGHT = {
+    "window_bg": "#F5F6FA",
+    "history_bg": "#F5F6FA",
+    "titlebar_border": "#D8DCE5",
+    "user_bg": "#E8EAEF",
+    "user_fg": "#1F2329",
+    "user_radius": "5px",
+    "user_padding": "3px 8px",
+    "assistant_fg": "#1F2329",
+    "assistant_padding": "6px 4px",
+    "status_small_fg": "#8A8F99",
+    "input_frame_bg": "#FFFFFF",
+    "input_frame_border": "1px solid #D8DCE5",
+    "input_frame_radius": "4px",
+    "input_bg": "#FFFFFF",
+    "input_fg": "#1F2329",
+    "input_padding": "8px",
+    "send_bg": "#0078D4",
+    "send_fg": "#FFFFFF",
+    "send_radius": "2px",
+    "send_padding": "2px 12px",
+    "send_min_h": "16px",
+    "combo_bg": "#E8EAEF",
+    "combo_fg": "#1F2329",
+    "combo_radius": "2px",
+    "combo_padding": "2px 8px",
+    "combo_min_h": "16px",
+    "combo_hover_bg": "#D8DCE5",
+    "combo_disabled_bg": "#F0F1F5",
+    "combo_disabled_fg": "#B0B4BD",
+    "combo_popup_bg": "#FFFFFF",
+    "combo_selected_bg": "#E8EAEF",
+    "combo_selected_fg": "#1F2329",
+    "status_label_fg": "#8A8F99",
+}
+
+DARK = {
+    "window_bg": "#1E1E1E",
+    "history_bg": "#1E1E1E",
+    "titlebar_border": "#3E3E42",
+    "user_bg": "#383838",
+    "user_fg": "#FFFFFF",
+    "user_radius": "5px",
+    "user_padding": "3px 8px",
+    "assistant_fg": "#E8E8E8",
+    "assistant_padding": "6px 4px",
+    "status_small_fg": "#9A9A9A",
+    "input_frame_bg": "#2D2D30",
+    "input_frame_border": "1px solid #3E3E42",
+    "input_frame_radius": "4px",
+    "input_bg": "#2D2D30",
+    "input_fg": "#E8E8E8",
+    "input_padding": "8px",
+    "send_bg": "#0078D4",
+    "send_fg": "#FFFFFF",
+    "send_radius": "2px",
+    "send_padding": "2px 12px",
+    "send_min_h": "16px",
+    "combo_bg": "#3E3E42",
+    "combo_fg": "#BBBBBB",
+    "combo_radius": "2px",
+    "combo_padding": "2px 8px",
+    "combo_min_h": "16px",
+    "combo_hover_bg": "#4E4E52",
+    "combo_hover_fg": "#FFFFFF",
+    "combo_disabled_bg": "#2D2D30",
+    "combo_disabled_fg": "#666666",
+    "combo_popup_bg": "#2D2D30",
+    "combo_selected_bg": "#3E3E42",
+    "combo_selected_fg": "#FFFFFF",
+    "status_label_fg": "#9A9A9A",
+}
+
+
+def get_theme(dark: bool) -> dict:
+    """按是否深色返回对应配色表。"""
+    return DARK if dark else LIGHT
+
+
+def apply_native_titlebar(window, dark: bool) -> None:
+    """让 Windows 原生标题栏与当前 Qt 内容主题一致。"""
+    if os.name != "nt":
+        return
+    try:
+        import ctypes
+
+        hwnd = int(window.winId())
+        dwmapi = ctypes.windll.dwmapi
+        dwm_set = dwmapi.DwmSetWindowAttribute
+        dwm_set.argtypes = [
+            ctypes.c_void_p,
+            ctypes.c_uint,
+            ctypes.c_void_p,
+            ctypes.c_uint,
+        ]
+        dwm_set.restype = ctypes.c_long
+
+        enabled = ctypes.c_int(1 if dark else 0)
+        for attribute in (20, 19):
+            if dwm_set(
+                ctypes.c_void_p(hwnd),
+                attribute,
+                ctypes.byref(enabled),
+                ctypes.sizeof(enabled),
+            ) == 0:
+                break
+
+        palette = get_theme(dark)
+        for attribute, color in (
+            (35, palette["window_bg"]),
+            (36, palette["assistant_fg"]),
+            (37, palette["titlebar_border"]),
+        ):
+            value = ctypes.c_uint(_colorref(color))
+            dwm_set(
+                ctypes.c_void_p(hwnd),
+                attribute,
+                ctypes.byref(value),
+                ctypes.sizeof(value),
+            )
+
+        set_window_pos = ctypes.windll.user32.SetWindowPos
+        set_window_pos.argtypes = [
+            ctypes.c_void_p,
+            ctypes.c_void_p,
+            ctypes.c_int,
+            ctypes.c_int,
+            ctypes.c_int,
+            ctypes.c_int,
+            ctypes.c_uint,
+        ]
+        set_window_pos(
+            ctypes.c_void_p(hwnd),
+            None,
+            0,
+            0,
+            0,
+            0,
+            0x0001 | 0x0002 | 0x0004 | 0x0020,
+        )
+    except Exception:  # noqa: BLE001 —— 原生标题栏不可用时应静默降级
+        return
+
+
+def _colorref(hex_color: str) -> int:
+    """把 #RRGGBB 转为 Windows COLORREF 的 BGR 整数。"""
+    value = hex_color.lstrip("#")
+    red = int(value[0:2], 16)
+    green = int(value[2:4], 16)
+    blue = int(value[4:6], 16)
+    return red | (green << 8) | (blue << 16)

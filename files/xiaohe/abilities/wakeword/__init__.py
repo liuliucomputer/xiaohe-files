@@ -1,1 +1,1 @@
-IiIi5ZSk6YaS6K+N6IO95Yqb6YCC6YWN44CCIiIiCg==
+"""唤醒词能力适配。"""

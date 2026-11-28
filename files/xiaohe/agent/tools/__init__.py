@@ -1,1 +1,70 @@
-IiIiYWdlbnQvdG9vbHMvX19pbml0X18ucHnvvJrlt6Xlhbfoo4XphY3jgIIKCmJ1aWxkX3Rvb2xfcmVnaXN0cnkg5oqK5omA5pyJ5YaF572u5bel5YW35rOo5YaM6L+bIFRvb2xSZWdpc3RyeeOAggoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKZnJvbSBmdW5jdG9vbHMgaW1wb3J0IHBhcnRpYWwKCmZyb20gYWdlbnQudG9vbHMucmVnaXN0cnkgaW1wb3J0IFRvb2xSZWdpc3RyeQpmcm9tIGFnZW50LnRvb2xzIGltcG9ydCAoCiAgICByZWFkX2ZpbGUsCiAgICB3cml0ZV9maWxlLAogICAgZ2V0X3VzZXJfaW5mbywKICAgIHNhdmVfdXNlcl9pbmZvLAogICAgc3lzdGVtX2luZm8sCiAgICBleGVjdXRlX3B5dGhvbiwKICAgIGV4ZWN1dGVfcG93ZXJzaGVsbCwKKQoKCmRlZiBidWlsZF90b29sX3JlZ2lzdHJ5KGxvbmdfdGVybV9tZW1vcnk9Tm9uZSwgZmlsZV9yb290cz1Ob25lKSAtPiBUb29sUmVnaXN0cnk6CiAgICAiIiLoo4XphY3lt6Xlhbfms6jlhozooajjgIIKCiAgICDlj4LmlbDvvJoKICAgICAgICBsb25nX3Rlcm1fbWVtb3J5OiBMb25nVGVybU1lbW9yeSDlrp7kvovvvJvnlKjmiLfmlbDmja7lt6Xlhbfkvp3otZblroPjgIIKICAgICAgICBmaWxlX3Jvb3RzOiDmlofku7blt6XlhbflhYHorrjorr/pl67nmoTnm67lvZXvvJvnvLrnnIHkuLrlvZPliY3lt6XkvZznm67lvZXjgIIKICAgICIiIgogICAgcmVnID0gVG9vbFJlZ2lzdHJ5KCkKCiAgICAjIOWPquivuy/lronlhajlt6XlhbcKICAgIHJlZy5yZWdpc3RlcigKICAgICAgICBzeXN0ZW1faW5mby5OQU1FLCBzeXN0ZW1faW5mby5ERVNDUklQVElPTiwgc3lzdGVtX2luZm8uUEFSQU1FVEVSUywKICAgICAgICBmbj1zeXN0ZW1faW5mby5ydW4sCiAgICApCiAgICByZWcucmVnaXN0ZXIoCiAgICAgICAgcmVhZF9maWxlLk5BTUUsIHJlYWRfZmlsZS5ERVNDUklQVElPTiwgcmVhZF9maWxlLlBBUkFNRVRFUlMsCiAgICAgICAgZm49cGFydGlhbChyZWFkX2ZpbGUucnVuLCBhbGxvd2VkX3Jvb3RzPWZpbGVfcm9vdHMpLAogICAgKQogICAgIyDlhpnmlofku7bvvJrljbHpmanmk43kvZzvvIzpnIDnoa7orqQKICAgIHJlZy5yZWdpc3RlcigKICAgICAgICB3cml0ZV9maWxlLk5BTUUsIHdyaXRlX2ZpbGUuREVTQ1JJUFRJT04sIHdyaXRlX2ZpbGUuUEFSQU1FVEVSUywKICAgICAgICBmbj1wYXJ0aWFsKHdyaXRlX2ZpbGUucnVuLCBhbGxvd2VkX3Jvb3RzPWZpbGVfcm9vdHMpLAogICAgICAgIG5lZWRzX2NvbmZpcm1hdGlvbj1UcnVlLAogICAgKQogICAgIyDnlKjmiLfmlbDmja7lt6Xlhbfnu5Hlrprplb/mnJ/orrDlv4YKICAgIHJlZy5yZWdpc3RlcigKICAgICAgICBnZXRfdXNlcl9pbmZvLk5BTUUsIGdldF91c2VyX2luZm8uREVTQ1JJUFRJT04sIGdldF91c2VyX2luZm8uUEFSQU1FVEVSUywKICAgICAgICBmbj1wYXJ0aWFsKGdldF91c2VyX2luZm8ucnVuLCBtZW1vcnk9bG9uZ190ZXJtX21lbW9yeSksCiAgICApCiAgICByZWcucmVnaXN0ZXIoCiAgICAgICAgc2F2ZV91c2VyX2luZm8uTkFNRSwgc2F2ZV91c2VyX2luZm8uREVTQ1JJUFRJT04sCiAgICAgICAgc2F2ZV91c2VyX2luZm8uUEFSQU1FVEVSUywKICAgICAgICBmbj1wYXJ0aWFsKHNhdmVfdXNlcl9pbmZvLnJ1biwgbWVtb3J5PWxvbmdfdGVybV9tZW1vcnkpLAogICAgKQogICAgIyDohJrmnKzlt6XlhbfvvJrljbHpmanmk43kvZzpnIDnoa7orqTvvJtmb3JiaWRkZW4g55u05o6l5ouS57udCiAgICByZWcucmVnaXN0ZXIoCiAgICAgICAgZXhlY3V0ZV9weXRob24uTkFNRSwgZXhlY3V0ZV9weXRob24uREVTQ1JJUFRJT04sCiAgICAgICAgZXhlY3V0ZV9weXRob24uUEFSQU1FVEVSUywKICAgICAgICBmbj1leGVjdXRlX3B5dGhvbi5ydW4sCiAgICAgICAgbmVlZHNfY29uZmlybWF0aW9uPWV4ZWN1dGVfcHl0aG9uLm5lZWRzX2NvbmZpcm1hdGlvbiwKICAgICkKICAgIHJlZy5yZWdpc3RlcigKICAgICAgICBleGVjdXRlX3Bvd2Vyc2hlbGwuTkFNRSwgZXhlY3V0ZV9wb3dlcnNoZWxsLkRFU0NSSVBUSU9OLAogICAgICAgIGV4ZWN1dGVfcG93ZXJzaGVsbC5QQVJBTUVURVJTLAogICAgICAgIGZuPWV4ZWN1dGVfcG93ZXJzaGVsbC5ydW4sCiAgICAgICAgbmVlZHNfY29uZmlybWF0aW9uPWV4ZWN1dGVfcG93ZXJzaGVsbC5uZWVkc19jb25maXJtYXRpb24sCiAgICAgICAgZm9yYmlkZGVuX2NoZWNrZXI9ZXhlY3V0ZV9wb3dlcnNoZWxsLmlzX2ZvcmJpZGRlbiwKICAgICkKCiAgICByZXR1cm4gcmVnCg==
+"""agent/tools/__init__.py：工具装配。
+
+build_tool_registry 把所有内置工具注册进 ToolRegistry。
+"""
+from __future__ import annotations
+
+from functools import partial
+
+from agent.tools.registry import ToolRegistry
+from agent.tools import (
+    read_file,
+    write_file,
+    get_user_info,
+    save_user_info,
+    system_info,
+    execute_python,
+    execute_powershell,
+)
+
+
+def build_tool_registry(long_term_memory=None, file_roots=None) -> ToolRegistry:
+    """装配工具注册表。
+
+    参数：
+        long_term_memory: LongTermMemory 实例；用户数据工具依赖它。
+        file_roots: 文件工具允许访问的目录；缺省为当前工作目录。
+    """
+    reg = ToolRegistry()
+
+    # 只读/安全工具
+    reg.register(
+        system_info.NAME, system_info.DESCRIPTION, system_info.PARAMETERS,
+        fn=system_info.run,
+    )
+    reg.register(
+        read_file.NAME, read_file.DESCRIPTION, read_file.PARAMETERS,
+        fn=partial(read_file.run, allowed_roots=file_roots),
+    )
+    # 写文件：危险操作，需确认
+    reg.register(
+        write_file.NAME, write_file.DESCRIPTION, write_file.PARAMETERS,
+        fn=partial(write_file.run, allowed_roots=file_roots),
+        needs_confirmation=True,
+    )
+    # 用户数据工具绑定长期记忆
+    reg.register(
+        get_user_info.NAME, get_user_info.DESCRIPTION, get_user_info.PARAMETERS,
+        fn=partial(get_user_info.run, memory=long_term_memory),
+    )
+    reg.register(
+        save_user_info.NAME, save_user_info.DESCRIPTION,
+        save_user_info.PARAMETERS,
+        fn=partial(save_user_info.run, memory=long_term_memory),
+    )
+    # 脚本工具：危险操作需确认；forbidden 直接拒绝
+    reg.register(
+        execute_python.NAME, execute_python.DESCRIPTION,
+        execute_python.PARAMETERS,
+        fn=execute_python.run,
+        needs_confirmation=execute_python.needs_confirmation,
+    )
+    reg.register(
+        execute_powershell.NAME, execute_powershell.DESCRIPTION,
+        execute_powershell.PARAMETERS,
+        fn=execute_powershell.run,
+        needs_confirmation=execute_powershell.needs_confirmation,
+        forbidden_checker=execute_powershell.is_forbidden,
+    )
+
+    return reg

@@ -1,1 +1,1 @@
-IiIiYXBwL3VpIOihqOeOsOWxgu+8muiBiuWkqeeqlyAvIOWuoOeJqeeqlyAvIOiuvue9rueqlyAvIOaJmOebmOetiSBHVUkg57uE5Lu244CCIiIiCg==
+"""app/ui 表现层：聊天窗 / 宠物窗 / 设置窗 / 托盘等 GUI 组件。"""

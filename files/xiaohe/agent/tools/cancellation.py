@@ -1,1 +1,30 @@
-IiIi5bel5YW35omn6KGM5pyf6Ze05YWx5Lqr55qE5Y+W5raI5qOA5p+l44CCIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmZyb20gY29udGV4dGxpYiBpbXBvcnQgY29udGV4dG1hbmFnZXIKZnJvbSBjb250ZXh0dmFycyBpbXBvcnQgQ29udGV4dFZhcgpmcm9tIHR5cGluZyBpbXBvcnQgQ2FsbGFibGUsIEl0ZXJhdG9yLCBPcHRpb25hbAoKCl9jYW5jZWxfY2hlY2tlcjogQ29udGV4dFZhcltPcHRpb25hbFtDYWxsYWJsZVtbXSwgYm9vbF1dXSA9IENvbnRleHRWYXIoCiAgICAieGlhb2hlX2NhbmNlbF9jaGVja2VyIiwKICAgIGRlZmF1bHQ9Tm9uZSwKKQoKCkBjb250ZXh0bWFuYWdlcgpkZWYgdXNlX2NhbmNlbF9jaGVja2VyKAogICAgY2hlY2tlcjogT3B0aW9uYWxbQ2FsbGFibGVbW10sIGJvb2xdXSwKKSAtPiBJdGVyYXRvcltOb25lXToKICAgICIiIuWcqOW9k+WJjeaJp+ihjOS4iuS4i+aWh+S4reWuieijheWPlua2iOajgOafpeWHveaVsOOAgiIiIgogICAgdG9rZW4gPSBfY2FuY2VsX2NoZWNrZXIuc2V0KGNoZWNrZXIpCiAgICB0cnk6CiAgICAgICAgeWllbGQKICAgIGZpbmFsbHk6CiAgICAgICAgX2NhbmNlbF9jaGVja2VyLnJlc2V0KHRva2VuKQoKCmRlZiBpc19jYW5jZWxsZWQoKSAtPiBib29sOgogICAgIiIi6L+U5Zue5b2T5YmN5bel5YW36LCD55So5piv5ZCm5bey5pS25Yiw5Y+W5raI6K+35rGC44CCIiIiCiAgICBjaGVja2VyID0gX2NhbmNlbF9jaGVja2VyLmdldCgpCiAgICByZXR1cm4gYm9vbChjaGVja2VyIGFuZCBjaGVja2VyKCkpCg==
+"""工具执行期间共享的取消检查。"""
+from __future__ import annotations
+
+from contextlib import contextmanager
+from contextvars import ContextVar
+from typing import Callable, Iterator, Optional
+
+
+_cancel_checker: ContextVar[Optional[Callable[[], bool]]] = ContextVar(
+    "xiaohe_cancel_checker",
+    default=None,
+)
+
+
+@contextmanager
+def use_cancel_checker(
+    checker: Optional[Callable[[], bool]],
+) -> Iterator[None]:
+    """在当前执行上下文中安装取消检查函数。"""
+    token = _cancel_checker.set(checker)
+    try:
+        yield
+    finally:
+        _cancel_checker.reset(token)
+
+
+def is_cancelled() -> bool:
+    """返回当前工具调用是否已收到取消请求。"""
+    checker = _cancel_checker.get()
+    return bool(checker and checker())

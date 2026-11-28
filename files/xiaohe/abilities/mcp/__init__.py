@@ -1,1 +1,1 @@
-IiIiTUNQIOiDveWKm+mAgumFjeOAgiIiIgo=
+"""MCP 能力适配。"""

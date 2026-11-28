@@ -1,1 +1,89 @@
-IiIiQ2hhdFNlcnZpY2Ug55qE5Y2V5YWD5rWL6K+V44CCIiIiCmltcG9ydCB1bml0dGVzdAoKZnJvbSBzZXJ2aWNlcy5jaGF0X3NlcnZpY2UgaW1wb3J0IENoYXRTZXJ2aWNlLCBjb25maXJtYXRpb25fZGVjaXNpb24KZnJvbSBzZXJ2aWNlcy5tZW1vcnlfc2VydmljZSBpbXBvcnQgU2hvcnRUZXJtTWVtb3J5CmZyb20gYWdlbnQudG9vbHMucmVnaXN0cnkgaW1wb3J0IFRvb2xSZWdpc3RyeQoKCmNsYXNzIF9GYWtlTExNOgogICAgZGVmIF9faW5pdF9fKHNlbGYpOgogICAgICAgIHNlbGYuY2FsbHMgPSBbXQoKICAgIGRlZiBnZW5lcmF0ZShzZWxmLCBtZXNzYWdlcywgdG9vbHM9Tm9uZSk6CiAgICAgICAgc2VsZi5jYWxscy5hcHBlbmQoeyJtZXNzYWdlcyI6IG1lc3NhZ2VzLCAidG9vbHMiOiB0b29sc30pCiAgICAgICAgcmV0dXJuIHsiY29udGVudCI6ICLkvaDlpb3vvIzmiJHmmK/lsI/kvZUiLCAidG9vbF9jYWxscyI6IFtdfQoKICAgIGRlZiBzdHJlYW0oc2VsZiwgbWVzc2FnZXMpOgogICAgICAgIHlpZWxkICLkvaDlpb0iCiAgICAgICAgeWllbGQgIu+8jOaIkeaYr+Wwj+S9lSIKCiAgICBkZWYgc3RyZWFtX3dpdGhfdG9vbHMoc2VsZiwgbWVzc2FnZXMsIHRvb2xzPU5vbmUpOgogICAgICAgIHNlbGYuY2FsbHMuYXBwZW5kKHsibWVzc2FnZXMiOiBtZXNzYWdlcywgInRvb2xzIjogdG9vbHN9KQogICAgICAgIHlpZWxkIHsidHlwZSI6ICJjb250ZW50IiwgImNvbnRlbnQiOiAi5L2g5aW9In0KICAgICAgICB5aWVsZCB7InR5cGUiOiAiY29udGVudCIsICJjb250ZW50IjogIu+8jOaIkeaYr+Wwj+S9lSJ9CgogICAgZGVmIGNoYXQoc2VsZiwgbWVzc2FnZXMpOgogICAgICAgIHJldHVybiAi5L2g5aW977yM5oiR5piv5bCP5L2VIgoKCmNsYXNzIFRlc3RDb25maXJtYXRpb25EZWNpc2lvbih1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9jb25maXJtKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShjb25maXJtYXRpb25fZGVjaXNpb24oIuehruiupCIpKQoKICAgIGRlZiB0ZXN0X2NhbmNlbChzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKGNvbmZpcm1hdGlvbl9kZWNpc2lvbigi5Y+W5raIIikpCgogICAgZGVmIHRlc3Rfb3RoZXIoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRJc05vbmUoY29uZmlybWF0aW9uX2RlY2lzaW9uKCLku4rlpKnlpKnmsJTlpoLkvZUiKSkKCiAgICBkZWYgdGVzdF9hbWJpZ3VvdXNfc2VudGVuY2VfZG9lc19ub3RfY29uZmlybShzZWxmKToKICAgICAgICBzZWxmLmFzc2VydElzTm9uZShjb25maXJtYXRpb25fZGVjaXNpb24oIuWlveeahO+8jOivt+e7p+e7rSIpKQogICAgICAgIHNlbGYuYXNzZXJ0SXNOb25lKGNvbmZpcm1hdGlvbl9kZWNpc2lvbigi6L+Z5piv5q2j56Gu55qE5ZCXIikpCiAgICAgICAgc2VsZi5hc3NlcnRJc05vbmUoY29uZmlybWF0aW9uX2RlY2lzaW9uKCLkuI3mmK/lj5bmtogiKSkKCiAgICBkZWYgdGVzdF9leGFjdF9yZXNwb25zZV93aXRoX3RyYWlsaW5nX3B1bmN0dWF0aW9uKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShjb25maXJtYXRpb25fZGVjaXNpb24oIuehruiupOOAgiIpKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UoY29uZmlybWF0aW9uX2RlY2lzaW9uKCLlj5bmtojvvIEiKSkKCgpjbGFzcyBUZXN0Q2hhdFNlcnZpY2UodW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHNldFVwKHNlbGYpOgogICAgICAgIHNlbGYubGxtID0gX0Zha2VMTE0oKQogICAgICAgIHNlbGYuc2VydmljZSA9IENoYXRTZXJ2aWNlKGxsbT1zZWxmLmxsbSkKCiAgICBkZWYgdGVzdF9zdHJlYW1fcmV0dXJuc19jaHVua3Moc2VsZik6CiAgICAgICAgY2h1bmtzID0gbGlzdChzZWxmLnNlcnZpY2Uuc3RyZWFtKCLku4rlpKnlpKnmsJTlpoLkvZUiKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNodW5rcywgWyLkvaDlpb0iLCAi77yM5oiR5piv5bCP5L2VIl0pCgogICAgZGVmIHRlc3RfY2hhdF9yZXR1cm5zX2Z1bGwoc2VsZik6CiAgICAgICAgcmVwbHkgPSBzZWxmLnNlcnZpY2UuY2hhdCgi6Zeu6aKYIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlcGx5LCAi5L2g5aW977yM5oiR5piv5bCP5L2VIikKCiAgICBkZWYgdGVzdF9tZW1vcnlfYWNjdW11bGF0ZXMoc2VsZik6CiAgICAgICAgbGlzdChzZWxmLnNlcnZpY2Uuc3RyZWFtKCLpl67popgiKSkKICAgICAgICByb2xlcyA9IFttWyJyb2xlIl0gZm9yIG0gaW4gc2VsZi5zZXJ2aWNlLm1lbW9yeS5tZXNzYWdlcygpXQogICAgICAgIHNlbGYuYXNzZXJ0SW4oImFzc2lzdGFudCIsIHJvbGVzKQoKICAgIGRlZiB0ZXN0X2NvbnZlcnNhdGlvbl9jb250aW51b3VzKHNlbGYpOgogICAgICAgIGxpc3Qoc2VsZi5zZXJ2aWNlLnN0cmVhbSgi56ys5LiA6ZeuIikpCiAgICAgICAgc2VsZi5sbG0uY2FsbHMgPSBbXQogICAgICAgIGxpc3Qoc2VsZi5zZXJ2aWNlLnN0cmVhbSgi56ys5LqM6ZeuIikpCiAgICAgICAgbWVzc2FnZXMgPSBzZWxmLmxsbS5jYWxsc1stMV1bIm1lc3NhZ2VzIl0KICAgICAgICBqb2luZWQgPSAiICIuam9pbihzdHIobS5nZXQoImNvbnRlbnQiLCAiIikpIGZvciBtIGluIG1lc3NhZ2VzKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIuesrOS4gOmXriIsIGpvaW5lZCkKCiAgICBkZWYgdGVzdF9zZXRfcGVybWlzc2lvbl9tb2RlKHNlbGYpOgogICAgICAgIGZyb20gYWdlbnQucnVudGltZSBpbXBvcnQgUEVSTUlTU0lPTl9GVUxMCiAgICAgICAgc2VsZi5zZXJ2aWNlLnNldF9wZXJtaXNzaW9uX21vZGUoVHJ1ZSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYuc2VydmljZS5ydW50aW1lLnBlcm1pc3Npb25fbW9kZSgpLCBQRVJNSVNTSU9OX0ZVTEwpCgogICAgZGVmIHRlc3RfYWN0aXZpdHlfZXZlbnRzX2FyZV9mb3J3YXJkZWQoc2VsZik6CiAgICAgICAgYWN0aXZpdGllcyA9IFtdCiAgICAgICAgbGlzdChzZWxmLnNlcnZpY2Uuc3RyZWFtKCLpl67popgiLCBvbl9hY3Rpdml0eT1hY3Rpdml0aWVzLmFwcGVuZCkpCiAgICAgICAgc2VsZi5hc3NlcnRJbigi5q2j5Zyo5YiG5p6Q5Lu75Yqh6KaB5rGC44CCIiwgYWN0aXZpdGllcykKICAgICAgICBzZWxmLmFzc2VydEluKCLmraPlnKjnlJ/miJDlm57lpI3jgIIiLCBhY3Rpdml0aWVzKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB1bml0dGVzdC5tYWluKCkK
+"""ChatService 的单元测试。"""
+import unittest
+
+from services.chat_service import ChatService, confirmation_decision
+from services.memory_service import ShortTermMemory
+from agent.tools.registry import ToolRegistry
+
+
+class _FakeLLM:
+    def __init__(self):
+        self.calls = []
+
+    def generate(self, messages, tools=None):
+        self.calls.append({"messages": messages, "tools": tools})
+        return {"content": "你好，我是小何", "tool_calls": []}
+
+    def stream(self, messages):
+        yield "你好"
+        yield "，我是小何"
+
+    def stream_with_tools(self, messages, tools=None):
+        self.calls.append({"messages": messages, "tools": tools})
+        yield {"type": "content", "content": "你好"}
+        yield {"type": "content", "content": "，我是小何"}
+
+    def chat(self, messages):
+        return "你好，我是小何"
+
+
+class TestConfirmationDecision(unittest.TestCase):
+    def test_confirm(self):
+        self.assertTrue(confirmation_decision("确认"))
+
+    def test_cancel(self):
+        self.assertFalse(confirmation_decision("取消"))
+
+    def test_other(self):
+        self.assertIsNone(confirmation_decision("今天天气如何"))
+
+    def test_ambiguous_sentence_does_not_confirm(self):
+        self.assertIsNone(confirmation_decision("好的，请继续"))
+        self.assertIsNone(confirmation_decision("这是正确的吗"))
+        self.assertIsNone(confirmation_decision("不是取消"))
+
+    def test_exact_response_with_trailing_punctuation(self):
+        self.assertTrue(confirmation_decision("确认。"))
+        self.assertFalse(confirmation_decision("取消！"))
+
+
+class TestChatService(unittest.TestCase):
+    def setUp(self):
+        self.llm = _FakeLLM()
+        self.service = ChatService(llm=self.llm)
+
+    def test_stream_returns_chunks(self):
+        chunks = list(self.service.stream("今天天气如何"))
+        self.assertEqual(chunks, ["你好", "，我是小何"])
+
+    def test_chat_returns_full(self):
+        reply = self.service.chat("问题")
+        self.assertEqual(reply, "你好，我是小何")
+
+    def test_memory_accumulates(self):
+        list(self.service.stream("问题"))
+        roles = [m["role"] for m in self.service.memory.messages()]
+        self.assertIn("assistant", roles)
+
+    def test_conversation_continuous(self):
+        list(self.service.stream("第一问"))
+        self.llm.calls = []
+        list(self.service.stream("第二问"))
+        messages = self.llm.calls[-1]["messages"]
+        joined = " ".join(str(m.get("content", "")) for m in messages)
+        self.assertIn("第一问", joined)
+
+    def test_set_permission_mode(self):
+        from agent.runtime import PERMISSION_FULL
+        self.service.set_permission_mode(True)
+        self.assertEqual(self.service.runtime.permission_mode(), PERMISSION_FULL)
+
+    def test_activity_events_are_forwarded(self):
+        activities = []
+        list(self.service.stream("问题", on_activity=activities.append))
+        self.assertIn("正在分析任务要求。", activities)
+        self.assertIn("正在生成回复。", activities)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,1 +1,73 @@
-IiIiYWJpbGl0aWVzL2xsbS9iYXNlLnB577yaTExNIOaKveixoeaOpeWPo+OAggoK5a6a5LmJIExMTVByb3ZpZGVyIOaKveixoeWfuuexu++8jOS4iuWxguWPquS+nei1luatpOaKveixoe+8jOS4jeaEn+efpeWFt+S9k+WOguWVhuOAggrlhbfkvZPlrp7njrDvvIjlpoIgRGVlcFNlZWtQcm92aWRlcu+8ieW/hemhu+WunueOsCBjaGF0KCkg5LiOIHN0cmVhbSgpIOS4pOS4quaWueazle+8jArlubblj6/pgInopobnm5YgZ2VuZXJhdGUoKSAvIHN0cmVhbV93aXRoX3Rvb2xzKCkg5Lul5pSv5oyBIGZ1bmN0aW9uIGNhbGxpbmfjgIIKIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmZyb20gYWJjIGltcG9ydCBBQkMsIGFic3RyYWN0bWV0aG9kCmZyb20gdHlwaW5nIGltcG9ydCBJdGVyYXRvciwgTGlzdCwgT3B0aW9uYWwKCgpjbGFzcyBMTE1Qcm92aWRlcihBQkMpOgogICAgIiIi5aSn5qih5Z6L5o+Q5L6b6ICF55qE5oq96LGh5o6l5Y+j77yIT3BlbkFJIOWFvOWuue+8ieOAggoKICAgIOa2iOaBr+agvOW8j+S4uiBPcGVuQUkg6aOO5qC877yaTGlzdFt7InJvbGUiOiBzdHIsICJjb250ZW50Ijogc3RyfSwgLi4uXeOAggogICAgIiIiCgogICAgQGFic3RyYWN0bWV0aG9kCiAgICBkZWYgY2hhdChzZWxmLCBtZXNzYWdlczogTGlzdFtkaWN0XSkgLT4gc3RyOgogICAgICAgICIiIumdnua1geW8j+Wvueivne+8muS8oOWFpea2iOaBr+WIl+ihqO+8jOi/lOWbnuWujOaVtOWbnuWkjeaWh+acrOOAgiIiIgogICAgICAgIHJhaXNlIE5vdEltcGxlbWVudGVkRXJyb3IKCiAgICBAYWJzdHJhY3RtZXRob2QKICAgIGRlZiBzdHJlYW0oc2VsZiwgbWVzc2FnZXM6IExpc3RbZGljdF0pIC0+IEl0ZXJhdG9yW3N0cl06CiAgICAgICAgIiIi5rWB5byP5a+56K+d77ya5Lyg5YWl5raI5oGv5YiX6KGo77yM6YCQ5q615Lqn5Ye65Zue5aSN5paH5pys5aKe6YeP44CCIiIiCiAgICAgICAgcmFpc2UgTm90SW1wbGVtZW50ZWRFcnJvcgoKICAgIGRlZiBnZW5lcmF0ZSgKICAgICAgICBzZWxmLAogICAgICAgIG1lc3NhZ2VzOiBMaXN0W2RpY3RdLAogICAgICAgIHRvb2xzOiBPcHRpb25hbFtMaXN0W2RpY3RdXSA9IE5vbmUsCiAgICApIC0+IGRpY3Q6CiAgICAgICAgIiIi6Z2e5rWB5byP55Sf5oiQ77yM5pSv5oyBIGZ1bmN0aW9uIGNhbGxpbmfjgIIKCiAgICAgICAg6L+U5ZueIGRpY3TvvJoKICAgICAgICAgICAgY29udGVudDogc3RyIHwgTm9uZSAgICAgIOKAlOKAlCDmlofmnKzlm57lpI3vvIjku4XlnKjnuq/mlofmnKzova7pnZ7nqbrvvIkKICAgICAgICAgICAgdG9vbF9jYWxsczogbGlzdFtkaWN0XSAgIOKAlOKAlCDlt6XlhbfosIPnlKjliJfooajvvIzmr4/pobnlkKsgbmFtZS9hcmd1bWVudHMKCiAgICAgICAg6buY6K6k5a6e546w77ya5LiN5LygIHRvb2xzIOaXtumAgOWMluS4uiBjaGF0KCnvvJvkvKAgdG9vbHMg5pe25a2Q57G75bqU6KaG55uW5a6e546w44CCCiAgICAgICAgIiIiCiAgICAgICAgaWYgdG9vbHM6CiAgICAgICAgICAgIHJhaXNlIE5vdEltcGxlbWVudGVkRXJyb3IoIuivpSBMTE1Qcm92aWRlciDmnKrlrp7njrAgZnVuY3Rpb24gY2FsbGluZyIpCiAgICAgICAgcmV0dXJuIHsiY29udGVudCI6IHNlbGYuY2hhdChtZXNzYWdlcyksICJ0b29sX2NhbGxzIjogW119CgogICAgZGVmIHN0cmVhbV93aXRoX3Rvb2xzKAogICAgICAgIHNlbGYsCiAgICAgICAgbWVzc2FnZXM6IExpc3RbZGljdF0sCiAgICAgICAgdG9vbHM6IE9wdGlvbmFsW0xpc3RbZGljdF1dID0gTm9uZSwKICAgICkgLT4gSXRlcmF0b3JbZGljdF06CiAgICAgICAgIiIi5Y2V5qyh5rWB5byP55Sf5oiQ77yM5ZCM5pe25pSv5oyB5paH5pys5ZKMIGZ1bmN0aW9uIGNhbGxpbmfjgIIKCiAgICAgICAg5LqL5Lu25qC85byP77yaCiAgICAgICAgICAgIHsidHlwZSI6ICJjb250ZW50IiwgImNvbnRlbnQiOiBzdHJ9CiAgICAgICAgICAgIHsidHlwZSI6ICJ0b29sX2NhbGxzIiwgInRvb2xfY2FsbHMiOiBsaXN0W2RpY3RdfQoKICAgICAgICDpu5jorqTlrp7njrDkuI3mlK/mjIHljp/nlJ/mtYHlvI/lt6XlhbfosIPnlKjvvJrmnInlt6Xlhbfml7bpgIDljJbkuLrkuIDmrKEKICAgICAgICBnZW5lcmF0ZSgp77yM5peg5bel5YW35pe255u05o6l5L2/55SoIHN0cmVhbSgp44CCCiAgICAgICAgIiIiCiAgICAgICAgaWYgbm90IHRvb2xzOgogICAgICAgICAgICBmb3IgY2h1bmsgaW4gc2VsZi5zdHJlYW0obWVzc2FnZXMpOgogICAgICAgICAgICAgICAgeWllbGQgeyJ0eXBlIjogImNvbnRlbnQiLCAiY29udGVudCI6IGNodW5rfQogICAgICAgICAgICByZXR1cm4KCiAgICAgICAgcmVzdWx0ID0gc2VsZi5nZW5lcmF0ZShtZXNzYWdlcywgdG9vbHM9dG9vbHMpCiAgICAgICAgdG9vbF9jYWxscyA9IHJlc3VsdC5nZXQoInRvb2xfY2FsbHMiKSBvciBbXQogICAgICAgIGlmIHRvb2xfY2FsbHM6CiAgICAgICAgICAgIHlpZWxkIHsidHlwZSI6ICJ0b29sX2NhbGxzIiwgInRvb2xfY2FsbHMiOiB0b29sX2NhbGxzfQogICAgICAgICAgICByZXR1cm4KICAgICAgICBjb250ZW50ID0gcmVzdWx0LmdldCgiY29udGVudCIpIG9yICIiCiAgICAgICAgaWYgY29udGVudDoKICAgICAgICAgICAgeWllbGQgeyJ0eXBlIjogImNvbnRlbnQiLCAiY29udGVudCI6IGNvbnRlbnR9Cgo=
+"""abilities/llm/base.py：LLM 抽象接口。
+
+定义 LLMProvider 抽象基类，上层只依赖此抽象，不感知具体厂商。
+具体实现（如 DeepSeekProvider）必须实现 chat() 与 stream() 两个方法，
+并可选覆盖 generate() / stream_with_tools() 以支持 function calling。
+"""
+from __future__ import annotations
+
+from abc import ABC, abstractmethod
+from typing import Iterator, List, Optional
+
+
+class LLMProvider(ABC):
+    """大模型提供者的抽象接口（OpenAI 兼容）。
+
+    消息格式为 OpenAI 风格：List[{"role": str, "content": str}, ...]。
+    """
+
+    @abstractmethod
+    def chat(self, messages: List[dict]) -> str:
+        """非流式对话：传入消息列表，返回完整回复文本。"""
+        raise NotImplementedError
+
+    @abstractmethod
+    def stream(self, messages: List[dict]) -> Iterator[str]:
+        """流式对话：传入消息列表，逐段产出回复文本增量。"""
+        raise NotImplementedError
+
+    def generate(
+        self,
+        messages: List[dict],
+        tools: Optional[List[dict]] = None,
+    ) -> dict:
+        """非流式生成，支持 function calling。
+
+        返回 dict：
+            content: str | None      —— 文本回复（仅在纯文本轮非空）
+            tool_calls: list[dict]   —— 工具调用列表，每项含 name/arguments
+
+        默认实现：不传 tools 时退化为 chat()；传 tools 时子类应覆盖实现。
+        """
+        if tools:
+            raise NotImplementedError("该 LLMProvider 未实现 function calling")
+        return {"content": self.chat(messages), "tool_calls": []}
+
+    def stream_with_tools(
+        self,
+        messages: List[dict],
+        tools: Optional[List[dict]] = None,
+    ) -> Iterator[dict]:
+        """单次流式生成，同时支持文本和 function calling。
+
+        事件格式：
+            {"type": "content", "content": str}
+            {"type": "tool_calls", "tool_calls": list[dict]}
+
+        默认实现不支持原生流式工具调用：有工具时退化为一次
+        generate()，无工具时直接使用 stream()。
+        """
+        if not tools:
+            for chunk in self.stream(messages):
+                yield {"type": "content", "content": chunk}
+            return
+
+        result = self.generate(messages, tools=tools)
+        tool_calls = result.get("tool_calls") or []
+        if tool_calls:
+            yield {"type": "tool_calls", "tool_calls": tool_calls}
+            return
+        content = result.get("content") or ""
+        if content:
+            yield {"type": "content", "content": content}
+

@@ -1,1 +1,71 @@
-IiIic2NyaXB0cy9jaGF0X3VpLnB577ya6IGK5aSp56qX5Y+j5ZCv5Yqo5YWl5Y+j77yI5o6l5YWl55yf5a6e5aSn5qih5Z6L77yJ44CCCgroo4XphY3pk77ot6/vvJouZW52IOWKoOi9vSAtPiBEZWVwU2Vla1Byb3ZpZGVyIC0+IFNob3J0VGVybU1lbW9yeSAtPiBDaGF0U2VydmljZQogICAgICAgICAgLT4gQ2hhdFdpbmRvd+OAggoK6L+Q6KGM77yaCiAgICAudmVudi9TY3JpcHRzL3B5dGhvbi5leGUgc2NyaXB0cy9jaGF0X3VpLnB5IFstLWRhcmtdCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IG9zCmltcG9ydCBzeXMKCl9QUk9KRUNUX1JPT1QgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQppZiBfUFJPSkVDVF9ST09UIG5vdCBpbiBzeXMucGF0aDoKICAgIHN5cy5wYXRoLmluc2VydCgwLCBfUFJPSkVDVF9ST09UKQoKZnJvbSBjb3JlLmVudiBpbXBvcnQgbG9hZF9lbnYgICAgICAjIG5vcWE6IEU0MDIKZnJvbSBjb3JlIGltcG9ydCBjb25maWcgICAgICAgICAgICAjIG5vcWE6IEU0MDIKZnJvbSBQeVNpZGU2LlF0V2lkZ2V0cyBpbXBvcnQgUUFwcGxpY2F0aW9uICAjIG5vcWE6IEU0MDIKCmZyb20gYWJpbGl0aWVzLmxsbS5kZWVwc2VlayBpbXBvcnQgRGVlcFNlZWtQcm92aWRlciAgIyBub3FhOiBFNDAyCmZyb20gc2VydmljZXMuY2hhdF9zZXJ2aWNlIGltcG9ydCBDaGF0U2VydmljZSAgICAgICAgIyBub3FhOiBFNDAyCmZyb20gc2VydmljZXMubWVtb3J5X3NlcnZpY2UgaW1wb3J0IExvbmdUZXJtTWVtb3J5LCBTaG9ydFRlcm1NZW1vcnkgICMgbm9xYTogRTQwMgpmcm9tIGFnZW50LnRvb2xzIGltcG9ydCBidWlsZF90b29sX3JlZ2lzdHJ5ICAgICAgICAgICMgbm9xYTogRTQwMgpmcm9tIGFnZW50LnByb21wdHMgaW1wb3J0IGJ1aWxkX3N5c3RlbV9wcm9tcHQgICAgICAgICMgbm9xYTogRTQwMgpmcm9tIGFwcC51aS5jaGF0X3dpbmRvdyBpbXBvcnQgQ2hhdFdpbmRvdyAgICAgICAgICAgICMgbm9xYTogRTQwMgoKTUVNT1JZX0RCID0gb3MucGF0aC5qb2luKF9QUk9KRUNUX1JPT1QsICJ4aWFvaGVfbWVtb3J5LmRiIikKCgpkZWYgX2J1aWxkX3NlcnZpY2UoKSAtPiBDaGF0U2VydmljZToKICAgIGxvYWRfZW52KG9zLnBhdGguam9pbihfUFJPSkVDVF9ST09ULCAiLmVudiIpKQogICAgbW9kZWxfY2ZnID0gY29uZmlnLm1vZGVsX2NvbmZpZygpCiAgICBpZiBub3QgbW9kZWxfY2ZnWyJhcGlfa2V5Il06CiAgICAgICAgcHJpbnQoIuitpuWRiu+8mue8uuWwkeaooeWeiyBBUEkgS2V577yM6K+36YWN572uIGNvbmZpZy94aWFvaGVfbW9kZWxzLmpzb24g5oiWIC5lbnbjgIIiKQoKICAgICMg6ZW/5pyf6K6w5b+G77yIU1FMaXRl77yJCiAgICBsb25nX3Rlcm0gPSBMb25nVGVybU1lbW9yeShNRU1PUllfREIpCiAgICAjIOezu+e7n+aPkOekuuivjeazqOWFpemVv+acn+iusOW/huS4iuS4i+aWhwogICAgc3lzdGVtX3Byb21wdCA9IGJ1aWxkX3N5c3RlbV9wcm9tcHQobG9uZ190ZXJtLmdldF9jb250ZXh0KCkpCgogICAgcmVnaXN0cnkgPSBidWlsZF90b29sX3JlZ2lzdHJ5KAogICAgICAgIGxvbmdfdGVybV9tZW1vcnk9bG9uZ190ZXJtLAogICAgICAgIGZpbGVfcm9vdHM9W19QUk9KRUNUX1JPT1RdLAogICAgKQogICAgbWVtb3J5ID0gU2hvcnRUZXJtTWVtb3J5KHN5c3RlbV9wcm9tcHQ9c3lzdGVtX3Byb21wdCkKICAgIHByb3ZpZGVyID0gRGVlcFNlZWtQcm92aWRlcigKICAgICAgICBhcGlfa2V5PW1vZGVsX2NmZ1siYXBpX2tleSJdLAogICAgICAgIGJhc2VfdXJsPW1vZGVsX2NmZ1siYmFzZV91cmwiXSwKICAgICAgICBtb2RlbD1tb2RlbF9jZmdbIm1vZGVsIl0sCiAgICApCgogICAgcmV0dXJuIENoYXRTZXJ2aWNlKGxsbT1wcm92aWRlciwgbWVtb3J5PW1lbW9yeSwgcmVnaXN0cnk9cmVnaXN0cnkpCgoKZGVmIG1haW4oKSAtPiBOb25lOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IuWwj+S9leiBiuWkqeeql+WPoyIpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLWRhcmsiLCBhY3Rpb249InN0b3JlX3RydWUiLCBoZWxwPSLkvb/nlKjmt7HoibLkuLvpopgiKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKCiAgICBzZXJ2aWNlID0gX2J1aWxkX3NlcnZpY2UoKQogICAgYXBwID0gUUFwcGxpY2F0aW9uKHN5cy5hcmd2KQogICAgd2luZG93ID0gQ2hhdFdpbmRvdyhzZXJ2aWNlPXNlcnZpY2UsIGRhcms9YXJncy5kYXJrKQogICAgd2luZG93LnNob3coKQogICAgc3lzLmV4aXQoYXBwLmV4ZWMoKSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+"""scripts/chat_ui.py：聊天窗口启动入口（接入真实大模型）。
+
+装配链路：.env 加载 -> DeepSeekProvider -> ShortTermMemory -> ChatService
+          -> ChatWindow。
+
+运行：
+    .venv/Scripts/python.exe scripts/chat_ui.py [--dark]
+"""
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+
+_PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
+
+from core.env import load_env      # noqa: E402
+from core import config            # noqa: E402
+from PySide6.QtWidgets import QApplication  # noqa: E402
+
+from abilities.llm.deepseek import DeepSeekProvider  # noqa: E402
+from services.chat_service import ChatService        # noqa: E402
+from services.memory_service import LongTermMemory, ShortTermMemory  # noqa: E402
+from agent.tools import build_tool_registry          # noqa: E402
+from agent.prompts import build_system_prompt        # noqa: E402
+from app.ui.chat_window import ChatWindow            # noqa: E402
+
+MEMORY_DB = os.path.join(_PROJECT_ROOT, "xiaohe_memory.db")
+
+
+def _build_service() -> ChatService:
+    load_env(os.path.join(_PROJECT_ROOT, ".env"))
+    model_cfg = config.model_config()
+    if not model_cfg["api_key"]:
+        print("警告：缺少模型 API Key，请配置 config/xiaohe_models.json 或 .env。")
+
+    # 长期记忆（SQLite）
+    long_term = LongTermMemory(MEMORY_DB)
+    # 系统提示词注入长期记忆上下文
+    system_prompt = build_system_prompt(long_term.get_context())
+
+    registry = build_tool_registry(
+        long_term_memory=long_term,
+        file_roots=[_PROJECT_ROOT],
+    )
+    memory = ShortTermMemory(system_prompt=system_prompt)
+    provider = DeepSeekProvider(
+        api_key=model_cfg["api_key"],
+        base_url=model_cfg["base_url"],
+        model=model_cfg["model"],
+    )
+
+    return ChatService(llm=provider, memory=memory, registry=registry)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="小何聊天窗口")
+    parser.add_argument("--dark", action="store_true", help="使用深色主题")
+    args = parser.parse_args()
+
+    service = _build_service()
+    app = QApplication(sys.argv)
+    window = ChatWindow(service=service, dark=args.dark)
+    window.show()
+    sys.exit(app.exec())
+
+
+if __name__ == "__main__":
+    main()

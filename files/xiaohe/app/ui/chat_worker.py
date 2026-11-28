@@ -1,1 +1,57 @@
-IiIiYXBwL3VpL2NoYXRfd29ya2VyLnB577ya6IGK5aSp5ZCO5Y+wIFFUaHJlYWQgV29ya2Vy44CCCgrlnKjlkI7lj7Dnur/nqIvot5EgQ2hhdFNlcnZpY2Uuc3RyZWFt77yM6YCQIGNodW5rIOWPkeS/oeWPt+e7meS4u+e6v+eoi++8jOaUr+aMgeS4reaWreOAggoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKZnJvbSBQeVNpZGU2LlF0Q29yZSBpbXBvcnQgUVRocmVhZCwgU2lnbmFsCgpmcm9tIHNlcnZpY2VzLmNoYXRfc2VydmljZSBpbXBvcnQgQ2hhdFNlcnZpY2UKCgpjbGFzcyBDaGF0V29ya2VyKFFUaHJlYWQpOgogICAgIiIi5Zyo5ZCO5Y+w57q/56iL5omn6KGM5rWB5byP6IGK5aSp44CCCgogICAg5L+h5Y+377yaCiAgICAgICAgY2h1bmsoc3RyKTogICAg5LiA5Liq5rWB5byP5aKe6YeP44CCCiAgICAgICAgZmluaXNoZWRfb2soKTog5q2j5bi45a6M5oiQ77yI5a6M5pW05Zue5aSN5bey5YaZ5Zue6K6w5b+G77yJ44CCCiAgICAgICAgY2FuY2VsbGVkKCk6ICAg5bey5a6M5oiQ5Y+W5raI5bm25Zue5rua5pyq5o+Q5Lqk55qE5Zue5ZCI44CCCiAgICAgICAgZmFpbGVkKHN0cik6ICAg5Ye66ZSZ77yI5pC65bim6ZSZ6K+v5L+h5oGv77yJ44CCCiAgICAiIiIKCiAgICBjaHVuayA9IFNpZ25hbChzdHIpCiAgICBhY3Rpdml0eSA9IFNpZ25hbChzdHIpCiAgICBmaW5pc2hlZF9vayA9IFNpZ25hbCgpCiAgICBjYW5jZWxsZWQgPSBTaWduYWwoKQogICAgZmFpbGVkID0gU2lnbmFsKHN0cikKCiAgICBkZWYgX19pbml0X18oc2VsZiwgc2VydmljZTogQ2hhdFNlcnZpY2UsIHVzZXJfdGV4dDogc3RyLCBwYXJlbnQ9Tm9uZSk6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhwYXJlbnQpCiAgICAgICAgc2VsZi5fc2VydmljZSA9IHNlcnZpY2UKICAgICAgICBzZWxmLl91c2VyX3RleHQgPSB1c2VyX3RleHQKCiAgICBkZWYgcnVuKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgc3RyZWFtID0gTm9uZQogICAgICAgIHRyeToKICAgICAgICAgICAgc3RyZWFtID0gc2VsZi5fc2VydmljZS5zdHJlYW0oCiAgICAgICAgICAgICAgICBzZWxmLl91c2VyX3RleHQsCiAgICAgICAgICAgICAgICBpc19jYW5jZWxsZWQ9c2VsZi5pc0ludGVycnVwdGlvblJlcXVlc3RlZCwKICAgICAgICAgICAgICAgIG9uX2FjdGl2aXR5PXNlbGYuYWN0aXZpdHkuZW1pdCwKICAgICAgICAgICAgKQogICAgICAgICAgICBmb3IgY2h1bmsgaW4gc3RyZWFtOgogICAgICAgICAgICAgICAgaWYgc2VsZi5pc0ludGVycnVwdGlvblJlcXVlc3RlZCgpOgogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICBzZWxmLmNodW5rLmVtaXQoY2h1bmspCiAgICAgICAgICAgIGlmIHNlbGYuaXNJbnRlcnJ1cHRpb25SZXF1ZXN0ZWQoKToKICAgICAgICAgICAgICAgIHNlbGYuY2FuY2VsbGVkLmVtaXQoKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgc2VsZi5maW5pc2hlZF9vay5lbWl0KCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzogICMgbm9xYTogQkxFMDAxIOKAlOKAlCDlkI7lj7Dnur/nqIvpnIDlhZzlupXkuIrmiqXplJnor68KICAgICAgICAgICAgaWYgc2VsZi5pc0ludGVycnVwdGlvblJlcXVlc3RlZCgpOgogICAgICAgICAgICAgICAgc2VsZi5jYW5jZWxsZWQuZW1pdCgpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBzZWxmLmZhaWxlZC5lbWl0KHN0cihleGMpKQogICAgICAgIGZpbmFsbHk6CiAgICAgICAgICAgIGNsb3NlID0gZ2V0YXR0cihzdHJlYW0sICJjbG9zZSIsIE5vbmUpCiAgICAgICAgICAgIGlmIGNhbGxhYmxlKGNsb3NlKToKICAgICAgICAgICAgICAgIGNsb3NlKCkK
+"""app/ui/chat_worker.py：聊天后台 QThread Worker。
+
+在后台线程跑 ChatService.stream，逐 chunk 发信号给主线程，支持中断。
+"""
+from __future__ import annotations
+
+from PySide6.QtCore import QThread, Signal
+
+from services.chat_service import ChatService
+
+
+class ChatWorker(QThread):
+    """在后台线程执行流式聊天。
+
+    信号：
+        chunk(str):    一个流式增量。
+        finished_ok(): 正常完成（完整回复已写回记忆）。
+        cancelled():   已完成取消并回滚未提交的回合。
+        failed(str):   出错（携带错误信息）。
+    """
+
+    chunk = Signal(str)
+    activity = Signal(str)
+    finished_ok = Signal()
+    cancelled = Signal()
+    failed = Signal(str)
+
+    def __init__(self, service: ChatService, user_text: str, parent=None):
+        super().__init__(parent)
+        self._service = service
+        self._user_text = user_text
+
+    def run(self) -> None:
+        stream = None
+        try:
+            stream = self._service.stream(
+                self._user_text,
+                is_cancelled=self.isInterruptionRequested,
+                on_activity=self.activity.emit,
+            )
+            for chunk in stream:
+                if self.isInterruptionRequested():
+                    break
+                self.chunk.emit(chunk)
+            if self.isInterruptionRequested():
+                self.cancelled.emit()
+            else:
+                self.finished_ok.emit()
+        except Exception as exc:  # noqa: BLE001 —— 后台线程需兜底上报错误
+            if self.isInterruptionRequested():
+                self.cancelled.emit()
+            else:
+                self.failed.emit(str(exc))
+        finally:
+            close = getattr(stream, "close", None)
+            if callable(close):
+                close()

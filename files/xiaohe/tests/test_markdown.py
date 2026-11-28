@@ -1,1 +1,62 @@
-IiIiYXBwLnVpLm1hcmtkb3duIOeahOWNleWFg+a1i+ivleOAgiIiIgppbXBvcnQgdW5pdHRlc3QKCmZyb20gYXBwLnVpIGltcG9ydCBtYXJrZG93bgoKCmNsYXNzIFRlc3RNYXJrZG93blRvSHRtbCh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9wYXJhZ3JhcGgoc2VsZik6CiAgICAgICAgaHRtbCA9IG1hcmtkb3duLnRvX2h0bWwoIuS9oOWlvSIpCiAgICAgICAgc2VsZi5hc3NlcnRJbigi5L2g5aW9IiwgaHRtbCkKICAgICAgICBzZWxmLmFzc2VydEluKCI8cCIsIGh0bWwpCgogICAgZGVmIHRlc3RfaGVhZGluZyhzZWxmKToKICAgICAgICBodG1sID0gbWFya2Rvd24udG9faHRtbCgiIyDmoIfpopgiKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIjxoMSIsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnRJbigi5qCH6aKYIiwgaHRtbCkKCiAgICBkZWYgdGVzdF91bm9yZGVyZWRfbGlzdChzZWxmKToKICAgICAgICBodG1sID0gbWFya2Rvd24udG9faHRtbCgiLSDnlLJcbi0g5LmZIikKICAgICAgICBzZWxmLmFzc2VydEluKCI8dWwiLCBodG1sKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIjxsaSIsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnRJbigi55SyIiwgaHRtbCkKICAgICAgICBzZWxmLmFzc2VydEluKCLkuZkiLCBodG1sKQoKICAgIGRlZiB0ZXN0X29yZGVyZWRfbGlzdChzZWxmKToKICAgICAgICBodG1sID0gbWFya2Rvd24udG9faHRtbCgiMS4g5LiAXG4yLiDkuowiKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIjxvbCIsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnRJbigi5LiAIiwgaHRtbCkKCiAgICBkZWYgdGVzdF9jb2RlX2Jsb2NrKHNlbGYpOgogICAgICAgIGh0bWwgPSBtYXJrZG93bi50b19odG1sKCJgYGBweXRob25cbnByaW50KDEpXG5gYGAiKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIjxjb2RlIiwgaHRtbCkKICAgICAgICBzZWxmLmFzc2VydEluKCJwcmludCgxKSIsIGh0bWwpCgogICAgZGVmIHRlc3RfaW5saW5lX2NvZGUoc2VsZik6CiAgICAgICAgaHRtbCA9IG1hcmtkb3duLnRvX2h0bWwoIuS9v+eUqCBgZm9vKClgIOWHveaVsCIpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiPGNvZGU+Zm9vKCk8L2NvZGU+IiwgaHRtbCkKCiAgICBkZWYgdGVzdF9ib2xkX2FuZF9pdGFsaWMoc2VsZik6CiAgICAgICAgaHRtbCA9IG1hcmtkb3duLnRvX2h0bWwoIioq57KXKiog5ZKMICrmlpwqIikKICAgICAgICBzZWxmLmFzc2VydEluKCI8c3Ryb25nPueylzwvc3Ryb25nPiIsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiPGVtPuaWnDwvZW0+IiwgaHRtbCkKCiAgICBkZWYgdGVzdF93cmFwc193aXRoX2xpbmVfaGVpZ2h0X3N0eWxlKHNlbGYpOgogICAgICAgICIiIuato+aWh+Wtl+WPtyAxNHB477yM6KGM6auYIDE2MCXjgIIiIiIKICAgICAgICBodG1sID0gbWFya2Rvd24udG9faHRtbCgi5q2j5paHIikKICAgICAgICBzZWxmLmFzc2VydEluKCJsaW5lLWhlaWdodDoxNjAlIiwgaHRtbCkKCiAgICBkZWYgdGVzdF9oZWFkaW5nX3NwYWNpbmcoc2VsZik6CiAgICAgICAgIiIi5qCH6aKY6KGM6auYIDEyNSXjgIHkuIrmlrkgMTRweOOAgeS4i+aWuSA2cHjjgIIiIiIKICAgICAgICBodG1sID0gbWFya2Rvd24udG9faHRtbCgiIyDmoIfpopgiKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oImxpbmUtaGVpZ2h0OjEyNSUiLCBodG1sKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIm1hcmdpbi10b3A6MTRweCIsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnRJbigibWFyZ2luLWJvdHRvbTo2cHgiLCBodG1sKQoKICAgIGRlZiB0ZXN0X2N1c3RvbV9saW5lX2hlaWdodChzZWxmKToKICAgICAgICBodG1sID0gbWFya2Rvd24udG9faHRtbCgi57Sn5YeR5paH5pysIiwgbGluZV9oZWlnaHQ9MTAwKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oImxpbmUtaGVpZ2h0OjEwMCUiLCBodG1sKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB1bml0dGVzdC5tYWluKCkK
+"""app.ui.markdown 的单元测试。"""
+import unittest
+
+from app.ui import markdown
+
+
+class TestMarkdownToHtml(unittest.TestCase):
+    def test_paragraph(self):
+        html = markdown.to_html("你好")
+        self.assertIn("你好", html)
+        self.assertIn("<p", html)
+
+    def test_heading(self):
+        html = markdown.to_html("# 标题")
+        self.assertIn("<h1", html)
+        self.assertIn("标题", html)
+
+    def test_unordered_list(self):
+        html = markdown.to_html("- 甲\n- 乙")
+        self.assertIn("<ul", html)
+        self.assertIn("<li", html)
+        self.assertIn("甲", html)
+        self.assertIn("乙", html)
+
+    def test_ordered_list(self):
+        html = markdown.to_html("1. 一\n2. 二")
+        self.assertIn("<ol", html)
+        self.assertIn("一", html)
+
+    def test_code_block(self):
+        html = markdown.to_html("```python\nprint(1)\n```")
+        self.assertIn("<code", html)
+        self.assertIn("print(1)", html)
+
+    def test_inline_code(self):
+        html = markdown.to_html("使用 `foo()` 函数")
+        self.assertIn("<code>foo()</code>", html)
+
+    def test_bold_and_italic(self):
+        html = markdown.to_html("**粗** 和 *斜*")
+        self.assertIn("<strong>粗</strong>", html)
+        self.assertIn("<em>斜</em>", html)
+
+    def test_wraps_with_line_height_style(self):
+        """正文字号 14px，行高 160%。"""
+        html = markdown.to_html("正文")
+        self.assertIn("line-height:160%", html)
+
+    def test_heading_spacing(self):
+        """标题行高 125%、上方 14px、下方 6px。"""
+        html = markdown.to_html("# 标题")
+        self.assertIn("line-height:125%", html)
+        self.assertIn("margin-top:14px", html)
+        self.assertIn("margin-bottom:6px", html)
+
+    def test_custom_line_height(self):
+        html = markdown.to_html("紧凑文本", line_height=100)
+        self.assertIn("line-height:100%", html)
+
+
+if __name__ == "__main__":
+    unittest.main()

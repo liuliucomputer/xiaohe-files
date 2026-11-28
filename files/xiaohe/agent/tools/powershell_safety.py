@@ -1,1 +1,79 @@
-IiIiYWdlbnQvdG9vbHMvcG93ZXJzaGVsbF9zYWZldHkucHnvvJpQb3dlclNoZWxsIOWRveS7pOmjjumZqeWIhue6p+OAggoK5LiJ5qGj77yac2FmZe+8iOebtOaOpeaJp+ihjO+8iS8gZGFuZ2Vyb3Vz77yI6ZyA56Gu6K6k77yJLyBmb3JiaWRkZW7vvIjnm7TmjqXmi5Lnu53vvInjgIIK5rOo5oSP77ya6L+Z5piv5a2X56ym5Liy5Yy56YWN5YiG57qn77yM5LiN5piv5rKZ566x77yM5Yir5ZCNL+a3t+a3huWPr+e7lei/h+OAggoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKIyDnm7TmjqXmi5Lnu53vvJrku7vkvZXmnYPpmZDmqKHlvI/pg73kuI3miafooYwKRk9SQklEREVOX1BBVFRFUk5TID0gWwogICAgImZvcm1hdCAiLAogICAgImZvcm1hdC0iLAogICAgImRpc2twYXJ0IiwKICAgICJyZW1vdmUtcGFydGl0aW9uIiwKICAgICJjbGVhci1kaXNrIiwKICAgICJzZXQtZXhlY3V0aW9ucG9saWN5IiwKICAgICJkaXNhYmxlLWZpcmV3YWxsIiwKICAgICJzZXQtZmlyZXdhbGwiLAogICAgInJtIC1yZiIsCiAgICAiZGVsIC9zIiwKICAgICJkZWwgL2YgL3MiLAogICAgInJlbW92ZS1pdGVtIC1yZWN1cnNlIiwKICAgICJyaSAtcmVjdXJzZSIsCiAgICAiZXJhc2UgIiwKICAgICJyZCAvIiwKICAgICJybWRpciAiLAogICAgInN0b3AtY29tcHV0ZXIiLAogICAgInJlc3RhcnQtY29tcHV0ZXIiLAogICAgInNodXRkb3duIiwKXQoKIyDljbHpmanvvJror7fmsYLmibnlh4bmqKHlvI/kuIvpnIDnoa7orqQKREFOR0VST1VTX1BBVFRFUk5TID0gWwogICAgInJlbW92ZS1pdGVtIiwKICAgICJkZWwgIiwKICAgICJkZWwgLyIsCiAgICAicm0gIiwKICAgICJtb3ZlLWl0ZW0iLAogICAgInJlbmFtZS1pdGVtIiwKICAgICJzZXQtY29udGVudCIsCiAgICAiYWRkLWNvbnRlbnQiLAogICAgIm91dC1maWxlIiwKICAgICJuZXctaXRlbSIsCiAgICAiY29weS1pdGVtIiwKICAgICJzdGFydC1wcm9jZXNzIiwKICAgICJzdG9wLXByb2Nlc3MiLAogICAgInRhc2traWxsIiwKICAgICJpbnZva2Utd2VicmVxdWVzdCIsCiAgICAiaW52b2tlLXJlc3RtZXRob2QiLAogICAgIm5ldy1zZXJ2aWNlIiwKICAgICJyZW1vdmUtc2VydmljZSIsCiAgICAicmVnICIsCiAgICAicmVnZWRpdCIsCiAgICAic2V0LWl0ZW1wcm9wZXJ0eSIsCiAgICAicmVtb3ZlLWl0ZW1wcm9wZXJ0eSIsCiAgICAid2hvYW1pIiwKICAgICJnZXQtY3JlZGVudGlhbCIsCiAgICAibmV0IHVzZXIiLAogICAgIm5ldCBsb2NhbGdyb3VwIiwKXQoKU0FGRV9TSU1QTEVfQ09NTUFORFMgPSB7ImdldC1kYXRlIiwgImdldC1wcm9jZXNzIn0KX1VOU0FGRV9TWU5UQVggPSBzZXQoIjt8Jj48YCQoKVtde31cclxuIikKCgpkZWYgY2xhc3NpZnlfcG93ZXJzaGVsbF9yaXNrKGNvbW1hbmQ6IHN0cikgLT4gc3RyOgogICAgIiIi5a+55ZG95Luk5YiG57qn77yM6L+U5ZueIHNhZmUgLyBkYW5nZXJvdXMgLyBmb3JiaWRkZW7jgIIiIiIKICAgIGxvd2VyID0gY29tbWFuZC5zdHJpcCgpLmxvd2VyKCkKICAgIGZvciBwIGluIEZPUkJJRERFTl9QQVRURVJOUzoKICAgICAgICBpZiBwIGluIGxvd2VyOgogICAgICAgICAgICByZXR1cm4gImZvcmJpZGRlbiIKICAgIGZvciBwIGluIERBTkdFUk9VU19QQVRURVJOUzoKICAgICAgICBpZiBwIGluIGxvd2VyOgogICAgICAgICAgICByZXR1cm4gImRhbmdlcm91cyIKICAgIGlmIG5vdCBsb3dlciBvciBhbnkoY2hhciBpbiBfVU5TQUZFX1NZTlRBWCBmb3IgY2hhciBpbiBsb3dlcik6CiAgICAgICAgcmV0dXJuICJkYW5nZXJvdXMiCiAgICBjb21tYW5kX25hbWUgPSBsb3dlci5zcGxpdChtYXhzcGxpdD0xKVswXQogICAgaWYgY29tbWFuZF9uYW1lIGluIFNBRkVfU0lNUExFX0NPTU1BTkRTOgogICAgICAgIHJldHVybiAic2FmZSIKICAgIHJldHVybiAiZGFuZ2Vyb3VzIgo=
+"""agent/tools/powershell_safety.py：PowerShell 命令风险分级。
+
+三档：safe（直接执行）/ dangerous（需确认）/ forbidden（直接拒绝）。
+注意：这是字符串匹配分级，不是沙箱，别名/混淆可绕过。
+"""
+from __future__ import annotations
+
+# 直接拒绝：任何权限模式都不执行
+FORBIDDEN_PATTERNS = [
+    "format ",
+    "format-",
+    "diskpart",
+    "remove-partition",
+    "clear-disk",
+    "set-executionpolicy",
+    "disable-firewall",
+    "set-firewall",
+    "rm -rf",
+    "del /s",
+    "del /f /s",
+    "remove-item -recurse",
+    "ri -recurse",
+    "erase ",
+    "rd /",
+    "rmdir ",
+    "stop-computer",
+    "restart-computer",
+    "shutdown",
+]
+
+# 危险：请求批准模式下需确认
+DANGEROUS_PATTERNS = [
+    "remove-item",
+    "del ",
+    "del /",
+    "rm ",
+    "move-item",
+    "rename-item",
+    "set-content",
+    "add-content",
+    "out-file",
+    "new-item",
+    "copy-item",
+    "start-process",
+    "stop-process",
+    "taskkill",
+    "invoke-webrequest",
+    "invoke-restmethod",
+    "new-service",
+    "remove-service",
+    "reg ",
+    "regedit",
+    "set-itemproperty",
+    "remove-itemproperty",
+    "whoami",
+    "get-credential",
+    "net user",
+    "net localgroup",
+]
+
+SAFE_SIMPLE_COMMANDS = {"get-date", "get-process"}
+_UNSAFE_SYNTAX = set(";|&><`$()[]{}\r\n")
+
+
+def classify_powershell_risk(command: str) -> str:
+    """对命令分级，返回 safe / dangerous / forbidden。"""
+    lower = command.strip().lower()
+    for p in FORBIDDEN_PATTERNS:
+        if p in lower:
+            return "forbidden"
+    for p in DANGEROUS_PATTERNS:
+        if p in lower:
+            return "dangerous"
+    if not lower or any(char in _UNSAFE_SYNTAX for char in lower):
+        return "dangerous"
+    command_name = lower.split(maxsplit=1)[0]
+    if command_name in SAFE_SIMPLE_COMMANDS:
+        return "safe"
+    return "dangerous"

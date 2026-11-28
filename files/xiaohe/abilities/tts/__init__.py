@@ -1,1 +1,1 @@
-IiIiVFRTIOiDveWKm+mAgumFjeOAgiIiIgo=
+"""TTS 能力适配。"""

@@ -1,1 +1,20 @@
-IiIiYWdlbnQvdG9vbHMvc2F2ZV91c2VyX2luZm8ucHnvvJrkv53lrZjnlKjmiLfkv6Hmga/lt6XlhbfvvIjplb/mnJ/orrDlv4bvvInjgIIiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKTkFNRSA9ICJzYXZlX3VzZXJfaW5mbyIKREVTQ1JJUFRJT04gPSAi5oqK55So5oi355qE5Liq5Lq65L+h5oGv5oiW5Lmg5oOv5YaZ5YWl6ZW/5pyf6K6w5b+G77yI5oyB5LmF5YyW77yJ44CCIgpQQVJBTUVURVJTID0gewogICAgInR5cGUiOiAib2JqZWN0IiwKICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICJrZXkiOiB7InR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIuS/oeaBr+eahOmUruWQje+8jOWmguOAjOWnk+WQjeOAjeOAjOiBjOS4muOAjeOAjOWWnOasoueahOminOiJsuOAjSJ9LAogICAgICAgICJ2YWx1ZSI6IHsidHlwZSI6ICJzdHJpbmciLCAiZGVzY3JpcHRpb24iOiAi5L+h5oGv55qE5YW35L2T5YaF5a65In0sCiAgICB9LAogICAgInJlcXVpcmVkIjogWyJrZXkiLCAidmFsdWUiXSwKfQoKCmRlZiBydW4oa2V5OiBzdHIsIHZhbHVlOiBzdHIsIG1lbW9yeT1Ob25lLCAqKl9rd2FyZ3MpIC0+IHN0cjoKICAgICIiIuWGmeWFpemVv+acn+iusOW/hu+8jOi/lOWbnuehruiupOOAgiIiIgogICAgaWYgbWVtb3J5OgogICAgICAgIG1lbW9yeS5zYXZlKGtleSwgdmFsdWUpCiAgICByZXR1cm4gZiLlt7LorrDkvY/vvJp7a2V5fSA9IHt2YWx1ZX0iCg==
+"""agent/tools/save_user_info.py：保存用户信息工具（长期记忆）。"""
+from __future__ import annotations
+
+NAME = "save_user_info"
+DESCRIPTION = "把用户的个人信息或习惯写入长期记忆（持久化）。"
+PARAMETERS = {
+    "type": "object",
+    "properties": {
+        "key": {"type": "string", "description": "信息的键名，如「姓名」「职业」「喜欢的颜色」"},
+        "value": {"type": "string", "description": "信息的具体内容"},
+    },
+    "required": ["key", "value"],
+}
+
+
+def run(key: str, value: str, memory=None, **_kwargs) -> str:
+    """写入长期记忆，返回确认。"""
+    if memory:
+        memory.save(key, value)
+    return f"已记住：{key} = {value}"

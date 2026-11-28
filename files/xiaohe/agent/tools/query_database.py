@@ -1,1 +1,1 @@
-IiIi5pWw5o2u5bqT5p+l6K+i5bel5YW377yI5YaF5a2YIFNRTGl0ZSDmvJTnpLrooajvvInjgIIiIiIK
+"""数据库查询工具（内存 SQLite 演示表）。"""

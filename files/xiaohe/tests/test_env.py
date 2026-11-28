@@ -1,1 +1,65 @@
-IiIiY29yZS5lbnYg5qih5Z2X55qE5Y2V5YWD5rWL6K+V44CCIiIiCmltcG9ydCBvcwppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHVuaXR0ZXN0CmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHVuaXR0ZXN0Lm1vY2sgaW1wb3J0IHBhdGNoCgpmcm9tIGNvcmUgaW1wb3J0IGVudgpmcm9tIHNjcmlwdHMubGF1bmNoX2NoYXQgaW1wb3J0IGxvYWRfdXNlcl9rZXkKCgpjbGFzcyBUZXN0TG9hZEVudih1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICAiIiLmtYvor5UgLmVudiDmlofku7bnmoTop6PmnpDkuI7ms6jlhaXjgIIiIiIKCiAgICBkZWYgX3dyaXRlX2VudihzZWxmLCBjb250ZW50OiBzdHIpIC0+IHN0cjoKICAgICAgICBmZCwgcGF0aCA9IHRlbXBmaWxlLm1rc3RlbXAoc3VmZml4PSIuZW52IikKICAgICAgICB3aXRoIG9zLmZkb3BlbihmZCwgInciLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgICAgICBmLndyaXRlKGNvbnRlbnQpCiAgICAgICAgcmV0dXJuIHBhdGgKCiAgICBkZWYgdGVzdF9sb2FkX3NldHNfZW52X3ZhcnMoc2VsZik6CiAgICAgICAgcGF0aCA9IHNlbGYuX3dyaXRlX2VudigiREVFUFNFRUtfQVBJX0tFWT1hYmMxMjNcbkRFRVBTRUVLX01PREVMPWRlZXBzZWVrLWNoYXRcbiIpCiAgICAgICAgZW52LmxvYWRfZW52KHBhdGgpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChvcy5lbnZpcm9uLmdldCgiREVFUFNFRUtfQVBJX0tFWSIpLCAiYWJjMTIzIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG9zLmVudmlyb24uZ2V0KCJERUVQU0VFS19NT0RFTCIpLCAiZGVlcHNlZWstY2hhdCIpCgogICAgZGVmIHRlc3RfbG9hZF9za2lwc19jb21tZW50c19hbmRfYmxhbmsoc2VsZik6CiAgICAgICAgcGF0aCA9IHNlbGYuX3dyaXRlX2VudigKICAgICAgICAgICAgIiMg6L+Z5piv5rOo6YeKXG5cbkRFRVBTRUVLX0JBU0U9aHR0cHM6Ly9hcGkuZGVlcHNlZWsuY29tXG4iCiAgICAgICAgKQogICAgICAgIGVudi5sb2FkX2VudihwYXRoKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwob3MuZW52aXJvbi5nZXQoIkRFRVBTRUVLX0JBU0UiKSwgImh0dHBzOi8vYXBpLmRlZXBzZWVrLmNvbSIpCiAgICAgICAgIyDms6jph4rooYzkuI3or6XkuqfnlJ/ku7vkvZXnjq/looPlj5jph48KICAgICAgICBzZWxmLmFzc2VydE5vdEluKCIjIiwgb3MuZW52aXJvbi5nZXQoIkRFRVBTRUVLX0JBU0UiLCAiIikpCgogICAgZGVmIHRlc3RfbG9hZF9maWxlX3ZhbHVlX292ZXJyaWRlc19leGlzdGluZyhzZWxmKToKICAgICAgICBvcy5lbnZpcm9uWyJERUVQU0VFS19BUElfS0VZIl0gPSAiZnJvbV9lbnZpcm9uIgogICAgICAgIHBhdGggPSBzZWxmLl93cml0ZV9lbnYoIkRFRVBTRUVLX0FQSV9LRVk9ZnJvbV9maWxlXG4iKQogICAgICAgIGVudi5sb2FkX2VudihwYXRoKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwob3MuZW52aXJvbi5nZXQoIkRFRVBTRUVLX0FQSV9LRVkiKSwgImZyb21fZmlsZSIpCgogICAgZGVmIHRlc3RfbG9hZF9taXNzaW5nX2ZpbGVfZG9lc19ub3RoaW5nKHNlbGYpOgogICAgICAgIGJlZm9yZSA9IGRpY3Qob3MuZW52aXJvbikKICAgICAgICBlbnYubG9hZF9lbnYoIm5vbmV4aXN0ZW50XzEyMzQ1LmVudiIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChkaWN0KG9zLmVudmlyb24pLCBiZWZvcmUpCgogICAgZGVmIHRlc3RfbG9hZF9pbmxpbmVfY29tbWVudF9zdHJpcHBlZChzZWxmKToKICAgICAgICBwYXRoID0gc2VsZi5fd3JpdGVfZW52KCJTTVRQX1BPUlQ9NDY1ICAjIOerr+WPo1xuIikKICAgICAgICBlbnYubG9hZF9lbnYocGF0aCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG9zLmVudmlyb24uZ2V0KCJTTVRQX1BPUlQiKSwgIjQ2NSIpCgoKY2xhc3MgVGVzdExhdW5jaENoYXRFbnZpcm9ubWVudCh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBAcGF0Y2goInNjcmlwdHMubGF1bmNoX2NoYXQubG9hZF9lbnYiKQogICAgQHBhdGNoKCJzY3JpcHRzLmxhdW5jaF9jaGF0Ll9yZWFkX3VzZXJfZW52aXJvbm1lbnQiLCByZXR1cm5fdmFsdWU9InVzZXIta2V5IikKICAgIGRlZiB0ZXN0X2ZhbGxzX2JhY2tfdG9fdXNlcl9lbnZpcm9ubWVudChzZWxmLCBfcmVhZF91c2VyLCBfbG9hZF9lbnYpOgogICAgICAgIHdpdGggcGF0Y2guZGljdChvcy5lbnZpcm9uLCB7IkRFRVBTRUVLX0FQSV9LRVkiOiAiIn0pOgogICAgICAgICAgICBzZWxmLmFzc2VydFRydWUobG9hZF91c2VyX2tleSgpKQogICAgICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG9zLmVudmlyb25bIkRFRVBTRUVLX0FQSV9LRVkiXSwgInVzZXIta2V5IikKCiAgICBAcGF0Y2goInNjcmlwdHMubGF1bmNoX2NoYXQubG9hZF9lbnYiKQogICAgQHBhdGNoKCJzY3JpcHRzLmxhdW5jaF9jaGF0Ll9yZWFkX3VzZXJfZW52aXJvbm1lbnQiLCByZXR1cm5fdmFsdWU9IiIpCiAgICBkZWYgdGVzdF9yZXBvcnRzX21pc3Npbmdfa2V5KHNlbGYsIF9yZWFkX3VzZXIsIF9sb2FkX2Vudik6CiAgICAgICAgd2l0aCBwYXRjaC5kaWN0KG9zLmVudmlyb24sIHsiREVFUFNFRUtfQVBJX0tFWSI6ICIifSk6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UobG9hZF91c2VyX2tleSgpKQo=
+"""core.env 模块的单元测试。"""
+import os
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from core import env
+from scripts.launch_chat import load_user_key
+
+
+class TestLoadEnv(unittest.TestCase):
+    """测试 .env 文件的解析与注入。"""
+
+    def _write_env(self, content: str) -> str:
+        fd, path = tempfile.mkstemp(suffix=".env")
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(content)
+        return path
+
+    def test_load_sets_env_vars(self):
+        path = self._write_env("DEEPSEEK_API_KEY=abc123\nDEEPSEEK_MODEL=deepseek-chat\n")
+        env.load_env(path)
+        self.assertEqual(os.environ.get("DEEPSEEK_API_KEY"), "abc123")
+        self.assertEqual(os.environ.get("DEEPSEEK_MODEL"), "deepseek-chat")
+
+    def test_load_skips_comments_and_blank(self):
+        path = self._write_env(
+            "# 这是注释\n\nDEEPSEEK_BASE=https://api.deepseek.com\n"
+        )
+        env.load_env(path)
+        self.assertEqual(os.environ.get("DEEPSEEK_BASE"), "https://api.deepseek.com")
+        # 注释行不该产生任何环境变量
+        self.assertNotIn("#", os.environ.get("DEEPSEEK_BASE", ""))
+
+    def test_load_file_value_overrides_existing(self):
+        os.environ["DEEPSEEK_API_KEY"] = "from_environ"
+        path = self._write_env("DEEPSEEK_API_KEY=from_file\n")
+        env.load_env(path)
+        self.assertEqual(os.environ.get("DEEPSEEK_API_KEY"), "from_file")
+
+    def test_load_missing_file_does_nothing(self):
+        before = dict(os.environ)
+        env.load_env("nonexistent_12345.env")
+        self.assertEqual(dict(os.environ), before)
+
+    def test_load_inline_comment_stripped(self):
+        path = self._write_env("SMTP_PORT=465  # 端口\n")
+        env.load_env(path)
+        self.assertEqual(os.environ.get("SMTP_PORT"), "465")
+
+
+class TestLaunchChatEnvironment(unittest.TestCase):
+    @patch("scripts.launch_chat.load_env")
+    @patch("scripts.launch_chat._read_user_environment", return_value="user-key")
+    def test_falls_back_to_user_environment(self, _read_user, _load_env):
+        with patch.dict(os.environ, {"DEEPSEEK_API_KEY": ""}):
+            self.assertTrue(load_user_key())
+            self.assertEqual(os.environ["DEEPSEEK_API_KEY"], "user-key")
+
+    @patch("scripts.launch_chat.load_env")
+    @patch("scripts.launch_chat._read_user_environment", return_value="")
+    def test_reports_missing_key(self, _read_user, _load_env):
+        with patch.dict(os.environ, {"DEEPSEEK_API_KEY": ""}):
+            self.assertFalse(load_user_key())

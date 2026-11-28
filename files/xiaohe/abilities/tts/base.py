@@ -1,1 +1,1 @@
-IiIiVFRTIOaKveixoeaOpeWPo++8iFRUU1Byb3ZpZGVy77yJ44CCIiIiCg==
+"""TTS 抽象接口（TTSProvider）。"""

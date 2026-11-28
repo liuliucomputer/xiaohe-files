@@ -1,1 +1,1 @@
-IiIiQUVDIOWjsOWNoeiHquajgOWFpeWPo++8mumqjOivgeacuuWZqOS6uuWbnuWjsOS4jeS8muivr+WIpOS4uueUqOaIt+aJk+aWreOAgiIiIgo=
+"""AEC 声卡自检入口：验证机器人回声不会误判为用户打断。"""

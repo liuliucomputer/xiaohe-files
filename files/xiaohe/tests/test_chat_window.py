@@ -1,1 +1,310 @@
-IiIiYXBwLnVpLmNoYXRfd2luZG93IOeahOWNleWFg+a1i+ivle+8iOe7hOS7tue7k+aehOS4juWwuuWvuOinhOWIme+8ieOAgiIiIgppbXBvcnQgb3MKaW1wb3J0IHRocmVhZGluZwppbXBvcnQgdGltZQppbXBvcnQgdW5pdHRlc3QKZnJvbSB1bml0dGVzdC5tb2NrIGltcG9ydCBwYXRjaAoKb3MuZW52aXJvbi5zZXRkZWZhdWx0KCJRVF9RUEFfUExBVEZPUk0iLCAib2Zmc2NyZWVuIikKCmZyb20gUHlTaWRlNi5RdENvcmUgaW1wb3J0IFF0ICAjIG5vcWE6IEU0MDIKZnJvbSBQeVNpZGU2LlF0V2lkZ2V0cyBpbXBvcnQgUUFwcGxpY2F0aW9uLCBRTGlzdFdpZGdldCAgIyBub3FhOiBFNDAyCgpmcm9tIGFwcC51aS5jaGF0X3dpbmRvdyBpbXBvcnQgKCAgIyBub3FhOiBFNDAyCiAgICBISVNUT1JZX1ZJRVdQT1JUX1JJR0hUX01BUkdJTiwKICAgIFVTRVJfQlVCQkxFX01JTl9IRUlHSFQsCiAgICBVU0VSX0JVQkJMRV9NQVJHSU5fQk9UVE9NLAogICAgVVNFUl9CVUJCTEVfTUFSR0lOX1RPUCwKICAgIFdJTkRPV19NSU5fSEVJR0hULAogICAgV0lORE9XX01JTl9XSURUSCwKICAgIFdJTkRPV19IRUlHSFQsCiAgICBXSU5ET1dfV0lEVEgsCiAgICBDaGF0V2luZG93LAogICAgX0J1YmJsZVdpZGdldCwKKQoKX2FwcCA9IE5vbmUKCgpkZWYgX2dldF9hcHAoKToKICAgIGdsb2JhbCBfYXBwCiAgICBpZiBfYXBwIGlzIE5vbmU6CiAgICAgICAgX2FwcCA9IFFBcHBsaWNhdGlvbi5pbnN0YW5jZSgpIG9yIFFBcHBsaWNhdGlvbihbXSkKICAgIHJldHVybiBfYXBwCgoKY2xhc3MgVGVzdEJ1YmJsZVdpZGdldCh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF91c2VyX2J1YmJsZV9vYmplY3RfbmFtZShzZWxmKToKICAgICAgICBfZ2V0X2FwcCgpCiAgICAgICAgYiA9IF9CdWJibGVXaWRnZXQoImhpIiwga2luZD0idXNlciIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChiLmxhYmVsLm9iamVjdE5hbWUoKSwgInVzZXJCdWJibGUiKQoKICAgIGRlZiB0ZXN0X3VzZXJfYnViYmxlX3RleHRfaXNfdmVydGljYWxseV9jZW50ZXJlZChzZWxmKToKICAgICAgICBfZ2V0X2FwcCgpCiAgICAgICAgYiA9IF9CdWJibGVXaWRnZXQoImhpIiwga2luZD0idXNlciIpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKGIubGFiZWwuYWxpZ25tZW50KCkgJiBRdC5BbGlnblZDZW50ZXIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChiLmxhYmVsLm1pbmltdW1IZWlnaHQoKSwgVVNFUl9CVUJCTEVfTUlOX0hFSUdIVCkKICAgICAgICBzZWxmLmFzc2VydEluKCJsaW5lLWhlaWdodDoxMDAlIiwgYi5sYWJlbC50ZXh0KCkpCiAgICAgICAgbWFyZ2lucyA9IGIubGF5b3V0KCkuY29udGVudHNNYXJnaW5zKCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG1hcmdpbnMudG9wKCksIFVTRVJfQlVCQkxFX01BUkdJTl9UT1ApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChtYXJnaW5zLmJvdHRvbSgpLCBVU0VSX0JVQkJMRV9NQVJHSU5fQk9UVE9NKQoKICAgIGRlZiB0ZXN0X2Fzc2lzdGFudF9idWJibGVfb2JqZWN0X25hbWUoc2VsZik6CiAgICAgICAgX2dldF9hcHAoKQogICAgICAgIGIgPSBfQnViYmxlV2lkZ2V0KCJoaSIsIGtpbmQ9ImFzc2lzdGFudCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChiLmxhYmVsLm9iamVjdE5hbWUoKSwgImFzc2lzdGFudEJ1YmJsZSIpCgogICAgZGVmIHRlc3RfdG9vbF9zdGF0dXNfb2JqZWN0X25hbWUoc2VsZik6CiAgICAgICAgX2dldF9hcHAoKQogICAgICAgIGIgPSBfQnViYmxlV2lkZ2V0KCLmgJ3ogIPkuK0iLCBraW5kPSJ0b29sIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGIubGFiZWwub2JqZWN0TmFtZSgpLCAidG9vbFN0YXR1cyIpCiAgICAgICAgIyDnirbmgIHlsI/lrZfmnIDlsI/pq5ggMTZweAogICAgICAgIHNlbGYuYXNzZXJ0R3JlYXRlckVxdWFsKGIubGFiZWwubWluaW11bUhlaWdodCgpLCAxNikKCgpjbGFzcyBUZXN0Q2hhdFdpbmRvdyh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF93aW5kb3dfc2l6ZV9hbmRfdGl0bGUoc2VsZik6CiAgICAgICAgX2dldF9hcHAoKQogICAgICAgIHcgPSBDaGF0V2luZG93KCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHcud2lkdGgoKSwgV0lORE9XX1dJRFRIKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwody5oZWlnaHQoKSwgV0lORE9XX0hFSUdIVCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHcud2luZG93VGl0bGUoKSwgIuWlveivvuS8mOmAiS3lsI/kvZUiKQoKICAgIGRlZiB0ZXN0X2NvbXBvbmVudF90cmVlKHNlbGYpOgogICAgICAgIF9nZXRfYXBwKCkKICAgICAgICB3ID0gQ2hhdFdpbmRvdygpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3Lm9iamVjdE5hbWUoKSwgImNoYXRXaW5kb3ciKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwody5oaXN0b3J5Lm9iamVjdE5hbWUoKSwgImhpc3RvcnkiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwody5zdGF0dXNMYWJlbC5vYmplY3ROYW1lKCksICJzdGF0dXNMYWJlbCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3LmlucHV0QXJlYS5vYmplY3ROYW1lKCksICJjaGF0SW5wdXRBcmVhIikKCiAgICBkZWYgdGVzdF9oaXN0b3J5X25vX2hvcml6b250YWxfc2Nyb2xsYmFyKHNlbGYpOgogICAgICAgIF9nZXRfYXBwKCkKICAgICAgICB3ID0gQ2hhdFdpbmRvdygpCiAgICAgICAgZnJvbSBQeVNpZGU2LlF0Q29yZSBpbXBvcnQgUXQKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKAogICAgICAgICAgICB3Lmhpc3RvcnkuaG9yaXpvbnRhbFNjcm9sbEJhclBvbGljeSgpLCBRdC5TY3JvbGxCYXJBbHdheXNPZmYKICAgICAgICApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgKICAgICAgICAgICAgdy5oaXN0b3J5LnZlcnRpY2FsU2Nyb2xsTW9kZSgpLCBRTGlzdFdpZGdldC5TY3JvbGxQZXJQaXhlbAogICAgICAgICkKCiAgICBkZWYgdGVzdF9zZW5kX2J1dHRvbl90b2dnbGVzX3RvX2ludGVycnVwdChzZWxmKToKICAgICAgICBfZ2V0X2FwcCgpCiAgICAgICAgdyA9IENoYXRXaW5kb3coKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwody5pbnB1dEFyZWEuc2VuZEJ0bi50ZXh0KCksICLlj5HpgIEiKQogICAgICAgIHcuX3NldF9idXN5KFRydWUpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3LmlucHV0QXJlYS5zZW5kQnRuLnRleHQoKSwgIuaJk+aWrSIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3LnN0YXR1c0xhYmVsLnRleHQoKSwgIuWwj+S9leato+WcqOi+k+WFpeKApiIpCiAgICAgICAgdy5fc2V0X2J1c3koRmFsc2UpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3LmlucHV0QXJlYS5zZW5kQnRuLnRleHQoKSwgIuWPkemAgSIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3LnN0YXR1c0xhYmVsLnRleHQoKSwgIiIpCgogICAgZGVmIHRlc3RfaW5wdXRfZm9jdXNfcmV0dXJuc19hZnRlcl93b3JrZXJfZmluaXNoZXMoc2VsZik6CiAgICAgICAgY2xhc3MgSW1tZWRpYXRlU2VydmljZToKICAgICAgICAgICAgZGVmIHN0cmVhbShzZWxmLCB0ZXh0LCBpc19jYW5jZWxsZWQ9Tm9uZSwgb25fYWN0aXZpdHk9Tm9uZSk6CiAgICAgICAgICAgICAgICBpZiBvbl9hY3Rpdml0eToKICAgICAgICAgICAgICAgICAgICBvbl9hY3Rpdml0eSgi5q2j5Zyo55Sf5oiQ5Zue5aSN44CCIikKICAgICAgICAgICAgICAgIHlpZWxkICLlrozmiJAiCgogICAgICAgIF9nZXRfYXBwKCkKICAgICAgICB3ID0gQ2hhdFdpbmRvdyhzZXJ2aWNlPUltbWVkaWF0ZVNlcnZpY2UoKSkKICAgICAgICB3LnNob3coKQogICAgICAgIHcuYWN0aXZhdGVXaW5kb3coKQogICAgICAgIHcuaW5wdXRBcmVhLmlucHV0LnNldEZvY3VzKCkKICAgICAgICBfZ2V0X2FwcCgpLnByb2Nlc3NFdmVudHMoKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZSh3LmlucHV0QXJlYS5pbnB1dC5oYXNGb2N1cygpKQoKICAgICAgICB3Ll9vbl9zdWJtaXQoIua1i+ivleeEpueCuSIpCiAgICAgICAgZGVhZGxpbmUgPSB0aW1lLm1vbm90b25pYygpICsgMgogICAgICAgIHdoaWxlIHcuX3dvcmtlciBpcyBub3QgTm9uZSBhbmQgdGltZS5tb25vdG9uaWMoKSA8IGRlYWRsaW5lOgogICAgICAgICAgICBfZ2V0X2FwcCgpLnByb2Nlc3NFdmVudHMoKQogICAgICAgICAgICB0aW1lLnNsZWVwKDAuMDEpCiAgICAgICAgX2dldF9hcHAoKS5wcm9jZXNzRXZlbnRzKCkKCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHcuaW5wdXRBcmVhLmlucHV0Lmhhc0ZvY3VzKCkpCiAgICAgICAgdy5jbG9zZSgpCgogICAgZGVmIHRlc3RfYWN0aXZpdHlfYnViYmxlX3VwZGF0ZXNfd2hpbGVfdGFza19ydW5zKHNlbGYpOgogICAgICAgIGNsYXNzIEFjdGl2aXR5U2VydmljZToKICAgICAgICAgICAgZGVmIF9faW5pdF9fKHNlbGYpOgogICAgICAgICAgICAgICAgc2VsZi5lbnRlcmVkID0gdGhyZWFkaW5nLkV2ZW50KCkKICAgICAgICAgICAgICAgIHNlbGYucmVsZWFzZSA9IHRocmVhZGluZy5FdmVudCgpCgogICAgICAgICAgICBkZWYgc3RyZWFtKHNlbGYsIHRleHQsIGlzX2NhbmNlbGxlZD1Ob25lLCBvbl9hY3Rpdml0eT1Ob25lKToKICAgICAgICAgICAgICAgIGlmIG9uX2FjdGl2aXR5OgogICAgICAgICAgICAgICAgICAgIG9uX2FjdGl2aXR5KCLmraPlnKjor7vlj5bmlofku7bvvJpSRUFETUUubWTjgIIiKQogICAgICAgICAgICAgICAgc2VsZi5lbnRlcmVkLnNldCgpCiAgICAgICAgICAgICAgICB3aGlsZSBub3Qgc2VsZi5yZWxlYXNlLmlzX3NldCgpOgogICAgICAgICAgICAgICAgICAgIHRpbWUuc2xlZXAoMC4wMSkKICAgICAgICAgICAgICAgIHlpZWxkICLlrozmiJAiCgogICAgICAgIF9nZXRfYXBwKCkKICAgICAgICBzZXJ2aWNlID0gQWN0aXZpdHlTZXJ2aWNlKCkKICAgICAgICBzZWxmLmFkZENsZWFudXAoc2VydmljZS5yZWxlYXNlLnNldCkKICAgICAgICB3ID0gQ2hhdFdpbmRvdyhzZXJ2aWNlPXNlcnZpY2UpCiAgICAgICAgdy5zaG93KCkKICAgICAgICB3Ll9vbl9zdWJtaXQoIuWIhuaekOaWh+S7tiIpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHNlcnZpY2UuZW50ZXJlZC53YWl0KDIpKQogICAgICAgIF9nZXRfYXBwKCkucHJvY2Vzc0V2ZW50cygpCgogICAgICAgIHdpZGdldCA9IHcuX2FjdGl2aXR5X2l0ZW0uZGF0YShRdC5Vc2VyUm9sZSlbIndpZGdldCJdCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3aWRnZXQubGFiZWwudGV4dCgpLCAi5q2j5Zyo6K+75Y+W5paH5Lu277yaUkVBRE1FLm1k44CCIikKCiAgICAgICAgc2VydmljZS5yZWxlYXNlLnNldCgpCiAgICAgICAgZGVhZGxpbmUgPSB0aW1lLm1vbm90b25pYygpICsgMgogICAgICAgIHdoaWxlIHcuX3dvcmtlciBpcyBub3QgTm9uZSBhbmQgdGltZS5tb25vdG9uaWMoKSA8IGRlYWRsaW5lOgogICAgICAgICAgICBfZ2V0X2FwcCgpLnByb2Nlc3NFdmVudHMoKQogICAgICAgICAgICB0aW1lLnNsZWVwKDAuMDEpCiAgICAgICAgX2dldF9hcHAoKS5wcm9jZXNzRXZlbnRzKCkKICAgICAgICBzZWxmLmFzc2VydElzTm9uZSh3Ll9hY3Rpdml0eV9pdGVtKQogICAgICAgIHcuY2xvc2UoKQoKICAgIGRlZiB0ZXN0X3dpbmRvd19pc19yZXNpemFibGUoc2VsZik6CiAgICAgICAgX2dldF9hcHAoKQogICAgICAgIHcgPSBDaGF0V2luZG93KCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHcubWluaW11bVdpZHRoKCksIFdJTkRPV19NSU5fV0lEVEgpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3Lm1pbmltdW1IZWlnaHQoKSwgV0lORE9XX01JTl9IRUlHSFQpCiAgICAgICAgdy5yZXNpemUoV0lORE9XX1dJRFRIICsgMTgwLCBXSU5ET1dfSEVJR0hUICsgMTIwKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwody53aWR0aCgpLCBXSU5ET1dfV0lEVEggKyAxODApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3LmhlaWdodCgpLCBXSU5ET1dfSEVJR0hUICsgMTIwKQoKICAgIGRlZiB0ZXN0X2Fzc2lzdGFudF9sYWJlbF9leHBhbmRzX3RvX2Z1bGxfd2lkdGgoc2VsZik6CiAgICAgICAgIiIi5Yqp5omL5rCU5rOh5paH5a2X5bqU5aGr5ruh5b2T5YmN5Y+v55So5a695bqm44CCIiIiCiAgICAgICAgX2dldF9hcHAoKQogICAgICAgIGIgPSBfQnViYmxlV2lkZ2V0KCLplb8iICogMjAwLCBraW5kPSJhc3Npc3RhbnQiKQogICAgICAgIGIuc2V0Rml4ZWRXaWR0aCg5MDApCiAgICAgICAgZnJvbSBQeVNpZGU2LlF0V2lkZ2V0cyBpbXBvcnQgUVNpemVQb2xpY3kKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKAogICAgICAgICAgICBiLmxhYmVsLnNpemVQb2xpY3koKS5ob3Jpem9udGFsUG9saWN5KCksCiAgICAgICAgICAgIFFTaXplUG9saWN5LlBvbGljeS5FeHBhbmRpbmcsCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X2Fzc2lzdGFudF9idWJibGVfZmlsbHNfdmlld3BvcnQoc2VsZik6CiAgICAgICAgIiIi5Yqp5omL5rCU5rOh5Y+q5L+d55WZ6KeG5Y+j5Y+z5L6nIDRweCDlronlhajovrnot53jgIIiIiIKICAgICAgICBfZ2V0X2FwcCgpCiAgICAgICAgdyA9IENoYXRXaW5kb3coKQogICAgICAgIHcuc2hvdygpCiAgICAgICAgX2dldF9hcHAoKS5wcm9jZXNzRXZlbnRzKCkKICAgICAgICBpdGVtID0gdy5fYWRkX2J1YmJsZSgi5rWL6K+VIiwga2luZD0iYXNzaXN0YW50IikKICAgICAgICBleHBlY3RlZCA9IHcuaGlzdG9yeS52aWV3cG9ydCgpLndpZHRoKCkgLSBISVNUT1JZX1ZJRVdQT1JUX1JJR0hUX01BUkdJTgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoaXRlbS5zaXplSGludCgpLndpZHRoKCksIGV4cGVjdGVkKQogICAgICAgIHcuY2xvc2UoKQoKICAgIGRlZiB0ZXN0X2Fzc2lzdGFudF9idWJibGVfcmVmbG93c19hZnRlcl9yZXNpemUoc2VsZik6CiAgICAgICAgX2dldF9hcHAoKQogICAgICAgIHcgPSBDaGF0V2luZG93KCkKICAgICAgICB3LnNob3coKQogICAgICAgIF9nZXRfYXBwKCkucHJvY2Vzc0V2ZW50cygpCiAgICAgICAgaXRlbSA9IHcuX2FkZF9idWJibGUoIumVvyIgKiAzMDAsIGtpbmQ9ImFzc2lzdGFudCIpCiAgICAgICAgaW5pdGlhbF93aWR0aCA9IGl0ZW0uc2l6ZUhpbnQoKS53aWR0aCgpCgogICAgICAgIHcucmVzaXplKFdJTkRPV19XSURUSCArIDE2MCwgV0lORE9XX0hFSUdIVCkKICAgICAgICBfZ2V0X2FwcCgpLnByb2Nlc3NFdmVudHMoKQogICAgICAgIF9nZXRfYXBwKCkucHJvY2Vzc0V2ZW50cygpCiAgICAgICAgZXhwZWN0ZWQgPSB3Lmhpc3Rvcnkudmlld3BvcnQoKS53aWR0aCgpIC0gSElTVE9SWV9WSUVXUE9SVF9SSUdIVF9NQVJHSU4KICAgICAgICBzZWxmLmFzc2VydEdyZWF0ZXIoZXhwZWN0ZWQsIGluaXRpYWxfd2lkdGgpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChpdGVtLnNpemVIaW50KCkud2lkdGgoKSwgZXhwZWN0ZWQpCiAgICAgICAgdy5jbG9zZSgpCgogICAgZGVmIHRlc3RfYXNzaXN0YW50X2J1YmJsZV9yZWZsb3dzX3doZW5fc2Nyb2xsYmFyX2FwcGVhcnMoc2VsZik6CiAgICAgICAgX2dldF9hcHAoKQogICAgICAgIHcgPSBDaGF0V2luZG93KCkKICAgICAgICB3LnNob3coKQogICAgICAgIF9nZXRfYXBwKCkucHJvY2Vzc0V2ZW50cygpCiAgICAgICAgaXRlbSA9IHcuX2FkZF9idWJibGUoIuefreWGheWuuSIsIGtpbmQ9ImFzc2lzdGFudCIpCgogICAgICAgIHcuX2FkZF9idWJibGUoIumVv+WGheWuuVxuIiAqIDIwMCwga2luZD0iYXNzaXN0YW50IikKICAgICAgICBfZ2V0X2FwcCgpLnByb2Nlc3NFdmVudHMoKQogICAgICAgIF9nZXRfYXBwKCkucHJvY2Vzc0V2ZW50cygpCgogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZSh3Lmhpc3RvcnkudmVydGljYWxTY3JvbGxCYXIoKS5pc1Zpc2libGUoKSkKICAgICAgICBleHBlY3RlZCA9IHcuaGlzdG9yeS52aWV3cG9ydCgpLndpZHRoKCkgLSBISVNUT1JZX1ZJRVdQT1JUX1JJR0hUX01BUkdJTgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoaXRlbS5zaXplSGludCgpLndpZHRoKCksIGV4cGVjdGVkKQogICAgICAgIHcuY2xvc2UoKQoKICAgIGRlZiB0ZXN0X25hdGl2ZV90aXRsZWJhcl91c2VzX2NvbnRlbnRfdGhlbWUoc2VsZik6CiAgICAgICAgd2l0aCBwYXRjaCgiYXBwLnVpLmNoYXRfd2luZG93LnRoZW1lLmFwcGx5X25hdGl2ZV90aXRsZWJhciIpIGFzIGFwcGx5OgogICAgICAgICAgICBfZ2V0X2FwcCgpCiAgICAgICAgICAgIHcgPSBDaGF0V2luZG93KGRhcms9RmFsc2UpCiAgICAgICAgICAgIHcuc2hvdygpCiAgICAgICAgICAgIF9nZXRfYXBwKCkucHJvY2Vzc0V2ZW50cygpCiAgICAgICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZSgKICAgICAgICAgICAgICAgIGFueShjYWxsLmFyZ3NbMV0gaXMgRmFsc2UgZm9yIGNhbGwgaW4gYXBwbHkuY2FsbF9hcmdzX2xpc3QpCiAgICAgICAgICAgICkKICAgICAgICAgICAgdy5jbG9zZSgpCgogICAgZGVmIHRlc3RfaW50ZXJydXB0X2tlZXBzX3dpbmRvd19idXN5X3VudGlsX3dvcmtlcl9leGl0cyhzZWxmKToKICAgICAgICBjbGFzcyBCbG9ja2luZ1NlcnZpY2U6CiAgICAgICAgICAgIGRlZiBfX2luaXRfXyhzZWxmKToKICAgICAgICAgICAgICAgIHNlbGYuZW50ZXJlZCA9IHRocmVhZGluZy5FdmVudCgpCiAgICAgICAgICAgICAgICBzZWxmLnJlbGVhc2UgPSB0aHJlYWRpbmcuRXZlbnQoKQoKICAgICAgICAgICAgZGVmIHN0cmVhbShzZWxmLCB0ZXh0LCBpc19jYW5jZWxsZWQ9Tm9uZSwgb25fYWN0aXZpdHk9Tm9uZSk6CiAgICAgICAgICAgICAgICBzZWxmLmVudGVyZWQuc2V0KCkKICAgICAgICAgICAgICAgIHdoaWxlIG5vdCBzZWxmLnJlbGVhc2UuaXNfc2V0KCk6CiAgICAgICAgICAgICAgICAgICAgdGltZS5zbGVlcCgwLjAxKQogICAgICAgICAgICAgICAgaWYgaXNfY2FuY2VsbGVkIGFuZCBpc19jYW5jZWxsZWQoKToKICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgIHlpZWxkICLlrozmiJAiCgogICAgICAgIF9nZXRfYXBwKCkKICAgICAgICBzZXJ2aWNlID0gQmxvY2tpbmdTZXJ2aWNlKCkKICAgICAgICBzZWxmLmFkZENsZWFudXAoc2VydmljZS5yZWxlYXNlLnNldCkKICAgICAgICB3ID0gQ2hhdFdpbmRvdyhzZXJ2aWNlPXNlcnZpY2UpCiAgICAgICAgdy5fb25fc3VibWl0KCLmtYvor5XmiZPmlq0iKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShzZXJ2aWNlLmVudGVyZWQud2FpdCgyKSkKCiAgICAgICAgdy5fb25faW50ZXJydXB0KCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHcuaW5wdXRBcmVhLnNlbmRCdG4udGV4dCgpLCAi5YGc5q2i5Lit4oCmIikKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHcuaW5wdXRBcmVhLmlucHV0LmlzRW5hYmxlZCgpKQoKICAgICAgICBzZXJ2aWNlLnJlbGVhc2Uuc2V0KCkKICAgICAgICBkZWFkbGluZSA9IHRpbWUubW9ub3RvbmljKCkgKyAyCiAgICAgICAgd2hpbGUgdy5fd29ya2VyIGlzIG5vdCBOb25lIGFuZCB0aW1lLm1vbm90b25pYygpIDwgZGVhZGxpbmU6CiAgICAgICAgICAgIF9nZXRfYXBwKCkucHJvY2Vzc0V2ZW50cygpCiAgICAgICAgICAgIHRpbWUuc2xlZXAoMC4wMSkKICAgICAgICBfZ2V0X2FwcCgpLnByb2Nlc3NFdmVudHMoKQoKICAgICAgICBzZWxmLmFzc2VydElzTm9uZSh3Ll93b3JrZXIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh3LmlucHV0QXJlYS5zZW5kQnRuLnRleHQoKSwgIuWPkemAgSIpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHcuaW5wdXRBcmVhLmlucHV0LmlzRW5hYmxlZCgpKQoKICAgIGRlZiB0ZXN0X2Nsb3NlX3dhaXRzX2Zvcl9ydW5uaW5nX3dvcmtlcihzZWxmKToKICAgICAgICBjbGFzcyBCbG9ja2luZ1NlcnZpY2U6CiAgICAgICAgICAgIGRlZiBfX2luaXRfXyhzZWxmKToKICAgICAgICAgICAgICAgIHNlbGYuZW50ZXJlZCA9IHRocmVhZGluZy5FdmVudCgpCiAgICAgICAgICAgICAgICBzZWxmLnJlbGVhc2UgPSB0aHJlYWRpbmcuRXZlbnQoKQoKICAgICAgICAgICAgZGVmIHN0cmVhbShzZWxmLCB0ZXh0LCBpc19jYW5jZWxsZWQ9Tm9uZSwgb25fYWN0aXZpdHk9Tm9uZSk6CiAgICAgICAgICAgICAgICBzZWxmLmVudGVyZWQuc2V0KCkKICAgICAgICAgICAgICAgIHdoaWxlIG5vdCBzZWxmLnJlbGVhc2UuaXNfc2V0KCk6CiAgICAgICAgICAgICAgICAgICAgdGltZS5zbGVlcCgwLjAxKQogICAgICAgICAgICAgICAgaWYgaXNfY2FuY2VsbGVkIGFuZCBpc19jYW5jZWxsZWQoKToKICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgIHlpZWxkICLlrozmiJAiCgogICAgICAgIF9nZXRfYXBwKCkKICAgICAgICBzZXJ2aWNlID0gQmxvY2tpbmdTZXJ2aWNlKCkKICAgICAgICBzZWxmLmFkZENsZWFudXAoc2VydmljZS5yZWxlYXNlLnNldCkKICAgICAgICB3ID0gQ2hhdFdpbmRvdyhzZXJ2aWNlPXNlcnZpY2UpCiAgICAgICAgdy5zaG93KCkKICAgICAgICB3Ll9vbl9zdWJtaXQoIua1i+ivleWFs+mXrSIpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHNlcnZpY2UuZW50ZXJlZC53YWl0KDIpKQogICAgICAgIHdvcmtlciA9IHcuX3dvcmtlcgoKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHcuY2xvc2UoKSkKICAgICAgICBzZWxmLmFzc2VydFRydWUody5pc1Zpc2libGUoKSkKICAgICAgICBzZWxmLmFzc2VydFRydWUod29ya2VyLmlzSW50ZXJydXB0aW9uUmVxdWVzdGVkKCkpCgogICAgICAgIHNlcnZpY2UucmVsZWFzZS5zZXQoKQogICAgICAgIGRlYWRsaW5lID0gdGltZS5tb25vdG9uaWMoKSArIDIKICAgICAgICB3aGlsZSB3LmlzVmlzaWJsZSgpIGFuZCB0aW1lLm1vbm90b25pYygpIDwgZGVhZGxpbmU6CiAgICAgICAgICAgIF9nZXRfYXBwKCkucHJvY2Vzc0V2ZW50cygpCiAgICAgICAgICAgIHRpbWUuc2xlZXAoMC4wMSkKICAgICAgICBfZ2V0X2FwcCgpLnByb2Nlc3NFdmVudHMoKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2Uody5pc1Zpc2libGUoKSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdW5pdHRlc3QubWFpbigpCg==
+"""app.ui.chat_window 的单元测试（组件结构与尺寸规则）。"""
+import os
+import threading
+import time
+import unittest
+from unittest.mock import patch
+
+os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+
+from PySide6.QtCore import Qt  # noqa: E402
+from PySide6.QtWidgets import QApplication, QListWidget  # noqa: E402
+
+from app.ui.chat_window import (  # noqa: E402
+    HISTORY_VIEWPORT_RIGHT_MARGIN,
+    USER_BUBBLE_MIN_HEIGHT,
+    USER_BUBBLE_MARGIN_BOTTOM,
+    USER_BUBBLE_MARGIN_TOP,
+    WINDOW_MIN_HEIGHT,
+    WINDOW_MIN_WIDTH,
+    WINDOW_HEIGHT,
+    WINDOW_WIDTH,
+    ChatWindow,
+    _BubbleWidget,
+)
+
+_app = None
+
+
+def _get_app():
+    global _app
+    if _app is None:
+        _app = QApplication.instance() or QApplication([])
+    return _app
+
+
+class TestBubbleWidget(unittest.TestCase):
+    def test_user_bubble_object_name(self):
+        _get_app()
+        b = _BubbleWidget("hi", kind="user")
+        self.assertEqual(b.label.objectName(), "userBubble")
+
+    def test_user_bubble_text_is_vertically_centered(self):
+        _get_app()
+        b = _BubbleWidget("hi", kind="user")
+        self.assertTrue(b.label.alignment() & Qt.AlignVCenter)
+        self.assertEqual(b.label.minimumHeight(), USER_BUBBLE_MIN_HEIGHT)
+        self.assertIn("line-height:100%", b.label.text())
+        margins = b.layout().contentsMargins()
+        self.assertEqual(margins.top(), USER_BUBBLE_MARGIN_TOP)
+        self.assertEqual(margins.bottom(), USER_BUBBLE_MARGIN_BOTTOM)
+
+    def test_assistant_bubble_object_name(self):
+        _get_app()
+        b = _BubbleWidget("hi", kind="assistant")
+        self.assertEqual(b.label.objectName(), "assistantBubble")
+
+    def test_tool_status_object_name(self):
+        _get_app()
+        b = _BubbleWidget("思考中", kind="tool")
+        self.assertEqual(b.label.objectName(), "toolStatus")
+        # 状态小字最小高 16px
+        self.assertGreaterEqual(b.label.minimumHeight(), 16)
+
+
+class TestChatWindow(unittest.TestCase):
+    def test_window_size_and_title(self):
+        _get_app()
+        w = ChatWindow()
+        self.assertEqual(w.width(), WINDOW_WIDTH)
+        self.assertEqual(w.height(), WINDOW_HEIGHT)
+        self.assertEqual(w.windowTitle(), "好课优选-小何")
+
+    def test_component_tree(self):
+        _get_app()
+        w = ChatWindow()
+        self.assertEqual(w.objectName(), "chatWindow")
+        self.assertEqual(w.history.objectName(), "history")
+        self.assertEqual(w.statusLabel.objectName(), "statusLabel")
+        self.assertEqual(w.inputArea.objectName(), "chatInputArea")
+
+    def test_history_no_horizontal_scrollbar(self):
+        _get_app()
+        w = ChatWindow()
+        from PySide6.QtCore import Qt
+        self.assertEqual(
+            w.history.horizontalScrollBarPolicy(), Qt.ScrollBarAlwaysOff
+        )
+        self.assertEqual(
+            w.history.verticalScrollMode(), QListWidget.ScrollPerPixel
+        )
+
+    def test_send_button_toggles_to_interrupt(self):
+        _get_app()
+        w = ChatWindow()
+        self.assertEqual(w.inputArea.sendBtn.text(), "发送")
+        w._set_busy(True)
+        self.assertEqual(w.inputArea.sendBtn.text(), "打断")
+        self.assertEqual(w.statusLabel.text(), "小何正在输入…")
+        w._set_busy(False)
+        self.assertEqual(w.inputArea.sendBtn.text(), "发送")
+        self.assertEqual(w.statusLabel.text(), "")
+
+    def test_input_focus_returns_after_worker_finishes(self):
+        class ImmediateService:
+            def stream(self, text, is_cancelled=None, on_activity=None):
+                if on_activity:
+                    on_activity("正在生成回复。")
+                yield "完成"
+
+        _get_app()
+        w = ChatWindow(service=ImmediateService())
+        w.show()
+        w.activateWindow()
+        w.inputArea.input.setFocus()
+        _get_app().processEvents()
+        self.assertTrue(w.inputArea.input.hasFocus())
+
+        w._on_submit("测试焦点")
+        deadline = time.monotonic() + 2
+        while w._worker is not None and time.monotonic() < deadline:
+            _get_app().processEvents()
+            time.sleep(0.01)
+        _get_app().processEvents()
+
+        self.assertTrue(w.inputArea.input.hasFocus())
+        w.close()
+
+    def test_activity_bubble_updates_while_task_runs(self):
+        class ActivityService:
+            def __init__(self):
+                self.entered = threading.Event()
+                self.release = threading.Event()
+
+            def stream(self, text, is_cancelled=None, on_activity=None):
+                if on_activity:
+                    on_activity("正在读取文件：README.md。")
+                self.entered.set()
+                while not self.release.is_set():
+                    time.sleep(0.01)
+                yield "完成"
+
+        _get_app()
+        service = ActivityService()
+        self.addCleanup(service.release.set)
+        w = ChatWindow(service=service)
+        w.show()
+        w._on_submit("分析文件")
+        self.assertTrue(service.entered.wait(2))
+        _get_app().processEvents()
+
+        widget = w._activity_item.data(Qt.UserRole)["widget"]
+        self.assertEqual(widget.label.text(), "正在读取文件：README.md。")
+
+        service.release.set()
+        deadline = time.monotonic() + 2
+        while w._worker is not None and time.monotonic() < deadline:
+            _get_app().processEvents()
+            time.sleep(0.01)
+        _get_app().processEvents()
+        self.assertIsNone(w._activity_item)
+        w.close()
+
+    def test_window_is_resizable(self):
+        _get_app()
+        w = ChatWindow()
+        self.assertEqual(w.minimumWidth(), WINDOW_MIN_WIDTH)
+        self.assertEqual(w.minimumHeight(), WINDOW_MIN_HEIGHT)
+        w.resize(WINDOW_WIDTH + 180, WINDOW_HEIGHT + 120)
+        self.assertEqual(w.width(), WINDOW_WIDTH + 180)
+        self.assertEqual(w.height(), WINDOW_HEIGHT + 120)
+
+    def test_assistant_label_expands_to_full_width(self):
+        """助手气泡文字应填满当前可用宽度。"""
+        _get_app()
+        b = _BubbleWidget("长" * 200, kind="assistant")
+        b.setFixedWidth(900)
+        from PySide6.QtWidgets import QSizePolicy
+        self.assertEqual(
+            b.label.sizePolicy().horizontalPolicy(),
+            QSizePolicy.Policy.Expanding,
+        )
+
+    def test_assistant_bubble_fills_viewport(self):
+        """助手气泡只保留视口右侧 4px 安全边距。"""
+        _get_app()
+        w = ChatWindow()
+        w.show()
+        _get_app().processEvents()
+        item = w._add_bubble("测试", kind="assistant")
+        expected = w.history.viewport().width() - HISTORY_VIEWPORT_RIGHT_MARGIN
+        self.assertEqual(item.sizeHint().width(), expected)
+        w.close()
+
+    def test_assistant_bubble_reflows_after_resize(self):
+        _get_app()
+        w = ChatWindow()
+        w.show()
+        _get_app().processEvents()
+        item = w._add_bubble("长" * 300, kind="assistant")
+        initial_width = item.sizeHint().width()
+
+        w.resize(WINDOW_WIDTH + 160, WINDOW_HEIGHT)
+        _get_app().processEvents()
+        _get_app().processEvents()
+        expected = w.history.viewport().width() - HISTORY_VIEWPORT_RIGHT_MARGIN
+        self.assertGreater(expected, initial_width)
+        self.assertEqual(item.sizeHint().width(), expected)
+        w.close()
+
+    def test_assistant_bubble_reflows_when_scrollbar_appears(self):
+        _get_app()
+        w = ChatWindow()
+        w.show()
+        _get_app().processEvents()
+        item = w._add_bubble("短内容", kind="assistant")
+
+        w._add_bubble("长内容\n" * 200, kind="assistant")
+        _get_app().processEvents()
+        _get_app().processEvents()
+
+        self.assertTrue(w.history.verticalScrollBar().isVisible())
+        expected = w.history.viewport().width() - HISTORY_VIEWPORT_RIGHT_MARGIN
+        self.assertEqual(item.sizeHint().width(), expected)
+        w.close()
+
+    def test_native_titlebar_uses_content_theme(self):
+        with patch("app.ui.chat_window.theme.apply_native_titlebar") as apply:
+            _get_app()
+            w = ChatWindow(dark=False)
+            w.show()
+            _get_app().processEvents()
+            self.assertTrue(
+                any(call.args[1] is False for call in apply.call_args_list)
+            )
+            w.close()
+
+    def test_interrupt_keeps_window_busy_until_worker_exits(self):
+        class BlockingService:
+            def __init__(self):
+                self.entered = threading.Event()
+                self.release = threading.Event()
+
+            def stream(self, text, is_cancelled=None, on_activity=None):
+                self.entered.set()
+                while not self.release.is_set():
+                    time.sleep(0.01)
+                if is_cancelled and is_cancelled():
+                    return
+                yield "完成"
+
+        _get_app()
+        service = BlockingService()
+        self.addCleanup(service.release.set)
+        w = ChatWindow(service=service)
+        w._on_submit("测试打断")
+        self.assertTrue(service.entered.wait(2))
+
+        w._on_interrupt()
+        self.assertEqual(w.inputArea.sendBtn.text(), "停止中…")
+        self.assertFalse(w.inputArea.input.isEnabled())
+
+        service.release.set()
+        deadline = time.monotonic() + 2
+        while w._worker is not None and time.monotonic() < deadline:
+            _get_app().processEvents()
+            time.sleep(0.01)
+        _get_app().processEvents()
+
+        self.assertIsNone(w._worker)
+        self.assertEqual(w.inputArea.sendBtn.text(), "发送")
+        self.assertTrue(w.inputArea.input.isEnabled())
+
+    def test_close_waits_for_running_worker(self):
+        class BlockingService:
+            def __init__(self):
+                self.entered = threading.Event()
+                self.release = threading.Event()
+
+            def stream(self, text, is_cancelled=None, on_activity=None):
+                self.entered.set()
+                while not self.release.is_set():
+                    time.sleep(0.01)
+                if is_cancelled and is_cancelled():
+                    return
+                yield "完成"
+
+        _get_app()
+        service = BlockingService()
+        self.addCleanup(service.release.set)
+        w = ChatWindow(service=service)
+        w.show()
+        w._on_submit("测试关闭")
+        self.assertTrue(service.entered.wait(2))
+        worker = w._worker
+
+        self.assertFalse(w.close())
+        self.assertTrue(w.isVisible())
+        self.assertTrue(worker.isInterruptionRequested())
+
+        service.release.set()
+        deadline = time.monotonic() + 2
+        while w.isVisible() and time.monotonic() < deadline:
+            _get_app().processEvents()
+            time.sleep(0.01)
+        _get_app().processEvents()
+        self.assertFalse(w.isVisible())
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,1 +1,39 @@
-IiIiTExNIOaKveixoeaOpeWPo++8iExMTVByb3ZpZGVy77yJ55qE5Y2V5YWD5rWL6K+V44CCIiIiCmltcG9ydCB1bml0dGVzdAoKZnJvbSBhYmlsaXRpZXMubGxtLmJhc2UgaW1wb3J0IExMTVByb3ZpZGVyCgoKY2xhc3MgX0Zha2VQcm92aWRlcihMTE1Qcm92aWRlcik6CiAgICAiIiLmtYvor5XnlKjmnIDlsI/lrp7njrDjgIIiIiIKCiAgICBkZWYgY2hhdChzZWxmLCBtZXNzYWdlcyk6CiAgICAgICAgcmV0dXJuICJmYWtlLXJlcGx5IgoKICAgIGRlZiBzdHJlYW0oc2VsZiwgbWVzc2FnZXMpOgogICAgICAgIHlpZWxkICJmYWtlLSIKICAgICAgICB5aWVsZCAicmVwbHkiCgoKY2xhc3MgVGVzdExMTVByb3ZpZGVyKHVuaXR0ZXN0LlRlc3RDYXNlKToKICAgIGRlZiB0ZXN0X2lzX2Fic3RyYWN0KHNlbGYpOgogICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoVHlwZUVycm9yKToKICAgICAgICAgICAgTExNUHJvdmlkZXIoKSAgIyDmir3osaHln7rnsbvkuI3lj6/nm7TmjqXlrp7kvovljJYKCiAgICBkZWYgdGVzdF9zdWJjbGFzc19mdWxmaWxsc19jb250cmFjdChzZWxmKToKICAgICAgICBwID0gX0Zha2VQcm92aWRlcigpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChwLmNoYXQoW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiAiaGkifV0pLCAiZmFrZS1yZXBseSIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgKICAgICAgICAgICAgbGlzdChwLnN0cmVhbShbeyJyb2xlIjogInVzZXIiLCAiY29udGVudCI6ICJoaSJ9XSkpLAogICAgICAgICAgICBbImZha2UtIiwgInJlcGx5Il0sCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X21lc3NhZ2VzX2FyZV9vcGVuYWlfZm9ybWF0KHNlbGYpOgogICAgICAgICIiIua2iOaBr+W6lOS4uiBPcGVuQUkg5qC85byP55qEIGRpY3Qg5YiX6KGo77yM5ZCrIHJvbGUg5LiOIGNvbnRlbnTjgIIiIiIKICAgICAgICBtZXNzYWdlcyA9IFt7InJvbGUiOiAidXNlciIsICJjb250ZW50IjogImhlbGxvIn1dCiAgICAgICAgcCA9IF9GYWtlUHJvdmlkZXIoKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocC5jaGF0KG1lc3NhZ2VzKSwgImZha2UtcmVwbHkiKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB1bml0dGVzdC5tYWluKCkK
+"""LLM 抽象接口（LLMProvider）的单元测试。"""
+import unittest
+
+from abilities.llm.base import LLMProvider
+
+
+class _FakeProvider(LLMProvider):
+    """测试用最小实现。"""
+
+    def chat(self, messages):
+        return "fake-reply"
+
+    def stream(self, messages):
+        yield "fake-"
+        yield "reply"
+
+
+class TestLLMProvider(unittest.TestCase):
+    def test_is_abstract(self):
+        with self.assertRaises(TypeError):
+            LLMProvider()  # 抽象基类不可直接实例化
+
+    def test_subclass_fulfills_contract(self):
+        p = _FakeProvider()
+        self.assertEqual(p.chat([{"role": "user", "content": "hi"}]), "fake-reply")
+        self.assertEqual(
+            list(p.stream([{"role": "user", "content": "hi"}])),
+            ["fake-", "reply"],
+        )
+
+    def test_messages_are_openai_format(self):
+        """消息应为 OpenAI 格式的 dict 列表，含 role 与 content。"""
+        messages = [{"role": "user", "content": "hello"}]
+        p = _FakeProvider()
+        self.assertEqual(p.chat(messages), "fake-reply")
+
+
+if __name__ == "__main__":
+    unittest.main()

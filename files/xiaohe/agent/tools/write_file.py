@@ -1,1 +1,33 @@
-IiIiYWdlbnQvdG9vbHMvd3JpdGVfZmlsZS5wee+8muWGmeaWh+S7tuW3peWFt+OAgiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpmcm9tIGFnZW50LnRvb2xzLnBhdGhfc2FmZXR5IGltcG9ydCByZXNvbHZlX2FsbG93ZWRfcGF0aAoKTkFNRSA9ICJ3cml0ZV9maWxlIgpERVNDUklQVElPTiA9ICLmiormlofmnKzlhoXlrrnlhpnlhaXmjIflrprmlofku7bvvIjopobnm5blhpnlhaXvvInjgIIiClBBUkFNRVRFUlMgPSB7CiAgICAidHlwZSI6ICJvYmplY3QiLAogICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgInBhdGgiOiB7InR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIuimgeWGmeWFpeeahOaWh+S7tui3r+W+hCJ9LAogICAgICAgICJjb250ZW50IjogeyJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICLopoHlhpnlhaXnmoTmlofmnKzlhoXlrrkifSwKICAgIH0sCiAgICAicmVxdWlyZWQiOiBbInBhdGgiLCAiY29udGVudCJdLAp9CgoKZGVmIHJ1bihwYXRoOiBzdHIsIGNvbnRlbnQ6IHN0ciwgYWxsb3dlZF9yb290cz1Ob25lLCAqKl9rd2FyZ3MpIC0+IHN0cjoKICAgICIiIuWGmeWFpeaWh+acrOaWh+S7tu+8iOimhueblu+8ie+8jOaIkOWKn+WQjui/lOWbnueugOefreehruiupOOAgiIiIgogICAgdHJ5OgogICAgICAgIHRhcmdldCA9IHJlc29sdmVfYWxsb3dlZF9wYXRoKAogICAgICAgICAgICBwYXRoLAogICAgICAgICAgICBhbGxvd2VkX3Jvb3RzLAogICAgICAgICAgICBtdXN0X2V4aXN0PUZhbHNlLAogICAgICAgICkKICAgICAgICB0YXJnZXQucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICB3aXRoIHRhcmdldC5vcGVuKCJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZShjb250ZW50KQogICAgICAgIHJldHVybiBmIuaIkOWKn++8muW3suWGmeWFpSB7dGFyZ2V0fSIKICAgIGV4Y2VwdCBQZXJtaXNzaW9uRXJyb3IgYXMgZXhjOgogICAgICAgIHJldHVybiBmIumUmeivr++8mntleGN9IgogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6ICAjIG5vcWE6IEJMRTAwMQogICAgICAgIHJldHVybiBmIumUmeivr++8muWGmeWFpeWksei0pSB7ZXhjfSIK
+"""agent/tools/write_file.py：写文件工具。"""
+from __future__ import annotations
+
+from agent.tools.path_safety import resolve_allowed_path
+
+NAME = "write_file"
+DESCRIPTION = "把文本内容写入指定文件（覆盖写入）。"
+PARAMETERS = {
+    "type": "object",
+    "properties": {
+        "path": {"type": "string", "description": "要写入的文件路径"},
+        "content": {"type": "string", "description": "要写入的文本内容"},
+    },
+    "required": ["path", "content"],
+}
+
+
+def run(path: str, content: str, allowed_roots=None, **_kwargs) -> str:
+    """写入文本文件（覆盖），成功后返回简短确认。"""
+    try:
+        target = resolve_allowed_path(
+            path,
+            allowed_roots,
+            must_exist=False,
+        )
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with target.open("w", encoding="utf-8") as f:
+            f.write(content)
+        return f"成功：已写入 {target}"
+    except PermissionError as exc:
+        return f"错误：{exc}"
+    except Exception as exc:  # noqa: BLE001
+        return f"错误：写入失败 {exc}"

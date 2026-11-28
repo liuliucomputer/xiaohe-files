@@ -1,1 +1,68 @@
-IiIiYWdlbnQvdG9vbHMvcmVnaXN0cnkucHnvvJpUb29sUmVnaXN0cnkg5bel5YW35rOo5YaM6KGo44CCCgrnu7TmiqTmmKDlsITvvJpzY2hlbWHvvIhPcGVuQUkgZnVuY3Rpb24g5qC85byP77yJ44CBY2FsbGFibGXjgIFjb25maXJtZXLvvIjmmK/lkKbpnIDnoa7orqTvvInjgIEKZm9yYmlkZGVuIGNoZWNrZXLvvIjku7vkvZXmnYPpmZDmqKHlvI/pg73mi5Lnu53vvInjgIIKY29uZmlybWVyIOaUr+aMgeW4g+WwlOaIluWPr+iwg+eUqO+8iOaOpeaUtiBhcmd1bWVudHMg5Yik5pat5piv5ZCm5Y2x6Zmp77yJ44CCCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpmcm9tIHR5cGluZyBpbXBvcnQgQ2FsbGFibGUsIERpY3QsIExpc3QsIE9wdGlvbmFsLCBVbmlvbgoKCmNsYXNzIFRvb2xSZWdpc3RyeToKICAgICIiIuW3peWFt+azqOWGjOihqO+8muazqOWGjOW3peWFt+W5tuaPkOS+myBPcGVuQUkgZnVuY3Rpb24gc2NoZW1h44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5fc2NoZW1hczogRGljdFtzdHIsIGRpY3RdID0ge30KICAgICAgICBzZWxmLl9jYWxsYWJsZXM6IERpY3Rbc3RyLCBDYWxsYWJsZV0gPSB7fQogICAgICAgIHNlbGYuX2NvbmZpcm1lcnM6IERpY3Rbc3RyLCBVbmlvbltib29sLCBDYWxsYWJsZV1dID0ge30KICAgICAgICBzZWxmLl9mb3JiaWRkZW46IERpY3Rbc3RyLCBDYWxsYWJsZV0gPSB7fQoKICAgIGRlZiByZWdpc3RlcigKICAgICAgICBzZWxmLAogICAgICAgIG5hbWU6IHN0ciwKICAgICAgICBkZXNjcmlwdGlvbjogc3RyLAogICAgICAgIHBhcmFtZXRlcnM6IGRpY3QsCiAgICAgICAgZm46IENhbGxhYmxlWy4uLiwgc3RyXSwKICAgICAgICBuZWVkc19jb25maXJtYXRpb246IFVuaW9uW2Jvb2wsIENhbGxhYmxlXSA9IEZhbHNlLAogICAgICAgIGZvcmJpZGRlbl9jaGVja2VyOiBPcHRpb25hbFtDYWxsYWJsZV0gPSBOb25lLAogICAgKSAtPiBOb25lOgogICAgICAgIHNlbGYuX3NjaGVtYXNbbmFtZV0gPSB7CiAgICAgICAgICAgICJ0eXBlIjogImZ1bmN0aW9uIiwKICAgICAgICAgICAgImZ1bmN0aW9uIjogewogICAgICAgICAgICAgICAgIm5hbWUiOiBuYW1lLAogICAgICAgICAgICAgICAgImRlc2NyaXB0aW9uIjogZGVzY3JpcHRpb24sCiAgICAgICAgICAgICAgICAicGFyYW1ldGVycyI6IHBhcmFtZXRlcnMsCiAgICAgICAgICAgIH0sCiAgICAgICAgfQogICAgICAgIHNlbGYuX2NhbGxhYmxlc1tuYW1lXSA9IGZuCiAgICAgICAgc2VsZi5fY29uZmlybWVyc1tuYW1lXSA9IG5lZWRzX2NvbmZpcm1hdGlvbgogICAgICAgIGlmIGZvcmJpZGRlbl9jaGVja2VyIGlzIG5vdCBOb25lOgogICAgICAgICAgICBzZWxmLl9mb3JiaWRkZW5bbmFtZV0gPSBmb3JiaWRkZW5fY2hlY2tlcgoKICAgIGRlZiBvcGVuYWlfc2NoZW1hcyhzZWxmKSAtPiBMaXN0W2RpY3RdOgogICAgICAgIHJldHVybiBsaXN0KHNlbGYuX3NjaGVtYXMudmFsdWVzKCkpCgogICAgZGVmIGhhcyhzZWxmLCBuYW1lOiBzdHIpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIG5hbWUgaW4gc2VsZi5fY2FsbGFibGVzCgogICAgZGVmIG5lZWRzX2NvbmZpcm1hdGlvbihzZWxmLCBuYW1lOiBzdHIsIGFyZ3VtZW50czogZGljdCkgLT4gYm9vbDoKICAgICAgICAiIiLliKTmlq3mn5Dlt6XlhbfnmoTmn5DmrKHosIPnlKjmmK/lkKblsZ7ljbHpmanmk43kvZzjgIHpnIDnoa7orqTjgIIiIiIKICAgICAgICBjb25maXJtZXIgPSBzZWxmLl9jb25maXJtZXJzLmdldChuYW1lLCBGYWxzZSkKICAgICAgICBpZiBjYWxsYWJsZShjb25maXJtZXIpOgogICAgICAgICAgICByZXR1cm4gY29uZmlybWVyKGFyZ3VtZW50cykKICAgICAgICByZXR1cm4gYm9vbChjb25maXJtZXIpCgogICAgZGVmIGlzX2ZvcmJpZGRlbihzZWxmLCBuYW1lOiBzdHIsIGFyZ3VtZW50czogZGljdCkgLT4gYm9vbDoKICAgICAgICBjaGVja2VyID0gc2VsZi5fZm9yYmlkZGVuLmdldChuYW1lKQogICAgICAgIGlmIGNoZWNrZXIgaXMgTm9uZToKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgcmV0dXJuIGNoZWNrZXIoYXJndW1lbnRzKQoKICAgIGRlZiBjYWxsKHNlbGYsIG5hbWU6IHN0ciwgYXJndW1lbnRzOiBkaWN0KSAtPiBzdHI6CiAgICAgICAgaWYgbmFtZSBub3QgaW4gc2VsZi5fY2FsbGFibGVzOgogICAgICAgICAgICByYWlzZSBLZXlFcnJvcihmIuacquazqOWGjOeahOW3peWFt++8mntuYW1lfSIpCiAgICAgICAgcmV0dXJuIHNlbGYuX2NhbGxhYmxlc1tuYW1lXSgqKmFyZ3VtZW50cykKCiAgICBkZWYgbmFtZXMoc2VsZikgLT4gTGlzdFtzdHJdOgogICAgICAgIHJldHVybiBsaXN0KHNlbGYuX2NhbGxhYmxlcy5rZXlzKCkpCg==
+"""agent/tools/registry.py：ToolRegistry 工具注册表。
+
+维护映射：schema（OpenAI function 格式）、callable、confirmer（是否需确认）、
+forbidden checker（任何权限模式都拒绝）。
+confirmer 支持布尔或可调用（接收 arguments 判断是否危险）。
+"""
+from __future__ import annotations
+
+from typing import Callable, Dict, List, Optional, Union
+
+
+class ToolRegistry:
+    """工具注册表：注册工具并提供 OpenAI function schema。"""
+
+    def __init__(self) -> None:
+        self._schemas: Dict[str, dict] = {}
+        self._callables: Dict[str, Callable] = {}
+        self._confirmers: Dict[str, Union[bool, Callable]] = {}
+        self._forbidden: Dict[str, Callable] = {}
+
+    def register(
+        self,
+        name: str,
+        description: str,
+        parameters: dict,
+        fn: Callable[..., str],
+        needs_confirmation: Union[bool, Callable] = False,
+        forbidden_checker: Optional[Callable] = None,
+    ) -> None:
+        self._schemas[name] = {
+            "type": "function",
+            "function": {
+                "name": name,
+                "description": description,
+                "parameters": parameters,
+            },
+        }
+        self._callables[name] = fn
+        self._confirmers[name] = needs_confirmation
+        if forbidden_checker is not None:
+            self._forbidden[name] = forbidden_checker
+
+    def openai_schemas(self) -> List[dict]:
+        return list(self._schemas.values())
+
+    def has(self, name: str) -> bool:
+        return name in self._callables
+
+    def needs_confirmation(self, name: str, arguments: dict) -> bool:
+        """判断某工具的某次调用是否属危险操作、需确认。"""
+        confirmer = self._confirmers.get(name, False)
+        if callable(confirmer):
+            return confirmer(arguments)
+        return bool(confirmer)
+
+    def is_forbidden(self, name: str, arguments: dict) -> bool:
+        checker = self._forbidden.get(name)
+        if checker is None:
+            return False
+        return checker(arguments)
+
+    def call(self, name: str, arguments: dict) -> str:
+        if name not in self._callables:
+            raise KeyError(f"未注册的工具：{name}")
+        return self._callables[name](**arguments)
+
+    def names(self) -> List[str]:
+        return list(self._callables.keys())

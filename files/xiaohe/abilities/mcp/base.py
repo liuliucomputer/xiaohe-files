@@ -1,1 +1,1 @@
-IiIiTUNQIOaKveixoeaOpeWPo++8iE1DUFByb3ZpZGVyIC8gTUNQVG9vbO+8ieOAgiIiIgo=
+"""MCP 抽象接口（MCPProvider / MCPTool）。"""

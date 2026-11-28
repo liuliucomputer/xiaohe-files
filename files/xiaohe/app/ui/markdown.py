@@ -1,1 +1,150 @@
-IiIiYXBwL3VpL21hcmtkb3duLnB577yaTWFya2Rvd24gLT4gSFRNTCDmuLLmn5PjgIIKCuaKiuWKqeaJiy/nlKjmiLfmtojmga/kuK3nmoQgTWFya2Rvd24g6L2s5o2i5Li65bim57K+56Gu5o6S54mI55qEIEhUTUzvvIjkvpsgUUxhYmVsIOWvjOaWh+acrOS9v+eUqO+8ieOAggrmjpLniYjmlbDlgLznsr7noa7lr7npvZDnlYzpnaLop4TmoLznrKzlm5voioLvvJoKICAgIC0g5q2j5paH77ya6KGM6auYIDE2MCXvvIzmrrXokL3kuIrkuIvpl7Tot50gN3B477yI6aaW5q615LiKIDDjgIHmnKvmrrXkuIsgMO+8iQogICAgLSDmoIfpopjvvJrooYzpq5ggMTI1Je+8jOagh+mimOS4iuaWuSAxNHB444CB5LiL5pa5IDZweAogICAgLSDliJfooajvvJrooYzpq5ggMTYwJe+8jOWIl+ihqOmhueS4iuS4i+mXtOi3nSA0cHgKIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCByZQoKIyDmraPmloflrZflj7fvvIjkuI7kuLvpopjkuIDoh7TvvIkKQk9EWV9QWCA9IDE0CgoKZGVmIF9lc2NhcGUodGV4dDogc3RyKSAtPiBzdHI6CiAgICAiIiLovazkuYkgSFRNTCDnibnmrorlrZfnrKbjgIIiIiIKICAgIHJldHVybiAoCiAgICAgICAgdGV4dC5yZXBsYWNlKCImIiwgIiZhbXA7IikKICAgICAgICAucmVwbGFjZSgiPCIsICImbHQ7IikKICAgICAgICAucmVwbGFjZSgiPiIsICImZ3Q7IikKICAgICkKCgpkZWYgX2lubGluZSh0ZXh0OiBzdHIpIC0+IHN0cjoKICAgICIiIuWkhOeQhuihjOWGhSBNYXJrZG93bu+8muihjOWGheS7o+eggeOAgeWKoOeyl+OAgeaWnOS9k+OAgiIiIgogICAgIyDooYzlhoXku6PnoIEKICAgIHRleHQgPSByZS5zdWIociJgKFteYF0rKWAiLCByIjxjb2RlPlwxPC9jb2RlPiIsIHRleHQpCiAgICAjIOWKoOeylwogICAgdGV4dCA9IHJlLnN1YihyIlwqXCooW14qXSspXCpcKiIsIHIiPHN0cm9uZz5cMTwvc3Ryb25nPiIsIHRleHQpCiAgICAjIOaWnOS9kwogICAgdGV4dCA9IHJlLnN1YihyIig/PCFcKilcKihbXipdKylcKig/IVwqKSIsIHIiPGVtPlwxPC9lbT4iLCB0ZXh0KQogICAgcmV0dXJuIHRleHQKCgpkZWYgX3JlbmRlcl9pbmxpbmUodGV4dDogc3RyKSAtPiBzdHI6CiAgICByZXR1cm4gX2lubGluZShfZXNjYXBlKHRleHQpKQoKCmRlZiB0b19odG1sKG1hcmtkb3duX3RleHQ6IHN0ciwgKiwgbGluZV9oZWlnaHQ6IGludCA9IDE2MCkgLT4gc3RyOgogICAgIiIi5bCGIE1hcmtkb3duIOaWh+acrOi9rOaNouS4uuW4pueyvuehruaOkueJiOeahCBIVE1MIOeJh+auteOAggoKICAgIOaUr+aMge+8muagh+mimO+8iCN+IyMjIyMj77yJ44CB5peg5bqP5YiX6KGo77yILe+8ieOAgeacieW6j+WIl+ihqO+8iDEu77yJ44CB5Luj56CB5Z2X77yIYGBg77yJ44CBCiAgICDmrrXokL3jgIHooYzlhoXku6PnoIEv5Yqg57KXL+aWnOS9k+OAggogICAgIiIiCiAgICBsaW5lcyA9IG1hcmtkb3duX3RleHQuc3BsaXQoIlxuIikKICAgIG91dDogbGlzdFtzdHJdID0gW10KICAgIGkgPSAwCiAgICBuID0gbGVuKGxpbmVzKQoKICAgICMg5q616JC96Ze06Led5o6n5Yi277ya6Lef6Liq5piv5ZCm5bey5pyJ5q616JC977yM55So5LqO6aaW5q615LiKIDAgLyDmrrXpl7QgN3B4CiAgICBibG9ja19pbmRleCA9IDAKCiAgICBkZWYgcGFyYWdyYXBoX2NzcygpIC0+IHN0cjoKICAgICAgICBub25sb2NhbCBibG9ja19pbmRleAogICAgICAgIG1hcmdpbl90b3AgPSAiMCIgaWYgYmxvY2tfaW5kZXggPT0gMCBlbHNlICI3cHgiCiAgICAgICAgYmxvY2tfaW5kZXggKz0gMQogICAgICAgIHJldHVybiAoCiAgICAgICAgICAgIGYibWFyZ2luLXRvcDp7bWFyZ2luX3RvcH07bWFyZ2luLWJvdHRvbTowOyIKICAgICAgICAgICAgZiJsaW5lLWhlaWdodDp7bGluZV9oZWlnaHR9JTtmb250LXNpemU6e0JPRFlfUFh9cHg7IgogICAgICAgICkKCiAgICB3aGlsZSBpIDwgbjoKICAgICAgICBsaW5lID0gbGluZXNbaV0KCiAgICAgICAgIyDku6PnoIHlnZcKICAgICAgICBpZiBsaW5lLnN0cmlwKCkuc3RhcnRzd2l0aCgiYGBgIik6CiAgICAgICAgICAgIGNvZGVfbGluZXMgPSBbXQogICAgICAgICAgICBpICs9IDEKICAgICAgICAgICAgd2hpbGUgaSA8IG4gYW5kIG5vdCBsaW5lc1tpXS5zdHJpcCgpLnN0YXJ0c3dpdGgoImBgYCIpOgogICAgICAgICAgICAgICAgY29kZV9saW5lcy5hcHBlbmQobGluZXNbaV0pCiAgICAgICAgICAgICAgICBpICs9IDEKICAgICAgICAgICAgaSArPSAxICAjIOi3s+i/h+e7k+adnyBgYGAKICAgICAgICAgICAgY29kZSA9ICJcbiIuam9pbihjb2RlX2xpbmVzKQogICAgICAgICAgICBjc3MgPSBwYXJhZ3JhcGhfY3NzKCkKICAgICAgICAgICAgYmxvY2sgPSAoCiAgICAgICAgICAgICAgICBmJzxwcmUgc3R5bGU9Intjc3N9YmFja2dyb3VuZDojRjBGMUY1O3BhZGRpbmc6OHB4OycKICAgICAgICAgICAgICAgIGYnZm9udC1mYW1pbHk6Q29uc29sYXMsbW9ub3NwYWNlO2ZvbnQtc2l6ZToxM3B4OycKICAgICAgICAgICAgICAgIGYnb3ZlcmZsb3cteDphdXRvOyI+JwogICAgICAgICAgICAgICAgZic8Y29kZT57X2VzY2FwZShjb2RlKX08L2NvZGU+PC9wcmU+JwogICAgICAgICAgICApCiAgICAgICAgICAgIG91dC5hcHBlbmQoYmxvY2spCiAgICAgICAgICAgIGNvbnRpbnVlCgogICAgICAgICMg5qCH6aKYCiAgICAgICAgbSA9IHJlLm1hdGNoKHIiXigjezEsNn0pXHMrKC4qKSQiLCBsaW5lKQogICAgICAgIGlmIG06CiAgICAgICAgICAgIGxldmVsID0gbGVuKG0uZ3JvdXAoMSkpCiAgICAgICAgICAgIGNvbnRlbnQgPSBfcmVuZGVyX2lubGluZShtLmdyb3VwKDIpKQogICAgICAgICAgICBjc3MgPSAoCiAgICAgICAgICAgICAgICBmImxpbmUtaGVpZ2h0OjEyNSU7bWFyZ2luLXRvcDoxNHB4O21hcmdpbi1ib3R0b206NnB4OyIKICAgICAgICAgICAgICAgIGYiZm9udC1zaXplOnttYXgoQk9EWV9QWCArICg2IC0gbWF4KGxldmVsLCAzKSkgKiAyLCBCT0RZX1BYKX1weDsiCiAgICAgICAgICAgICAgICBmImZvbnQtd2VpZ2h0OmJvbGQ7IgogICAgICAgICAgICApCiAgICAgICAgICAgIG91dC5hcHBlbmQoZic8aHtsZXZlbH0gc3R5bGU9Intjc3N9Ij57Y29udGVudH08L2h7bGV2ZWx9PicpCiAgICAgICAgICAgIGJsb2NrX2luZGV4ICs9IDEKICAgICAgICAgICAgaSArPSAxCiAgICAgICAgICAgIGNvbnRpbnVlCgogICAgICAgICMg5peg5bqP5YiX6KGoCiAgICAgICAgaWYgcmUubWF0Y2gociJeXHMqWy0qXVxzKyIsIGxpbmUpOgogICAgICAgICAgICBpdGVtcyA9IFtdCiAgICAgICAgICAgIHdoaWxlIGkgPCBuIGFuZCByZS5tYXRjaChyIl5ccypbLSpdXHMrIiwgbGluZXNbaV0pOgogICAgICAgICAgICAgICAgaXRlbXMuYXBwZW5kKF9yZW5kZXJfaW5saW5lKHJlLnN1YihyIl5ccypbLSpdXHMrIiwgIiIsIGxpbmVzW2ldKSkpCiAgICAgICAgICAgICAgICBpICs9IDEKICAgICAgICAgICAgbGlfY3NzID0gKAogICAgICAgICAgICAgICAgZiJsaW5lLWhlaWdodDp7bGluZV9oZWlnaHR9JTsiCiAgICAgICAgICAgICAgICAibWFyZ2luLXRvcDo0cHg7bWFyZ2luLWJvdHRvbTo0cHg7IgogICAgICAgICAgICApCiAgICAgICAgICAgIGJvZHkgPSAiIi5qb2luKGYnPGxpIHN0eWxlPSJ7bGlfY3NzfSI+e2l0fTwvbGk+JyBmb3IgaXQgaW4gaXRlbXMpCiAgICAgICAgICAgIG91dC5hcHBlbmQoZic8dWwgc3R5bGU9IntwYXJhZ3JhcGhfY3NzKCl9Ij57Ym9keX08L3VsPicpCiAgICAgICAgICAgIGNvbnRpbnVlCgogICAgICAgICMg5pyJ5bqP5YiX6KGoCiAgICAgICAgaWYgcmUubWF0Y2gociJeXHMqXGQrXC5ccysiLCBsaW5lKToKICAgICAgICAgICAgaXRlbXMgPSBbXQogICAgICAgICAgICB3aGlsZSBpIDwgbiBhbmQgcmUubWF0Y2gociJeXHMqXGQrXC5ccysiLCBsaW5lc1tpXSk6CiAgICAgICAgICAgICAgICBpdGVtcy5hcHBlbmQoX3JlbmRlcl9pbmxpbmUocmUuc3ViKHIiXlxzKlxkK1wuXHMrIiwgIiIsIGxpbmVzW2ldKSkpCiAgICAgICAgICAgICAgICBpICs9IDEKICAgICAgICAgICAgbGlfY3NzID0gKAogICAgICAgICAgICAgICAgZiJsaW5lLWhlaWdodDp7bGluZV9oZWlnaHR9JTsiCiAgICAgICAgICAgICAgICAibWFyZ2luLXRvcDo0cHg7bWFyZ2luLWJvdHRvbTo0cHg7IgogICAgICAgICAgICApCiAgICAgICAgICAgIGJvZHkgPSAiIi5qb2luKGYnPGxpIHN0eWxlPSJ7bGlfY3NzfSI+e2l0fTwvbGk+JyBmb3IgaXQgaW4gaXRlbXMpCiAgICAgICAgICAgIG91dC5hcHBlbmQoZic8b2wgc3R5bGU9IntwYXJhZ3JhcGhfY3NzKCl9Ij57Ym9keX08L29sPicpCiAgICAgICAgICAgIGNvbnRpbnVlCgogICAgICAgICMg56m66KGM77ya6Lez6L+H77yI5q616JC96Ze06Led55SxIENTUyDmjqfliLbvvIkKICAgICAgICBpZiBub3QgbGluZS5zdHJpcCgpOgogICAgICAgICAgICBpICs9IDEKICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgIyDmma7pgJrmrrXokL0KICAgICAgICBjb250ZW50ID0gX3JlbmRlcl9pbmxpbmUobGluZS5zdHJpcCgpKQogICAgICAgIG91dC5hcHBlbmQoZic8cCBzdHlsZT0ie3BhcmFncmFwaF9jc3MoKX0iPntjb250ZW50fTwvcD4nKQogICAgICAgIGkgKz0gMQoKICAgIHJldHVybiAiIi5qb2luKG91dCkKCgpkZWYgdG9fcGxhaW5fdGV4dChtYXJrZG93bl90ZXh0OiBzdHIpIC0+IHN0cjoKICAgICIiIuaPkOWPlue6r+aWh+acrO+8iOeUqOS6jueKtuaAgeWwj+Wtl+etieaXoOmcgOWvjOaWh+acrOeahOWcuuaZr++8ieOAgiIiIgogICAgIyDnroDljZXljrvpmaTku6PnoIHlm7TmoI/kuI7moIfpopjnrKblj7fvvIzkv53nlZnlj6/or7vmlofmnKwKICAgIHRleHQgPSByZS5zdWIociJgYGBbYS16QS1aXSpcbj8iLCAiIiwgbWFya2Rvd25fdGV4dCkKICAgIHRleHQgPSByZS5zdWIociJeI3sxLDZ9XHMrIiwgIiIsIHRleHQsIGZsYWdzPXJlLk1VTFRJTElORSkKICAgIHRleHQgPSByZS5zdWIociJeWy0qXVxzKyIsICIiLCB0ZXh0LCBmbGFncz1yZS5NVUxUSUxJTkUpCiAgICB0ZXh0ID0gcmUuc3ViKHIiXlxkK1wuXHMrIiwgIiIsIHRleHQsIGZsYWdzPXJlLk1VTFRJTElORSkKICAgIHRleHQgPSByZS5zdWIociJbYCpdIiwgIiIsIHRleHQpCiAgICByZXR1cm4gdGV4dC5zdHJpcCgpCg==
+"""app/ui/markdown.py：Markdown -> HTML 渲染。
+
+把助手/用户消息中的 Markdown 转换为带精确排版的 HTML（供 QLabel 富文本使用）。
+排版数值精确对齐界面规格第四节：
+    - 正文：行高 160%，段落上下间距 7px（首段上 0、末段下 0）
+    - 标题：行高 125%，标题上方 14px、下方 6px
+    - 列表：行高 160%，列表项上下间距 4px
+"""
+from __future__ import annotations
+
+import re
+
+# 正文字号（与主题一致）
+BODY_PX = 14
+
+
+def _escape(text: str) -> str:
+    """转义 HTML 特殊字符。"""
+    return (
+        text.replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+    )
+
+
+def _inline(text: str) -> str:
+    """处理行内 Markdown：行内代码、加粗、斜体。"""
+    # 行内代码
+    text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
+    # 加粗
+    text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
+    # 斜体
+    text = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", text)
+    return text
+
+
+def _render_inline(text: str) -> str:
+    return _inline(_escape(text))
+
+
+def to_html(markdown_text: str, *, line_height: int = 160) -> str:
+    """将 Markdown 文本转换为带精确排版的 HTML 片段。
+
+    支持：标题（#~######）、无序列表（-）、有序列表（1.）、代码块（```）、
+    段落、行内代码/加粗/斜体。
+    """
+    lines = markdown_text.split("\n")
+    out: list[str] = []
+    i = 0
+    n = len(lines)
+
+    # 段落间距控制：跟踪是否已有段落，用于首段上 0 / 段间 7px
+    block_index = 0
+
+    def paragraph_css() -> str:
+        nonlocal block_index
+        margin_top = "0" if block_index == 0 else "7px"
+        block_index += 1
+        return (
+            f"margin-top:{margin_top};margin-bottom:0;"
+            f"line-height:{line_height}%;font-size:{BODY_PX}px;"
+        )
+
+    while i < n:
+        line = lines[i]
+
+        # 代码块
+        if line.strip().startswith("```"):
+            code_lines = []
+            i += 1
+            while i < n and not lines[i].strip().startswith("```"):
+                code_lines.append(lines[i])
+                i += 1
+            i += 1  # 跳过结束 ```
+            code = "\n".join(code_lines)
+            css = paragraph_css()
+            block = (
+                f'<pre style="{css}background:#F0F1F5;padding:8px;'
+                f'font-family:Consolas,monospace;font-size:13px;'
+                f'overflow-x:auto;">'
+                f'<code>{_escape(code)}</code></pre>'
+            )
+            out.append(block)
+            continue
+
+        # 标题
+        m = re.match(r"^(#{1,6})\s+(.*)$", line)
+        if m:
+            level = len(m.group(1))
+            content = _render_inline(m.group(2))
+            css = (
+                f"line-height:125%;margin-top:14px;margin-bottom:6px;"
+                f"font-size:{max(BODY_PX + (6 - max(level, 3)) * 2, BODY_PX)}px;"
+                f"font-weight:bold;"
+            )
+            out.append(f'<h{level} style="{css}">{content}</h{level}>')
+            block_index += 1
+            i += 1
+            continue
+
+        # 无序列表
+        if re.match(r"^\s*[-*]\s+", line):
+            items = []
+            while i < n and re.match(r"^\s*[-*]\s+", lines[i]):
+                items.append(_render_inline(re.sub(r"^\s*[-*]\s+", "", lines[i])))
+                i += 1
+            li_css = (
+                f"line-height:{line_height}%;"
+                "margin-top:4px;margin-bottom:4px;"
+            )
+            body = "".join(f'<li style="{li_css}">{it}</li>' for it in items)
+            out.append(f'<ul style="{paragraph_css()}">{body}</ul>')
+            continue
+
+        # 有序列表
+        if re.match(r"^\s*\d+\.\s+", line):
+            items = []
+            while i < n and re.match(r"^\s*\d+\.\s+", lines[i]):
+                items.append(_render_inline(re.sub(r"^\s*\d+\.\s+", "", lines[i])))
+                i += 1
+            li_css = (
+                f"line-height:{line_height}%;"
+                "margin-top:4px;margin-bottom:4px;"
+            )
+            body = "".join(f'<li style="{li_css}">{it}</li>' for it in items)
+            out.append(f'<ol style="{paragraph_css()}">{body}</ol>')
+            continue
+
+        # 空行：跳过（段落间距由 CSS 控制）
+        if not line.strip():
+            i += 1
+            continue
+
+        # 普通段落
+        content = _render_inline(line.strip())
+        out.append(f'<p style="{paragraph_css()}">{content}</p>')
+        i += 1
+
+    return "".join(out)
+
+
+def to_plain_text(markdown_text: str) -> str:
+    """提取纯文本（用于状态小字等无需富文本的场景）。"""
+    # 简单去除代码围栏与标题符号，保留可读文本
+    text = re.sub(r"```[a-zA-Z]*\n?", "", markdown_text)
+    text = re.sub(r"^#{1,6}\s+", "", text, flags=re.MULTILINE)
+    text = re.sub(r"^[-*]\s+", "", text, flags=re.MULTILINE)
+    text = re.sub(r"^\d+\.\s+", "", text, flags=re.MULTILINE)
+    text = re.sub(r"[`*]", "", text)
+    return text.strip()

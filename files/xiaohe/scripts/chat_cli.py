@@ -1,1 +1,80 @@
-IiIic2NyaXB0cy9jaGF0X2NsaS5wee+8muWRveS7pOihjOi/nue7reWvueivnea1i+ivleWFpeWPo++8iOacgOWwj+mqjOivge+8ieOAggoK55So5LqO5ZyoIEdVSSDlsJrmnKrlrp7njrDliY3vvIzpqozor4HjgIzmloflrZfov57nu63lr7nor53jgI3pk77ot6/vvJoKICAgIC5lbnYg5Yqg6L29IC0+IGNvbmZpZyDor7vlj5YgLT4gRGVlcFNlZWtQcm92aWRlciAtPiBTaG9ydFRlcm1NZW1vcnkg5aSa6L2u5b6q546v44CCCgrkvb/nlKjmlrnlvI/vvJoKICAgIOWPjOWHu+OAjOWwj+S9lei/nue7reWvueivnS5iYXTjgI3miJbov5DooYwKICAgIC52ZW52L1NjcmlwdHMvcHl0aG9uLmV4ZSBzY3JpcHRzL2NoYXRfY2xpLnB5CiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgb3MKaW1wb3J0IHN5cwoKIyDkv53or4Hlj6/ku47pobnnm67moLnnm67lvZXku7vmhI/kvY3nva7ov5DooYwKX1BST0pFQ1RfUk9PVCA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpCmlmIF9QUk9KRUNUX1JPT1Qgbm90IGluIHN5cy5wYXRoOgogICAgc3lzLnBhdGguaW5zZXJ0KDAsIF9QUk9KRUNUX1JPT1QpCgpmcm9tIGNvcmUuZW52IGltcG9ydCBsb2FkX2VudiAgICAgICAgICAjIG5vcWE6IEU0MDIKZnJvbSBjb3JlIGltcG9ydCBjb25maWcgICAgICAgICAgICAgICAgIyBub3FhOiBFNDAyCmZyb20gYWJpbGl0aWVzLmxsbS5kZWVwc2VlayBpbXBvcnQgRGVlcFNlZWtQcm92aWRlciAgIyBub3FhOiBFNDAyCmZyb20gc2VydmljZXMubWVtb3J5X3NlcnZpY2UgaW1wb3J0IFNob3J0VGVybU1lbW9yeSAgIyBub3FhOiBFNDAyCgoKU1lTVEVNX1BST01QVCA9ICLkvaDmmK/jgIzlsI/kvZXjgI3vvIzkuIDkuKrlj4vlpb3nmoTmmbrog73liqnmiYvjgILor7fnlKjnroDmtIHjgIHlh4bnoa7nmoTkuK3mloflm57nrZTpl67popjjgIIiCgoKZGVmIG1haW4oKSAtPiBOb25lOgogICAgbG9hZF9lbnYob3MucGF0aC5qb2luKF9QUk9KRUNUX1JPT1QsICIuZW52IikpCiAgICBtb2RlbF9jZmcgPSBjb25maWcubW9kZWxfY29uZmlnKCkKCiAgICBpZiBub3QgbW9kZWxfY2ZnWyJhcGlfa2V5Il06CiAgICAgICAgcHJpbnQoIumUmeivr++8mue8uuWwkeaooeWeiyBBUEkgS2V577yM6K+36YWN572uIGNvbmZpZy94aWFvaGVfbW9kZWxzLmpzb24g5oiWIC5lbnbjgIIiKQogICAgICAgIHN5cy5leGl0KDEpCgogICAgcHJvdmlkZXIgPSBEZWVwU2Vla1Byb3ZpZGVyKAogICAgICAgIGFwaV9rZXk9bW9kZWxfY2ZnWyJhcGlfa2V5Il0sCiAgICAgICAgYmFzZV91cmw9bW9kZWxfY2ZnWyJiYXNlX3VybCJdLAogICAgICAgIG1vZGVsPW1vZGVsX2NmZ1sibW9kZWwiXSwKICAgICkKICAgIG1lbW9yeSA9IFNob3J0VGVybU1lbW9yeShzeXN0ZW1fcHJvbXB0PVNZU1RFTV9QUk9NUFQpCgogICAgcHJpbnQoIj0iICogNDgpCiAgICBwcmludCgi5bCP5L2VIMK3IOi/nue7reWvueivnea1i+ivle+8iOi+k+WFpSBxdWl0IC8g6YCA5Ye6IOe7k+adn++8iSIpCiAgICBwcmludCgi5qih5Z6L77yaIiwgbW9kZWxfY2ZnWyJtb2RlbCJdKQogICAgcHJpbnQoIj0iICogNDgpCgogICAgd2hpbGUgVHJ1ZToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHVzZXJfaW5wdXQgPSBpbnB1dCgiXG7kvaDvvJoiKS5zdHJpcCgpCiAgICAgICAgZXhjZXB0IChFT0ZFcnJvciwgS2V5Ym9hcmRJbnRlcnJ1cHQpOgogICAgICAgICAgICBwcmludCgiXG7lho3op4HvvIEiKQogICAgICAgICAgICBicmVhawoKICAgICAgICBpZiBub3QgdXNlcl9pbnB1dDoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiB1c2VyX2lucHV0Lmxvd2VyKCkgaW4gKCJxdWl0IiwgImV4aXQiLCAi6YCA5Ye6IiwgIuWGjeingSIpOgogICAgICAgICAgICBwcmludCgi5bCP5L2V77ya5YaN6KeB77yBIikKICAgICAgICAgICAgYnJlYWsKCiAgICAgICAgbWVtb3J5LmFkZF91c2VyKHVzZXJfaW5wdXQpCiAgICAgICAgcHJpbnQoIuWwj+S9le+8miIsIGVuZD0iIiwgZmx1c2g9VHJ1ZSkKCiAgICAgICAgcmVwbHlfcGFydHMgPSBbXQogICAgICAgIHRyeToKICAgICAgICAgICAgZm9yIGNodW5rIGluIHByb3ZpZGVyLnN0cmVhbShtZW1vcnkubWVzc2FnZXMoKSk6CiAgICAgICAgICAgICAgICBwcmludChjaHVuaywgZW5kPSIiLCBmbHVzaD1UcnVlKQogICAgICAgICAgICAgICAgcmVwbHlfcGFydHMuYXBwZW5kKGNodW5rKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOiAgIyBub3FhOiBCTEUwMDEg4oCU4oCUIOS6pOS6kuW8j+WFpeWPo+mcgOWFnOW6leWxleekuumUmeivrwogICAgICAgICAgICBwcmludChmIlxuW+WHuumUmeS6hl0ge2V4Y30iKQogICAgICAgICAgICBtZW1vcnkuY2xlYXIoKQogICAgICAgICAgICBjb250aW51ZQoKICAgICAgICBwcmludCgpCiAgICAgICAgbWVtb3J5LmFkZF9hc3Npc3RhbnQoIiIuam9pbihyZXBseV9wYXJ0cykpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+"""scripts/chat_cli.py：命令行连续对话测试入口（最小验证）。
+
+用于在 GUI 尚未实现前，验证「文字连续对话」链路：
+    .env 加载 -> config 读取 -> DeepSeekProvider -> ShortTermMemory 多轮循环。
+
+使用方式：
+    双击「小何连续对话.bat」或运行
+    .venv/Scripts/python.exe scripts/chat_cli.py
+"""
+from __future__ import annotations
+
+import os
+import sys
+
+# 保证可从项目根目录任意位置运行
+_PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
+
+from core.env import load_env          # noqa: E402
+from core import config                # noqa: E402
+from abilities.llm.deepseek import DeepSeekProvider  # noqa: E402
+from services.memory_service import ShortTermMemory  # noqa: E402
+
+
+SYSTEM_PROMPT = "你是「小何」，一个友好的智能助手。请用简洁、准确的中文回答问题。"
+
+
+def main() -> None:
+    load_env(os.path.join(_PROJECT_ROOT, ".env"))
+    model_cfg = config.model_config()
+
+    if not model_cfg["api_key"]:
+        print("错误：缺少模型 API Key，请配置 config/xiaohe_models.json 或 .env。")
+        sys.exit(1)
+
+    provider = DeepSeekProvider(
+        api_key=model_cfg["api_key"],
+        base_url=model_cfg["base_url"],
+        model=model_cfg["model"],
+    )
+    memory = ShortTermMemory(system_prompt=SYSTEM_PROMPT)
+
+    print("=" * 48)
+    print("小何 · 连续对话测试（输入 quit / 退出 结束）")
+    print("模型：", model_cfg["model"])
+    print("=" * 48)
+
+    while True:
+        try:
+            user_input = input("\n你：").strip()
+        except (EOFError, KeyboardInterrupt):
+            print("\n再见！")
+            break
+
+        if not user_input:
+            continue
+        if user_input.lower() in ("quit", "exit", "退出", "再见"):
+            print("小何：再见！")
+            break
+
+        memory.add_user(user_input)
+        print("小何：", end="", flush=True)
+
+        reply_parts = []
+        try:
+            for chunk in provider.stream(memory.messages()):
+                print(chunk, end="", flush=True)
+                reply_parts.append(chunk)
+        except Exception as exc:  # noqa: BLE001 —— 交互式入口需兜底展示错误
+            print(f"\n[出错了] {exc}")
+            memory.clear()
+            continue
+
+        print()
+        memory.add_assistant("".join(reply_parts))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,1 +1,201 @@
-IiIiQWdlbnRSdW50aW1lIOadg+mZkOaooeW8j+S4juehruiupOacuuWItueahOWNleWFg+a1i+ivleOAgiIiIgppbXBvcnQgdW5pdHRlc3QKCmZyb20gYWdlbnQucnVudGltZSBpbXBvcnQgUEVSTUlTU0lPTl9BU0ssIFBFUk1JU1NJT05fRlVMTCwgQWdlbnRSdW50aW1lCmZyb20gYWdlbnQudG9vbHMucmVnaXN0cnkgaW1wb3J0IFRvb2xSZWdpc3RyeQpmcm9tIHNlcnZpY2VzLm1lbW9yeV9zZXJ2aWNlIGltcG9ydCBTaG9ydFRlcm1NZW1vcnkKCgpjbGFzcyBfU2NyaXB0ZWRMTE06CiAgICBkZWYgX19pbml0X18oc2VsZiwgc2NyaXB0KToKICAgICAgICBzZWxmLnNjcmlwdCA9IGxpc3Qoc2NyaXB0KQogICAgICAgIHNlbGYuY2FsbHMgPSBbXQoKICAgIGRlZiBnZW5lcmF0ZShzZWxmLCBtZXNzYWdlcywgdG9vbHM9Tm9uZSk6CiAgICAgICAgc2VsZi5jYWxscy5hcHBlbmQoeyJtZXNzYWdlcyI6IGxpc3QobWVzc2FnZXMpLCAidG9vbHMiOiB0b29sc30pCiAgICAgICAgcmV0dXJuIHNlbGYuc2NyaXB0LnBvcCgwKQoKICAgIGRlZiBzdHJlYW0oc2VsZiwgbWVzc2FnZXMpOgogICAgICAgIHIgPSBzZWxmLmdlbmVyYXRlKG1lc3NhZ2VzKQogICAgICAgIHlpZWxkIHIuZ2V0KCJjb250ZW50Iikgb3IgIiIKCiAgICBkZWYgc3RyZWFtX3dpdGhfdG9vbHMoc2VsZiwgbWVzc2FnZXMsIHRvb2xzPU5vbmUpOgogICAgICAgIHIgPSBzZWxmLmdlbmVyYXRlKG1lc3NhZ2VzLCB0b29scykKICAgICAgICBpZiByLmdldCgidG9vbF9jYWxscyIpOgogICAgICAgICAgICB5aWVsZCB7InR5cGUiOiAidG9vbF9jYWxscyIsICJ0b29sX2NhbGxzIjogclsidG9vbF9jYWxscyJdfQogICAgICAgIGVsaWYgci5nZXQoImNvbnRlbnQiKToKICAgICAgICAgICAgeWllbGQgeyJ0eXBlIjogImNvbnRlbnQiLCAiY29udGVudCI6IHJbImNvbnRlbnQiXX0KCiAgICBkZWYgY2hhdChzZWxmLCBtZXNzYWdlcyk6CiAgICAgICAgcmV0dXJuIHNlbGYuZ2VuZXJhdGUobWVzc2FnZXMpLmdldCgiY29udGVudCIpIG9yICIiCgoKZGVmIF9yZWdpc3RyeV93aXRoX2Rhbmdlcm91c190b29sKCk6CiAgICByZWcgPSBUb29sUmVnaXN0cnkoKQogICAgIyDljbHpmanlt6XlhbfvvJpuZWVkc19jb25maXJtYXRpb24g5aeL57uIIFRydWUKICAgIGV4ZWNfb3JkZXIgPSBbXQogICAgcmVnLnJlZ2lzdGVyKAogICAgICAgICJybV9maWxlIiwgIuWIoOmZpOaWh+S7tiIsCiAgICAgICAgeyJ0eXBlIjogIm9iamVjdCIsICJwcm9wZXJ0aWVzIjogeyJwYXRoIjogeyJ0eXBlIjogInN0cmluZyJ9fSwKICAgICAgICAgInJlcXVpcmVkIjogWyJwYXRoIl19LAogICAgICAgIGZuPWxhbWJkYSBwYXRoLCAqKmt3OiAoZXhlY19vcmRlci5hcHBlbmQocGF0aCksICLlt7LliKDpmaQiKVsxXSwKICAgICAgICBuZWVkc19jb25maXJtYXRpb249VHJ1ZSwKICAgICkKICAgIHJldHVybiByZWcKCgpjbGFzcyBUZXN0UGVybWlzc2lvbk1vZGVzKHVuaXR0ZXN0LlRlc3RDYXNlKToKICAgIGRlZiB0ZXN0X2Z1bGxfbW9kZV9leGVjdXRlc193aXRob3V0X2NvbmZpcm1hdGlvbihzZWxmKToKICAgICAgICByZWcgPSBfcmVnaXN0cnlfd2l0aF9kYW5nZXJvdXNfdG9vbCgpCiAgICAgICAgbGxtID0gX1NjcmlwdGVkTExNKFsKICAgICAgICAgICAgeyJjb250ZW50IjogTm9uZSwgInRvb2xfY2FsbHMiOiBbCiAgICAgICAgICAgICAgICB7Im5hbWUiOiAicm1fZmlsZSIsICJhcmd1bWVudHMiOiB7InBhdGgiOiAiYS50eHQifX1dfSwKICAgICAgICAgICAgeyJjb250ZW50IjogIuWujOaIkCIsICJ0b29sX2NhbGxzIjogW119LAogICAgICAgIF0pCiAgICAgICAgbWVtID0gU2hvcnRUZXJtTWVtb3J5KHN5c3RlbV9wcm9tcHQ9InN5cyIpCiAgICAgICAgcnQgPSBBZ2VudFJ1bnRpbWUobGxtPWxsbSwgcmVnaXN0cnk9cmVnLCBtZW1vcnk9bWVtLAogICAgICAgICAgICAgICAgICAgICAgICAgIHBlcm1pc3Npb25fbW9kZT1QRVJNSVNTSU9OX0ZVTEwpCiAgICAgICAgcmVzdWx0ID0gcnQucnVuKCLliKDpmaQgYS50eHQiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzdWx0LCAi5a6M5oiQIikKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHJ0Lmhhc19wZW5kaW5nKCkpCgogICAgZGVmIHRlc3RfYXNrX21vZGVfcGF1c2VzX29uX2Rhbmdlcm91c190b29sKHNlbGYpOgogICAgICAgIHJlZyA9IF9yZWdpc3RyeV93aXRoX2Rhbmdlcm91c190b29sKCkKICAgICAgICBsbG0gPSBfU2NyaXB0ZWRMTE0oWwogICAgICAgICAgICB7ImNvbnRlbnQiOiBOb25lLCAidG9vbF9jYWxscyI6IFsKICAgICAgICAgICAgICAgIHsibmFtZSI6ICJybV9maWxlIiwgImFyZ3VtZW50cyI6IHsicGF0aCI6ICJhLnR4dCJ9fV19LAogICAgICAgIF0pCiAgICAgICAgbWVtID0gU2hvcnRUZXJtTWVtb3J5KHN5c3RlbV9wcm9tcHQ9InN5cyIpCiAgICAgICAgcnQgPSBBZ2VudFJ1bnRpbWUobGxtPWxsbSwgcmVnaXN0cnk9cmVnLCBtZW1vcnk9bWVtLAogICAgICAgICAgICAgICAgICAgICAgICAgIHBlcm1pc3Npb25fbW9kZT1QRVJNSVNTSU9OX0FTSykKICAgICAgICByZXN1bHQgPSBydC5ydW4oIuWIoOmZpCBhLnR4dCIpCiAgICAgICAgIyDlupTov5Tlm57jgIzpnIDopoHnoa7orqTjgI3mlofmoYjogIzpnZ7miafooYwKICAgICAgICBzZWxmLmFzc2VydEluKCLnoa7orqQiLCByZXN1bHQpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHJ0Lmhhc19wZW5kaW5nKCkpCgogICAgZGVmIHRlc3RfcmVzb2x2ZV9wZW5kaW5nX2NvbmZpcm1lZChzZWxmKToKICAgICAgICByZWcgPSBfcmVnaXN0cnlfd2l0aF9kYW5nZXJvdXNfdG9vbCgpCiAgICAgICAgbGxtID0gX1NjcmlwdGVkTExNKFsKICAgICAgICAgICAgeyJjb250ZW50IjogTm9uZSwgInRvb2xfY2FsbHMiOiBbCiAgICAgICAgICAgICAgICB7Im5hbWUiOiAicm1fZmlsZSIsICJhcmd1bWVudHMiOiB7InBhdGgiOiAiYS50eHQifX1dfSwKICAgICAgICAgICAgeyJjb250ZW50IjogIuW3suWIoOmZpCIsICJ0b29sX2NhbGxzIjogW119LAogICAgICAgIF0pCiAgICAgICAgbWVtID0gU2hvcnRUZXJtTWVtb3J5KHN5c3RlbV9wcm9tcHQ9InN5cyIpCiAgICAgICAgcnQgPSBBZ2VudFJ1bnRpbWUobGxtPWxsbSwgcmVnaXN0cnk9cmVnLCBtZW1vcnk9bWVtLAogICAgICAgICAgICAgICAgICAgICAgICAgIHBlcm1pc3Npb25fbW9kZT1QRVJNSVNTSU9OX0FTSykKICAgICAgICBydC5ydW4oIuWIoOmZpCBhLnR4dCIpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHJ0Lmhhc19wZW5kaW5nKCkpCiAgICAgICAgIyDnlKjmiLfnoa7orqTlkI7nu6fnu60KICAgICAgICByZXN1bHQgPSBydC5yZXNvbHZlX3BlbmRpbmcoY29uZmlybWVkPVRydWUpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXN1bHQsICLlt7LliKDpmaQiKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UocnQuaGFzX3BlbmRpbmcoKSkKCiAgICBkZWYgdGVzdF9yZXNvbHZlX3BlbmRpbmdfY2FuY2VsbGVkKHNlbGYpOgogICAgICAgIHJlZyA9IF9yZWdpc3RyeV93aXRoX2Rhbmdlcm91c190b29sKCkKICAgICAgICBsbG0gPSBfU2NyaXB0ZWRMTE0oWwogICAgICAgICAgICB7ImNvbnRlbnQiOiBOb25lLCAidG9vbF9jYWxscyI6IFsKICAgICAgICAgICAgICAgIHsibmFtZSI6ICJybV9maWxlIiwgImFyZ3VtZW50cyI6IHsicGF0aCI6ICJhLnR4dCJ9fV19LAogICAgICAgIF0pCiAgICAgICAgbWVtID0gU2hvcnRUZXJtTWVtb3J5KHN5c3RlbV9wcm9tcHQ9InN5cyIpCiAgICAgICAgcnQgPSBBZ2VudFJ1bnRpbWUobGxtPWxsbSwgcmVnaXN0cnk9cmVnLCBtZW1vcnk9bWVtLAogICAgICAgICAgICAgICAgICAgICAgICAgIHBlcm1pc3Npb25fbW9kZT1QRVJNSVNTSU9OX0FTSykKICAgICAgICBydC5ydW4oIuWIoOmZpCIpCiAgICAgICAgcmVzdWx0ID0gcnQucmVzb2x2ZV9wZW5kaW5nKGNvbmZpcm1lZD1GYWxzZSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlc3VsdCwgIuW3suWPlua2iOaTjeS9nOOAgiIpCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShydC5oYXNfcGVuZGluZygpKQoKICAgIGRlZiB0ZXN0X2ZvcmJpZGRlbl90b29sX3JlamVjdGVkX2V2ZW5fZnVsbF9tb2RlKHNlbGYpOgogICAgICAgIHJlZyA9IFRvb2xSZWdpc3RyeSgpCiAgICAgICAgcmVnLnJlZ2lzdGVyKAogICAgICAgICAgICAiZm9ybWF0X2Rpc2siLCAi5qC85byP5YyW56OB55uYIiwKICAgICAgICAgICAgeyJ0eXBlIjogIm9iamVjdCIsICJwcm9wZXJ0aWVzIjoge319LAogICAgICAgICAgICBmbj1sYW1iZGEgKiprdzogIuW3suagvOW8j+WMliIsCiAgICAgICAgICAgIGZvcmJpZGRlbl9jaGVja2VyPWxhbWJkYSBhcmdzOiBUcnVlLAogICAgICAgICkKICAgICAgICBsbG0gPSBfU2NyaXB0ZWRMTE0oWwogICAgICAgICAgICB7ImNvbnRlbnQiOiBOb25lLCAidG9vbF9jYWxscyI6IFsKICAgICAgICAgICAgICAgIHsibmFtZSI6ICJmb3JtYXRfZGlzayIsICJhcmd1bWVudHMiOiB7fX1dfSwKICAgICAgICAgICAgeyJjb250ZW50IjogIuaXoOazleaJp+ihjCIsICJ0b29sX2NhbGxzIjogW119LAogICAgICAgIF0pCiAgICAgICAgbWVtID0gU2hvcnRUZXJtTWVtb3J5KHN5c3RlbV9wcm9tcHQ9InN5cyIpCiAgICAgICAgcnQgPSBBZ2VudFJ1bnRpbWUobGxtPWxsbSwgcmVnaXN0cnk9cmVnLCBtZW1vcnk9bWVtLAogICAgICAgICAgICAgICAgICAgICAgICAgIHBlcm1pc3Npb25fbW9kZT1QRVJNSVNTSU9OX0ZVTEwpCiAgICAgICAgcmVzdWx0ID0gcnQucnVuKCLmoLzlvI/ljJYiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzdWx0LCAi5peg5rOV5omn6KGMIikKCiAgICBkZWYgdGVzdF9iYXRjaF9jb25maXJtYXRpb25fbGlzdHNfZXZlcnlfdG9vbChzZWxmKToKICAgICAgICBleGVjdXRlZCA9IFtdCiAgICAgICAgcmVnID0gVG9vbFJlZ2lzdHJ5KCkKICAgICAgICByZWcucmVnaXN0ZXIoCiAgICAgICAgICAgICJyZWFkX3NhZmUiLCAi6K+75Y+WIiwKICAgICAgICAgICAgeyJ0eXBlIjogIm9iamVjdCJ9LAogICAgICAgICAgICBmbj1sYW1iZGEgKiprdzogZXhlY3V0ZWQuYXBwZW5kKCJyZWFkIikgb3IgIuW3suivuyIsCiAgICAgICAgKQogICAgICAgIHJlZy5yZWdpc3RlcigKICAgICAgICAgICAgImRlbGV0ZV91bnNhZmUiLCAi5Yig6ZmkIiwKICAgICAgICAgICAgeyJ0eXBlIjogIm9iamVjdCJ9LAogICAgICAgICAgICBmbj1sYW1iZGEgKiprdzogZXhlY3V0ZWQuYXBwZW5kKCJkZWxldGUiKSBvciAi5bey5YigIiwKICAgICAgICAgICAgbmVlZHNfY29uZmlybWF0aW9uPVRydWUsCiAgICAgICAgKQogICAgICAgIGxsbSA9IF9TY3JpcHRlZExMTShbCiAgICAgICAgICAgIHsiY29udGVudCI6IE5vbmUsICJ0b29sX2NhbGxzIjogWwogICAgICAgICAgICAgICAgeyJuYW1lIjogInJlYWRfc2FmZSIsICJhcmd1bWVudHMiOiB7fX0sCiAgICAgICAgICAgICAgICB7Im5hbWUiOiAiZGVsZXRlX3Vuc2FmZSIsICJhcmd1bWVudHMiOiB7fX0sCiAgICAgICAgICAgIF19LAogICAgICAgICAgICB7ImNvbnRlbnQiOiAi5a6M5oiQIiwgInRvb2xfY2FsbHMiOiBbXX0sCiAgICAgICAgXSkKICAgICAgICBydCA9IEFnZW50UnVudGltZSgKICAgICAgICAgICAgbGxtPWxsbSwKICAgICAgICAgICAgcmVnaXN0cnk9cmVnLAogICAgICAgICAgICBtZW1vcnk9U2hvcnRUZXJtTWVtb3J5KHN5c3RlbV9wcm9tcHQ9InN5cyIpLAogICAgICAgICAgICBwZXJtaXNzaW9uX21vZGU9ImFzayIsCiAgICAgICAgKQogICAgICAgIHByb21wdCA9IHJ0LnJ1bigi5omn6KGM5Lik5Liq5bel5YW3IikKICAgICAgICBzZWxmLmFzc2VydEluKCJyZWFkX3NhZmUiLCBwcm9tcHQpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiZGVsZXRlX3Vuc2FmZSIsIHByb21wdCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGV4ZWN1dGVkLCBbXSkKCiAgICAgICAgcnQucmVzb2x2ZV9wZW5kaW5nKFRydWUpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChleGVjdXRlZCwgWyJyZWFkIiwgImRlbGV0ZSJdKQoKICAgIGRlZiB0ZXN0X2ZvcmJpZGRlbl9iYXRjaF9yZWNvcmRzX3Jlc3VsdF9mb3JfZXZlcnlfY2FsbChzZWxmKToKICAgICAgICBleGVjdXRlZCA9IFtdCiAgICAgICAgcmVnID0gVG9vbFJlZ2lzdHJ5KCkKICAgICAgICByZWcucmVnaXN0ZXIoCiAgICAgICAgICAgICJyZWFkX3NhZmUiLCAi6K+75Y+WIiwKICAgICAgICAgICAgeyJ0eXBlIjogIm9iamVjdCJ9LAogICAgICAgICAgICBmbj1sYW1iZGEgKiprdzogZXhlY3V0ZWQuYXBwZW5kKCJyZWFkIikgb3IgIuW3suivuyIsCiAgICAgICAgKQogICAgICAgIHJlZy5yZWdpc3RlcigKICAgICAgICAgICAgImZvcm1hdF9kaXNrIiwgIuagvOW8j+WMliIsCiAgICAgICAgICAgIHsidHlwZSI6ICJvYmplY3QifSwKICAgICAgICAgICAgZm49bGFtYmRhICoqa3c6IGV4ZWN1dGVkLmFwcGVuZCgiZm9ybWF0Iikgb3IgIuW3suagvOW8j+WMliIsCiAgICAgICAgICAgIGZvcmJpZGRlbl9jaGVja2VyPWxhbWJkYSBhcmdzOiBUcnVlLAogICAgICAgICkKICAgICAgICBsbG0gPSBfU2NyaXB0ZWRMTE0oWwogICAgICAgICAgICB7ImNvbnRlbnQiOiBOb25lLCAidG9vbF9jYWxscyI6IFsKICAgICAgICAgICAgICAgIHsibmFtZSI6ICJyZWFkX3NhZmUiLCAiYXJndW1lbnRzIjoge319LAogICAgICAgICAgICAgICAgeyJuYW1lIjogImZvcm1hdF9kaXNrIiwgImFyZ3VtZW50cyI6IHt9fSwKICAgICAgICAgICAgXX0sCiAgICAgICAgICAgIHsiY29udGVudCI6ICLlt7Lmi5Lnu50iLCAidG9vbF9jYWxscyI6IFtdfSwKICAgICAgICBdKQogICAgICAgIG1lbW9yeSA9IFNob3J0VGVybU1lbW9yeShzeXN0ZW1fcHJvbXB0PSJzeXMiKQogICAgICAgIHJ0ID0gQWdlbnRSdW50aW1lKGxsbT1sbG0sIHJlZ2lzdHJ5PXJlZywgbWVtb3J5PW1lbW9yeSkKICAgICAgICBydC5ydW4oIuaJp+ihjCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChleGVjdXRlZCwgW10pCiAgICAgICAgbWVzc2FnZXMgPSBtZW1vcnkubWVzc2FnZXMoKQogICAgICAgIGFzc2lzdGFudF9jYWxscyA9IG5leHQoCiAgICAgICAgICAgIG0gZm9yIG0gaW4gbWVzc2FnZXMKICAgICAgICAgICAgaWYgbS5nZXQoInJvbGUiKSA9PSAiYXNzaXN0YW50IiBhbmQgbS5nZXQoInRvb2xfY2FsbHMiKQogICAgICAgICkKICAgICAgICB0b29sX2lkcyA9IHsKICAgICAgICAgICAgbS5nZXQoInRvb2xfY2FsbF9pZCIpIGZvciBtIGluIG1lc3NhZ2VzIGlmIG0uZ2V0KCJyb2xlIikgPT0gInRvb2wiCiAgICAgICAgfQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoCiAgICAgICAgICAgIHtjYWxsWyJpZCJdIGZvciBjYWxsIGluIGFzc2lzdGFudF9jYWxsc1sidG9vbF9jYWxscyJdfSwKICAgICAgICAgICAgdG9vbF9pZHMsCiAgICAgICAgKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB1bml0dGVzdC5tYWluKCkK
+"""AgentRuntime 权限模式与确认机制的单元测试。"""
+import unittest
+
+from agent.runtime import PERMISSION_ASK, PERMISSION_FULL, AgentRuntime
+from agent.tools.registry import ToolRegistry
+from services.memory_service import ShortTermMemory
+
+
+class _ScriptedLLM:
+    def __init__(self, script):
+        self.script = list(script)
+        self.calls = []
+
+    def generate(self, messages, tools=None):
+        self.calls.append({"messages": list(messages), "tools": tools})
+        return self.script.pop(0)
+
+    def stream(self, messages):
+        r = self.generate(messages)
+        yield r.get("content") or ""
+
+    def stream_with_tools(self, messages, tools=None):
+        r = self.generate(messages, tools)
+        if r.get("tool_calls"):
+            yield {"type": "tool_calls", "tool_calls": r["tool_calls"]}
+        elif r.get("content"):
+            yield {"type": "content", "content": r["content"]}
+
+    def chat(self, messages):
+        return self.generate(messages).get("content") or ""
+
+
+def _registry_with_dangerous_tool():
+    reg = ToolRegistry()
+    # 危险工具：needs_confirmation 始终 True
+    exec_order = []
+    reg.register(
+        "rm_file", "删除文件",
+        {"type": "object", "properties": {"path": {"type": "string"}},
+         "required": ["path"]},
+        fn=lambda path, **kw: (exec_order.append(path), "已删除")[1],
+        needs_confirmation=True,
+    )
+    return reg
+
+
+class TestPermissionModes(unittest.TestCase):
+    def test_full_mode_executes_without_confirmation(self):
+        reg = _registry_with_dangerous_tool()
+        llm = _ScriptedLLM([
+            {"content": None, "tool_calls": [
+                {"name": "rm_file", "arguments": {"path": "a.txt"}}]},
+            {"content": "完成", "tool_calls": []},
+        ])
+        mem = ShortTermMemory(system_prompt="sys")
+        rt = AgentRuntime(llm=llm, registry=reg, memory=mem,
+                          permission_mode=PERMISSION_FULL)
+        result = rt.run("删除 a.txt")
+        self.assertEqual(result, "完成")
+        self.assertFalse(rt.has_pending())
+
+    def test_ask_mode_pauses_on_dangerous_tool(self):
+        reg = _registry_with_dangerous_tool()
+        llm = _ScriptedLLM([
+            {"content": None, "tool_calls": [
+                {"name": "rm_file", "arguments": {"path": "a.txt"}}]},
+        ])
+        mem = ShortTermMemory(system_prompt="sys")
+        rt = AgentRuntime(llm=llm, registry=reg, memory=mem,
+                          permission_mode=PERMISSION_ASK)
+        result = rt.run("删除 a.txt")
+        # 应返回「需要确认」文案而非执行
+        self.assertIn("确认", result)
+        self.assertTrue(rt.has_pending())
+
+    def test_resolve_pending_confirmed(self):
+        reg = _registry_with_dangerous_tool()
+        llm = _ScriptedLLM([
+            {"content": None, "tool_calls": [
+                {"name": "rm_file", "arguments": {"path": "a.txt"}}]},
+            {"content": "已删除", "tool_calls": []},
+        ])
+        mem = ShortTermMemory(system_prompt="sys")
+        rt = AgentRuntime(llm=llm, registry=reg, memory=mem,
+                          permission_mode=PERMISSION_ASK)
+        rt.run("删除 a.txt")
+        self.assertTrue(rt.has_pending())
+        # 用户确认后继续
+        result = rt.resolve_pending(confirmed=True)
+        self.assertEqual(result, "已删除")
+        self.assertFalse(rt.has_pending())
+
+    def test_resolve_pending_cancelled(self):
+        reg = _registry_with_dangerous_tool()
+        llm = _ScriptedLLM([
+            {"content": None, "tool_calls": [
+                {"name": "rm_file", "arguments": {"path": "a.txt"}}]},
+        ])
+        mem = ShortTermMemory(system_prompt="sys")
+        rt = AgentRuntime(llm=llm, registry=reg, memory=mem,
+                          permission_mode=PERMISSION_ASK)
+        rt.run("删除")
+        result = rt.resolve_pending(confirmed=False)
+        self.assertEqual(result, "已取消操作。")
+        self.assertFalse(rt.has_pending())
+
+    def test_forbidden_tool_rejected_even_full_mode(self):
+        reg = ToolRegistry()
+        reg.register(
+            "format_disk", "格式化磁盘",
+            {"type": "object", "properties": {}},
+            fn=lambda **kw: "已格式化",
+            forbidden_checker=lambda args: True,
+        )
+        llm = _ScriptedLLM([
+            {"content": None, "tool_calls": [
+                {"name": "format_disk", "arguments": {}}]},
+            {"content": "无法执行", "tool_calls": []},
+        ])
+        mem = ShortTermMemory(system_prompt="sys")
+        rt = AgentRuntime(llm=llm, registry=reg, memory=mem,
+                          permission_mode=PERMISSION_FULL)
+        result = rt.run("格式化")
+        self.assertEqual(result, "无法执行")
+
+    def test_batch_confirmation_lists_every_tool(self):
+        executed = []
+        reg = ToolRegistry()
+        reg.register(
+            "read_safe", "读取",
+            {"type": "object"},
+            fn=lambda **kw: executed.append("read") or "已读",
+        )
+        reg.register(
+            "delete_unsafe", "删除",
+            {"type": "object"},
+            fn=lambda **kw: executed.append("delete") or "已删",
+            needs_confirmation=True,
+        )
+        llm = _ScriptedLLM([
+            {"content": None, "tool_calls": [
+                {"name": "read_safe", "arguments": {}},
+                {"name": "delete_unsafe", "arguments": {}},
+            ]},
+            {"content": "完成", "tool_calls": []},
+        ])
+        rt = AgentRuntime(
+            llm=llm,
+            registry=reg,
+            memory=ShortTermMemory(system_prompt="sys"),
+            permission_mode="ask",
+        )
+        prompt = rt.run("执行两个工具")
+        self.assertIn("read_safe", prompt)
+        self.assertIn("delete_unsafe", prompt)
+        self.assertEqual(executed, [])
+
+        rt.resolve_pending(True)
+        self.assertEqual(executed, ["read", "delete"])
+
+    def test_forbidden_batch_records_result_for_every_call(self):
+        executed = []
+        reg = ToolRegistry()
+        reg.register(
+            "read_safe", "读取",
+            {"type": "object"},
+            fn=lambda **kw: executed.append("read") or "已读",
+        )
+        reg.register(
+            "format_disk", "格式化",
+            {"type": "object"},
+            fn=lambda **kw: executed.append("format") or "已格式化",
+            forbidden_checker=lambda args: True,
+        )
+        llm = _ScriptedLLM([
+            {"content": None, "tool_calls": [
+                {"name": "read_safe", "arguments": {}},
+                {"name": "format_disk", "arguments": {}},
+            ]},
+            {"content": "已拒绝", "tool_calls": []},
+        ])
+        memory = ShortTermMemory(system_prompt="sys")
+        rt = AgentRuntime(llm=llm, registry=reg, memory=memory)
+        rt.run("执行")
+        self.assertEqual(executed, [])
+        messages = memory.messages()
+        assistant_calls = next(
+            m for m in messages
+            if m.get("role") == "assistant" and m.get("tool_calls")
+        )
+        tool_ids = {
+            m.get("tool_call_id") for m in messages if m.get("role") == "tool"
+        }
+        self.assertEqual(
+            {call["id"] for call in assistant_calls["tool_calls"]},
+            tool_ids,
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

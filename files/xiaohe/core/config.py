@@ -1,1 +1,103 @@
-IiIiY29yZS9jb25maWcucHnvvJrlhajlsYDphY3nva7or7vlj5bkuI7pu5jorqTlgLzjgIIKCumbhuS4reeuoeeQhuaJgOacieWPr+mFjee9rumhue+8muaOpeWPo+WcsOWdgOOAgeaooeWei+WQjeOAgUFQSSBrZXkg562J44CCCue6puWumu+8mgogICAgLSDmjqXlj6PkuI4ga2V5IOeahOWAvOWdh+adpeiHqueOr+Wig+WPmOmHj++8iOeUsSBjb3JlLmVudiDms6jlhaXvvInvvIzmnKzmqKHlnZflj6rlgZror7vlj5YgKyDlm57pgIDpu5jorqTjgIIKICAgIC0ga2V5IOS4jiBiYXNlIOWwmuacquaPkOS+m+aXtui/lOWbnuWNoOS9jeWAvO+8jOS4jeWcqOatpOehrOe8lueggeecn+WunuWvhumSpeOAggoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKIyDpu5jorqTmjqXlj6PkuI7mqKHlnovvvIjmnrbmnoTmlofmoaMgNi4xIOiKgu+8iQpERUZBVUxUX0RFRVBTRUVLX0JBU0UgPSAiaHR0cHM6Ly9hcGkuZGVlcHNlZWsuY29tIgpERUZBVUxUX0RFRVBTRUVLX01PREVMID0gImRlZXBzZWVrLWNoYXQiCgojIOm7mOiupCBSZUFjdCDlvqrnjq/mnIDlpKfmraXmlbDvvIjlt6XlhbfosIPnlKjnmoTmnIDlpKflvoDov5Tova7mlbDvvIkKREVGQVVMVF9NQVhfSVRFUkFUSU9OUyA9IDUwCgojIOWQr+WKqOW/hemcgOeahOeOr+Wig+WPmOmHj++8iOaetuaehOaWh+ahoyA3LjEg6IqC77ya57y6IERFRVBTRUVLX0FQSV9LRVkg6ZyA5byV5a+86YWN572u77yJClJFUVVJUkVEX1NUQVJUID0gKCJERUVQU0VFS19BUElfS0VZIiwpCgoKZGVmIGRlZXBzZWVrX2FwaV9rZXkoKSAtPiBzdHI6CiAgICAiIiLov5Tlm54gRGVlcFNlZWsgQVBJIGtlee+8m+acqumFjee9ruaXtui/lOWbnuepuuWtl+espuS4suWNoOS9jeOAgiIiIgogICAgcmV0dXJuIG9zLmVudmlyb24uZ2V0KCJERUVQU0VFS19BUElfS0VZIiwgIiIpCgoKZGVmIGRlZXBzZWVrX2Jhc2UoKSAtPiBzdHI6CiAgICAiIiLov5Tlm54gRGVlcFNlZWsg5o6l5Y+j5Zyw5Z2A77yb55WZ56m65pe25Zue6YCA5Yiw6buY6K6k5Zyw5Z2A44CCIiIiCiAgICByZXR1cm4gb3MuZW52aXJvbi5nZXQoIkRFRVBTRUVLX0JBU0UiKSBvciBERUZBVUxUX0RFRVBTRUVLX0JBU0UKCgpkZWYgZGVlcHNlZWtfbW9kZWwoKSAtPiBzdHI6CiAgICAiIiLov5Tlm54gRGVlcFNlZWsg5qih5Z6L5ZCN77yb55WZ56m65pe25Zue6YCA5Yiw6buY6K6k5qih5Z6L44CCIiIiCiAgICByZXR1cm4gb3MuZW52aXJvbi5nZXQoIkRFRVBTRUVLX01PREVMIikgb3IgREVGQVVMVF9ERUVQU0VFS19NT0RFTAoKCmRlZiBtaXNzaW5nX3JlcXVpcmVkX3N0YXJ0KCkgLT4gbGlzdFtzdHJdOgogICAgIiIi6L+U5Zue44CM5ZCv5Yqo5b+F6ZyA5L2G5b2T5YmN57y65aSx44CN55qE546v5aKD5Y+Y6YeP6ZSu5YiX6KGo44CCIiIiCiAgICByZXR1cm4gW2tleSBmb3Iga2V5IGluIFJFUVVJUkVEX1NUQVJUIGlmIG5vdCBvcy5lbnZpcm9uLmdldChrZXkpXQoKCmRlZiBtYXhfaXRlcmF0aW9ucygpIC0+IGludDoKICAgICIiIui/lOWbniBSZUFjdCDlvqrnjq/mnIDlpKfmraXmlbDvvIjlj6/ooqvnjq/looPlj5jph48gWElBT0hFX01BWF9JVEVSQVRJT05TIOimhueblu+8ieOAgiIiIgogICAgcmF3ID0gb3MuZW52aXJvbi5nZXQoIlhJQU9IRV9NQVhfSVRFUkFUSU9OUyIpCiAgICBpZiByYXc6CiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXR1cm4gaW50KHJhdykKICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgcGFzcwogICAgcmV0dXJuIERFRkFVTFRfTUFYX0lURVJBVElPTlMKCgojID09PSBKU09OIOaooeWei+mFjee9ru+8iOiHquWumuS5iSBPcGVuQUkg5YW85a655o6l5Y+j77yJID09PQoKTU9ERUxTX0NPTkZJR19QQVRIID0gc3RyKFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50IC8gImNvbmZpZyIgLyAieGlhb2hlX21vZGVscy5qc29uIikKCgpkZWYgbG9hZF9tb2RlbHMocGF0aDogc3RyIHwgTm9uZSA9IE5vbmUpIC0+IGxpc3RbZGljdF06CiAgICAiIiLor7vlj5bmqKHlnovphY3nva4gSlNPTiDmlbDnu4TvvJvmlofku7bnvLrlpLHmiJbmoLzlvI/plJnor6/ml7bov5Tlm57nqbrliJfooajjgIIiIiIKICAgIHRhcmdldCA9IHBhdGggb3IgTU9ERUxTX0NPTkZJR19QQVRICiAgICB0cnk6CiAgICAgICAgd2l0aCBvcGVuKHRhcmdldCwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZGF0YSA9IGpzb24ubG9hZChmKQogICAgICAgIHJldHVybiBkYXRhIGlmIGlzaW5zdGFuY2UoZGF0YSwgbGlzdCkgZWxzZSBbXQogICAgZXhjZXB0IChPU0Vycm9yLCBWYWx1ZUVycm9yKToKICAgICAgICByZXR1cm4gW10KCgpkZWYgbW9kZWxfYXBpX2tleShtb2RlbHM6IGxpc3RbZGljdF0pIC0+IHN0cjoKICAgICIiIui/lOWbnummluS4quaooeWei+eahCBhcGlLZXnvvJvmnKrphY3nva7ml7blm57okL3liLDnjq/looPlj5jph4/jgIIiIiIKICAgIGlmIG1vZGVsczoKICAgICAgICBrZXkgPSBtb2RlbHNbMF0uZ2V0KCJhcGlLZXkiLCAiIikKICAgICAgICBpZiBrZXk6CiAgICAgICAgICAgIHJldHVybiBrZXkKICAgIHJldHVybiBvcy5lbnZpcm9uLmdldCgiREVFUFNFRUtfQVBJX0tFWSIsICIiKQoKCmRlZiBtb2RlbF9iYXNlX3VybChtb2RlbHM6IGxpc3RbZGljdF0pIC0+IHN0cjoKICAgICIiIui/lOWbnummluS4quaooeWei+eahCB1cmzvvJvmnKrphY3nva7ml7blm57okL3liLDpu5jorqTlnLDlnYDjgIIiIiIKICAgIGlmIG1vZGVscyBhbmQgbW9kZWxzWzBdLmdldCgidXJsIik6CiAgICAgICAgcmV0dXJuIG1vZGVsc1swXVsidXJsIl0KICAgIHJldHVybiBkZWVwc2Vla19iYXNlKCkKCgpkZWYgbW9kZWxfbmFtZShtb2RlbHM6IGxpc3RbZGljdF0pIC0+IHN0cjoKICAgICIiIui/lOWbnummluS4quaooeWei+eahCBuYW1l77yI57y655yB55SoIGlk77yJ77yb5pyq6YWN572u5pe25Zue6JC95Yiw6buY6K6k5qih5Z6L44CCIiIiCiAgICBpZiBtb2RlbHM6CiAgICAgICAgZmlyc3QgPSBtb2RlbHNbMF0KICAgICAgICByZXR1cm4gZmlyc3QuZ2V0KCJuYW1lIikgb3IgZmlyc3QuZ2V0KCJpZCIpIG9yIGRlZXBzZWVrX21vZGVsKCkKICAgIHJldHVybiBkZWVwc2Vla19tb2RlbCgpCgoKZGVmIG1vZGVsX2NvbmZpZygpIC0+IGRpY3Q6CiAgICAiIiLov5Tlm57pppbpgInmqKHlnovnmoQgYXBpX2tleS9iYXNlX3VybC9tb2RlbCDkuInlhYPnu4TvvIzkvpvlhaXlj6Poo4XphY0gTExN44CCIiIiCiAgICBtb2RlbHMgPSBsb2FkX21vZGVscygpCiAgICByZXR1cm4gewogICAgICAgICJhcGlfa2V5IjogbW9kZWxfYXBpX2tleShtb2RlbHMpLAogICAgICAgICJiYXNlX3VybCI6IG1vZGVsX2Jhc2VfdXJsKG1vZGVscyksCiAgICAgICAgIm1vZGVsIjogbW9kZWxfbmFtZShtb2RlbHMpLAogICAgfQo=
+"""core/config.py：全局配置读取与默认值。
+
+集中管理所有可配置项：接口地址、模型名、API key 等。
+约定：
+    - 接口与 key 的值均来自环境变量（由 core.env 注入），本模块只做读取 + 回退默认。
+    - key 与 base 尚未提供时返回占位值，不在此硬编码真实密钥。
+"""
+from __future__ import annotations
+
+import json
+import os
+from pathlib import Path
+
+# 默认接口与模型（架构文档 6.1 节）
+DEFAULT_DEEPSEEK_BASE = "https://api.deepseek.com"
+DEFAULT_DEEPSEEK_MODEL = "deepseek-chat"
+
+# 默认 ReAct 循环最大步数（工具调用的最大往返轮数）
+DEFAULT_MAX_ITERATIONS = 50
+
+# 启动必需的环境变量（架构文档 7.1 节：缺 DEEPSEEK_API_KEY 需引导配置）
+REQUIRED_START = ("DEEPSEEK_API_KEY",)
+
+
+def deepseek_api_key() -> str:
+    """返回 DeepSeek API key；未配置时返回空字符串占位。"""
+    return os.environ.get("DEEPSEEK_API_KEY", "")
+
+
+def deepseek_base() -> str:
+    """返回 DeepSeek 接口地址；留空时回退到默认地址。"""
+    return os.environ.get("DEEPSEEK_BASE") or DEFAULT_DEEPSEEK_BASE
+
+
+def deepseek_model() -> str:
+    """返回 DeepSeek 模型名；留空时回退到默认模型。"""
+    return os.environ.get("DEEPSEEK_MODEL") or DEFAULT_DEEPSEEK_MODEL
+
+
+def missing_required_start() -> list[str]:
+    """返回「启动必需但当前缺失」的环境变量键列表。"""
+    return [key for key in REQUIRED_START if not os.environ.get(key)]
+
+
+def max_iterations() -> int:
+    """返回 ReAct 循环最大步数（可被环境变量 XIAOHE_MAX_ITERATIONS 覆盖）。"""
+    raw = os.environ.get("XIAOHE_MAX_ITERATIONS")
+    if raw:
+        try:
+            return int(raw)
+        except ValueError:
+            pass
+    return DEFAULT_MAX_ITERATIONS
+
+
+# === JSON 模型配置（自定义 OpenAI 兼容接口） ===
+
+MODELS_CONFIG_PATH = str(Path(__file__).resolve().parent.parent / "config" / "xiaohe_models.json")
+
+
+def load_models(path: str | None = None) -> list[dict]:
+    """读取模型配置 JSON 数组；文件缺失或格式错误时返回空列表。"""
+    target = path or MODELS_CONFIG_PATH
+    try:
+        with open(target, encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, list) else []
+    except (OSError, ValueError):
+        return []
+
+
+def model_api_key(models: list[dict]) -> str:
+    """返回首个模型的 apiKey；未配置时回落到环境变量。"""
+    if models:
+        key = models[0].get("apiKey", "")
+        if key:
+            return key
+    return os.environ.get("DEEPSEEK_API_KEY", "")
+
+
+def model_base_url(models: list[dict]) -> str:
+    """返回首个模型的 url；未配置时回落到默认地址。"""
+    if models and models[0].get("url"):
+        return models[0]["url"]
+    return deepseek_base()
+
+
+def model_name(models: list[dict]) -> str:
+    """返回首个模型的 name（缺省用 id）；未配置时回落到默认模型。"""
+    if models:
+        first = models[0]
+        return first.get("name") or first.get("id") or deepseek_model()
+    return deepseek_model()
+
+
+def model_config() -> dict:
+    """返回首选模型的 api_key/base_url/model 三元组，供入口装配 LLM。"""
+    models = load_models()
+    return {
+        "api_key": model_api_key(models),
+        "base_url": model_base_url(models),
+        "model": model_name(models),
+    }

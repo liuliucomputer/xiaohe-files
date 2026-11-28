@@ -1,1 +1,68 @@
-IiIiY29yZS5jb25maWcg5LitIEpTT04g5qih5Z6L6YWN572u6K+75Y+W55qE5Y2V5YWD5rWL6K+V44CCIiIiCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHVuaXR0ZXN0Cgpmcm9tIGNvcmUgaW1wb3J0IGNvbmZpZwoKCmNsYXNzIFRlc3RNb2RlbENvbmZpZyh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgc2V0VXAoc2VsZik6CiAgICAgICAgc2VsZi5fc2F2ZWQgPSB7azogb3MuZW52aXJvbi5nZXQoaykgZm9yIGsgaW4KICAgICAgICAgICAgICAgICAgICAgICAoIkRFRVBTRUVLX0FQSV9LRVkiLCAiREVFUFNFRUtfQkFTRSIsICJERUVQU0VFS19NT0RFTCIpfQogICAgICAgIGZvciBrZXkgaW4gc2VsZi5fc2F2ZWQ6CiAgICAgICAgICAgIG9zLmVudmlyb24ucG9wKGtleSwgTm9uZSkKCiAgICBkZWYgdGVhckRvd24oc2VsZik6CiAgICAgICAgZm9yIGtleSwgdmFsdWUgaW4gc2VsZi5fc2F2ZWQuaXRlbXMoKToKICAgICAgICAgICAgaWYgdmFsdWUgaXMgTm9uZToKICAgICAgICAgICAgICAgIG9zLmVudmlyb24ucG9wKGtleSwgTm9uZSkKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIG9zLmVudmlyb25ba2V5XSA9IHZhbHVlCgogICAgZGVmIF93cml0ZV9tb2RlbHMoc2VsZiwgZGF0YSk6CiAgICAgICAgdG1wID0gdGVtcGZpbGUuTmFtZWRUZW1wb3JhcnlGaWxlKAogICAgICAgICAgICBtb2RlPSJ3Iiwgc3VmZml4PSIuanNvbiIsIGRlbGV0ZT1GYWxzZSwgZW5jb2Rpbmc9InV0Zi04IikKICAgICAgICBqc29uLmR1bXAoZGF0YSwgdG1wLCBlbnN1cmVfYXNjaWk9RmFsc2UpCiAgICAgICAgdG1wLmNsb3NlKCkKICAgICAgICBzZWxmLmFkZENsZWFudXAob3MudW5saW5rLCB0bXAubmFtZSkKICAgICAgICByZXR1cm4gdG1wLm5hbWUKCiAgICBkZWYgdGVzdF9sb2FkX21vZGVsc19wYXJzZXNfanNvbl9hcnJheShzZWxmKToKICAgICAgICBwYXRoID0gc2VsZi5fd3JpdGVfbW9kZWxzKFsKICAgICAgICAgICAgeyJpZCI6ICJtMSIsICJuYW1lIjogIm0xIiwgInVybCI6ICJodHRwczovL2FwaS5leGFtcGxlLmNvbS92MSIsCiAgICAgICAgICAgICAiYXBpS2V5IjogInNrLXRlc3QifQogICAgICAgIF0pCiAgICAgICAgbW9kZWxzID0gY29uZmlnLmxvYWRfbW9kZWxzKHBhdGgpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4obW9kZWxzKSwgMSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG1vZGVsc1swXVsiaWQiXSwgIm0xIikKCiAgICBkZWYgdGVzdF9sb2FkX21vZGVsc19taXNzaW5nX2ZpbGVfcmV0dXJuc19lbXB0eShzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNvbmZpZy5sb2FkX21vZGVscygiL25vL3N1Y2gvbW9kZWxzLmpzb24iKSwgW10pCgogICAgZGVmIHRlc3RfbG9hZF9tb2RlbHNfaW52YWxpZF9qc29uX3JldHVybnNfZW1wdHkoc2VsZik6CiAgICAgICAgd2l0aCB0ZW1wZmlsZS5OYW1lZFRlbXBvcmFyeUZpbGUoCiAgICAgICAgICAgICAgICBtb2RlPSJ3Iiwgc3VmZml4PSIuanNvbiIsIGRlbGV0ZT1GYWxzZSwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZSgibm90IGpzb24iKQogICAgICAgICAgICBwYXRoID0gZi5uYW1lCiAgICAgICAgc2VsZi5hZGRDbGVhbnVwKG9zLnVubGluaywgcGF0aCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNvbmZpZy5sb2FkX21vZGVscyhwYXRoKSwgW10pCgogICAgZGVmIHRlc3RfbW9kZWxfZmllbGRzX2Zyb21fanNvbihzZWxmKToKICAgICAgICBwYXRoID0gc2VsZi5fd3JpdGVfbW9kZWxzKFsKICAgICAgICAgICAgeyJpZCI6ICJtMSIsICJuYW1lIjogIm0xIiwgInVybCI6ICJodHRwczovL2FwaS5leGFtcGxlLmNvbS92MSIsCiAgICAgICAgICAgICAiYXBpS2V5IjogInNrLXRlc3QifQogICAgICAgIF0pCiAgICAgICAgbW9kZWxzID0gY29uZmlnLmxvYWRfbW9kZWxzKHBhdGgpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChjb25maWcubW9kZWxfYXBpX2tleShtb2RlbHMpLCAic2stdGVzdCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChjb25maWcubW9kZWxfYmFzZV91cmwobW9kZWxzKSwgImh0dHBzOi8vYXBpLmV4YW1wbGUuY29tL3YxIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNvbmZpZy5tb2RlbF9uYW1lKG1vZGVscyksICJtMSIpCgogICAgZGVmIHRlc3RfbW9kZWxfbmFtZV9mYWxsc19iYWNrX3RvX2lkKHNlbGYpOgogICAgICAgIG1vZGVscyA9IFt7ImlkIjogIm0yIiwgIm5hbWUiOiAiIiwgInVybCI6ICJ1IiwgImFwaUtleSI6ICJrIn1dCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChjb25maWcubW9kZWxfbmFtZShtb2RlbHMpLCAibTIiKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB1bml0dGVzdC5tYWluKCkK
+"""core.config 中 JSON 模型配置读取的单元测试。"""
+import json
+import os
+import tempfile
+import unittest
+
+from core import config
+
+
+class TestModelConfig(unittest.TestCase):
+    def setUp(self):
+        self._saved = {k: os.environ.get(k) for k in
+                       ("DEEPSEEK_API_KEY", "DEEPSEEK_BASE", "DEEPSEEK_MODEL")}
+        for key in self._saved:
+            os.environ.pop(key, None)
+
+    def tearDown(self):
+        for key, value in self._saved.items():
+            if value is None:
+                os.environ.pop(key, None)
+            else:
+                os.environ[key] = value
+
+    def _write_models(self, data):
+        tmp = tempfile.NamedTemporaryFile(
+            mode="w", suffix=".json", delete=False, encoding="utf-8")
+        json.dump(data, tmp, ensure_ascii=False)
+        tmp.close()
+        self.addCleanup(os.unlink, tmp.name)
+        return tmp.name
+
+    def test_load_models_parses_json_array(self):
+        path = self._write_models([
+            {"id": "m1", "name": "m1", "url": "https://api.example.com/v1",
+             "apiKey": "sk-test"}
+        ])
+        models = config.load_models(path)
+        self.assertEqual(len(models), 1)
+        self.assertEqual(models[0]["id"], "m1")
+
+    def test_load_models_missing_file_returns_empty(self):
+        self.assertEqual(config.load_models("/no/such/models.json"), [])
+
+    def test_load_models_invalid_json_returns_empty(self):
+        with tempfile.NamedTemporaryFile(
+                mode="w", suffix=".json", delete=False, encoding="utf-8") as f:
+            f.write("not json")
+            path = f.name
+        self.addCleanup(os.unlink, path)
+        self.assertEqual(config.load_models(path), [])
+
+    def test_model_fields_from_json(self):
+        path = self._write_models([
+            {"id": "m1", "name": "m1", "url": "https://api.example.com/v1",
+             "apiKey": "sk-test"}
+        ])
+        models = config.load_models(path)
+        self.assertEqual(config.model_api_key(models), "sk-test")
+        self.assertEqual(config.model_base_url(models), "https://api.example.com/v1")
+        self.assertEqual(config.model_name(models), "m1")
+
+    def test_model_name_falls_back_to_id(self):
+        models = [{"id": "m2", "name": "", "url": "u", "apiKey": "k"}]
+        self.assertEqual(config.model_name(models), "m2")
+
+
+if __name__ == "__main__":
+    unittest.main()

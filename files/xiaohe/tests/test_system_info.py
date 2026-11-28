@@ -1,1 +1,22 @@
-IiIi57O757uf5L+h5oGv5bel5YW355qE5Y2V5YWD5rWL6K+V44CCIiIiCmltcG9ydCB1bml0dGVzdAoKZnJvbSBhZ2VudC50b29scyBpbXBvcnQgc3lzdGVtX2luZm8KCgpjbGFzcyBUZXN0U3lzdGVtSW5mbyh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9yZXR1cm5zX3N5c3RlbV9pbmZvKHNlbGYpOgogICAgICAgIHJlc3VsdCA9IHN5c3RlbV9pbmZvLnJ1bigpCiAgICAgICAgc2VsZi5hc3NlcnRJc0luc3RhbmNlKHJlc3VsdCwgc3RyKQogICAgICAgICMg5bqU5YyF5ZCr5YWz6ZSu5a2X5q61CiAgICAgICAgc2VsZi5hc3NlcnRJbigi57O757ufIiwgcmVzdWx0KQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIlB5dGhvbiIsIHJlc3VsdCkKCiAgICBkZWYgdGVzdF9oYXNfc2NoZW1hKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc3lzdGVtX2luZm8uTkFNRSwgInN5c3RlbV9pbmZvIikKICAgICAgICBzZWxmLmFzc2VydElzSW5zdGFuY2Uoc3lzdGVtX2luZm8uUEFSQU1FVEVSUywgZGljdCkKICAgICAgICBzZWxmLmFzc2VydEluKCJ0eXBlIiwgc3lzdGVtX2luZm8uUEFSQU1FVEVSUykKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdW5pdHRlc3QubWFpbigpCg==
+"""系统信息工具的单元测试。"""
+import unittest
+
+from agent.tools import system_info
+
+
+class TestSystemInfo(unittest.TestCase):
+    def test_returns_system_info(self):
+        result = system_info.run()
+        self.assertIsInstance(result, str)
+        # 应包含关键字段
+        self.assertIn("系统", result)
+        self.assertIn("Python", result)
+
+    def test_has_schema(self):
+        self.assertEqual(system_info.NAME, "system_info")
+        self.assertIsInstance(system_info.PARAMETERS, dict)
+        self.assertIn("type", system_info.PARAMETERS)
+
+
+if __name__ == "__main__":
+    unittest.main()

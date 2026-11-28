@@ -1,1 +1,108 @@
-IyDlsI/kvZXvvIh4aWFvaGXvvInigJQg5pWZ5a2m6aG555uuCgrlpb3or77kvJjpgInjgIzlsI/kvZXjgI3vvJrkuIDkuKogV2luZG93cyDmoYzpnaLmmbrog73liqnmiYvvvIzln7rkuo4gUHlTaWRlNiArIExMTe+8iERlZXBTZWVr77yMT3BlbkFJIOWFvOWuue+8ieWunueOsO+8jOaUr+aMgeaWh+Wtl+i/nue7reWvueivneOAgWZ1bmN0aW9uIGNhbGxpbmcg5bel5YW36LCD55So44CB6ZW/5pyf6K6w5b+G5LiO5p2D6ZmQ5o6n5Yi244CCCgojIyDkuIDjgIHpobnnm67nu5PmnoQKCmBgYAp4aWFvaGUvCuKUnOKUgOKUgCBhcHAvICAgICAgICAgICAgICAgIyDlhaXlj6MgKyDooajnjrDlsYLvvIhQeVNpZGU2IEdVSe+8iQrilIIgICDilJTilIDilIAgdWkvICAgICAgICAgICAgIyAgIOiBiuWkqeeql+OAgei+k+WFpeWMuuOAgeS4u+mimOOAgU1hcmtkb3duIOa4suafk+OAgeWQjuWPsCBXb3JrZXIK4pSc4pSA4pSAIHNlcnZpY2VzLyAgICAgICAgICAjIOS4muWKoee8luaOkuWxgu+8iENoYXRTZXJ2aWNl44CB55+t5pyfL+mVv+acn+iusOW/hu+8iQrilJzilIDilIAgYWdlbnQvICAgICAgICAgICAgICMgQWdlbnQg5bGC77yIUmVBY3Qg6L+Q6KGM5pe244CB5o+Q56S66K+N44CB5bel5YW35rOo5YaM6KGo77yJCuKUgiAgIOKUlOKUgOKUgCB0b29scy8gICAgICAgICAjICAg5YaF572u5bel5YW377yI5paH5Lu26K+75YaZ44CB55So5oi35L+h5oGv44CB57O757uf5L+h5oGv44CB6ISa5pys5omn6KGM44CB5a6J5YWo5YiG57qn77yJCuKUnOKUgOKUgCBhYmlsaXRpZXMvICAgICAgICAgIyDog73lipvpgILphY3lsYLvvIhMTE0gLyBNQ1AgLyBBU1IgLyBUVFMg562J5oq96LGh5o6l5Y+j5LiO5a6e546w77yJCuKUnOKUgOKUgCBjb3JlLyAgICAgICAgICAgICAgIyDln7rnoYDorr7mlr3lsYLvvIjphY3nva7jgIHnjq/looPlj5jph4/jgIHkuovku7bjgIHml6Xlv5fjgIHlr4bpkqXvvIkK4pSc4pSA4pSAIHN0b3JhZ2UvICAgICAgICAgICAjIOaMgeS5heWMluWxgu+8iFNRTGl0Ze+8iQrilJzilIDilIAgY29uZmlnLyAgICAgICAgICAgICMg6YWN572u5qih5p2/77yILmVudi5leGFtcGxl44CBeGlhb2hlX21jcC5leGFtcGxlLmpzb27vvIkK4pSc4pSA4pSAIHNjcmlwdHMvICAgICAgICAgICAjIOWQr+WKqOiEmuacrO+8iGNoYXRfdWkucHkg562J77yJCuKUnOKUgOKUgCB0ZXN0cy8gICAgICAgICAgICAgIyDljZXlhYPmtYvor5XvvIh1bml0dGVzdO+8iQrilJzilIDilIAgQVJDSElURUNUVVJFLm1kICAgICAgICAgICAgICMg5p625p6E6K6+6K6h5paH5qGjCuKUnOKUgOKUgCBERVZFTE9QTUVOVF9DT05TVElUVVRJT04ubWQgIyDlvIDlj5Hop4TliJnvvIhUREQgLyDlop7ph48gLyDkvY7ogKblkIjnrYnvvIkK4pSc4pSA4pSAIHB5cHJvamVjdC50b21sICAgICAgICAgICAgICAjIOmhueebruWFg+aVsOaNruS4juS+nei1lgrilJTilIDilIAgcmVxdWlyZW1lbnRzLnR4dCAgICAgICAgICAgICMg5L6d6LWW6ZSB5a6a5riF5Y2VCmBgYAoKPiDor7TmmI7vvJpgYWJpbGl0aWVzL2Ag5LiOIGBhZ2VudC90b29scy9gIOS4i+mDqOWIhuaWh+S7tuS4uuaetuaehOmihOeVmeeahCoq56m65Y2g5L2N6aqo5p62KirvvIjku4XmqKHlnZcgZG9jc3RyaW5n77yJ77yM55So5LqO5bGV546w5a6M5pW06K6+6K6h5YWo6LKM77yM5bCa5pyq5a6e546w44CCCgojIyDkuozjgIHnjq/looPlh4blpIfvvIhQeXRob24gMy4xMCvvvIkKCmBgYGJhc2gKIyAxLiDliJvlu7romZrmi5/njq/looMKcHl0aG9uIC1tIHZlbnYgLnZlbnYKCiMgMi4g5r+A5rS777yIV2luZG93cyBHaXQgQmFzaCAvIENNRCAvIFBvd2VyU2hlbGwg6KeB5LiL77yJCiMgICAgR2l0IEJhc2g6ICBzb3VyY2UgLnZlbnYvU2NyaXB0cy9hY3RpdmF0ZQojICAgIENNRDogICAgICAgLnZlbnZcU2NyaXB0c1xhY3RpdmF0ZS5iYXQKIyAgICBQb3dlclNoZWxsOi52ZW52XFNjcmlwdHNcQWN0aXZhdGUucHMxCgojIDMuIOWuieijheS+nei1lgpwaXAgaW5zdGFsbCAtciByZXF1aXJlbWVudHMudHh0CmBgYAoKPiDoi6Xlronoo4XovoPmhaLvvIzlj6/liqDlm73lhoXplZzlg4/vvJpgcGlwIGluc3RhbGwgLXIgcmVxdWlyZW1lbnRzLnR4dCAtaSBodHRwczovL21pcnJvcnMuYWxpeXVuLmNvbS9weXBpL3NpbXBsZS9gCgojIyDkuInjgIHphY3nva4gQVBJIEtlee+8iOW/hemcgO+8iQoK5pys6aG555uuKirkuI3lhoXnva7ku7vkvZXlr4bpkqUqKu+8jOaUr+aMgeS4pOenjemFjee9ruaWueW8j++8iOS8mOWFiOivu+esrOS4gOenje+8ie+8mgoKKirmlrnlvI/kuIDvvJpKU09OIOaooeWei+mFjee9ru+8iOaOqOiNkO+8jOaUr+aMgeiHquWumuS5iSBPcGVuQUkg5YW85a655o6l5Y+j77yJKioKCmBgYGJhc2gKY3AgY29uZmlnL3hpYW9oZV9tb2RlbHMuZXhhbXBsZS5qc29uIGNvbmZpZy94aWFvaGVfbW9kZWxzLmpzb24KYGBgCgrnvJbovpEgYGNvbmZpZy94aWFvaGVfbW9kZWxzLmpzb25g77yM5aGr5YWl5L2g6Ieq5bex55qE5o6l5Y+j5LiOIGtlee+8mgoKYGBgClsKICB7CiAgICAiaWQiOiAi5qih5Z6LSUQiLAogICAgIm5hbWUiOiAi5pi+56S65ZCN56ewIiwKICAgICJ1cmwiOiAiaHR0cHM6Ly/kvaDnmoTmjqXlj6MvdjEiLAogICAgImFwaUtleSI6ICLkvaDnmoTnnJ/lrp5rZXkiCiAgfQpdCmBgYAoKKirmlrnlvI/kuozvvJrnjq/looPlj5jph4/vvIjlhbzlrrnml6fphY3nva7vvIkqKgoKYGBgYmFzaApjcCBjb25maWcvLmVudi5leGFtcGxlIC5lbnYKYGBgCgrnvJbovpEgYC5lbnZg77yM5aGr5YWlIGBERUVQU0VFS19BUElfS0VZYCAvIGBERUVQU0VFS19CQVNFYCAvIGBERUVQU0VFS19NT0RFTGDjgIIKCj4g4pqg77iPIGBjb25maWcveGlhb2hlX21vZGVscy5qc29uYCDkuI4gYC5lbnZgIOmDveW3suiiqyBgLmdpdGlnbm9yZWAg5o6S6Zmk77yM6K+35Yu/5o+Q5Lqk5oiW5YiG5Lqr57uZ5LuW5Lq644CCCgojIyDlm5vjgIHov5DooYwKCmBgYGJhc2gKIyDlkK/liqjlm77lvaLnlYzpnaLogYrlpKnnqpflj6PvvIjpu5jorqTmtYXoibLkuLvpopjvvIkKcHl0aG9uIHNjcmlwdHMvY2hhdF91aS5weQoKIyDmt7HoibLkuLvpopgKcHl0aG9uIHNjcmlwdHMvY2hhdF91aS5weSAtLWRhcmsKCiMg5ZG95Luk6KGM6L+e57ut5a+56K+d77yI5pegIEdVSe+8iQpweXRob24gc2NyaXB0cy9jaGF0X2NsaS5weQpgYGAKCiMjIOS6lOOAgei/kOihjOa1i+ivlQoKYGBgYmFzaApweXRob24gLW0gdW5pdHRlc3QgZGlzY292ZXIgLXMgdGVzdHMKYGBgCgojIyDlha3jgIHmoLjlv4Pog73lipvmpoLop4gKCnwg6IO95YqbIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18Cnwg5paH5a2X6L+e57ut5a+56K+dIHwgYFNob3J0VGVybU1lbW9yeWAg57u05oqk5aSa6L2u5LiK5LiL5paH77yM5rWB5byP5Zue5aSNIHwKfCBmdW5jdGlvbiBjYWxsaW5nIHwgYEFnZW50UnVudGltZWAg5a6e546wIFJlQWN0IOW+queOr++8jOaooeWei+iHquS4u+iwg+eUqOW3peWFtyB8Cnwg6ZW/5pyf6K6w5b+GIHwgU1FMaXRlIOaMgeS5heWMlu+8jOaooeWei+WcqOWQiOmAguaXtuacuuiwg+eUqCBgc2F2ZV91c2VyX2luZm9gIOiusOW/huS4quS6uuS/oeaBryB8Cnwg5p2D6ZmQ5qih5byPIHwg44CM6K+35rGC5om55YeG44CNL+OAjOWujOWFqOiuv+mXruOAjeS4pOaho++8m+ehruiupOWJjemAkOmhueWxleekuuaVtOaJueW3peWFt+iwg+eUqCB8Cnwg6ISa5pys5a6J5YWo5YiG57qnIHwgUHl0aG9uIOS9v+eUqCBBU1Qg5L+d5a6I5YiG57qn77ybUG93ZXJTaGVsbCDmjIkgc2FmZSAvIGRhbmdlcm91cyAvIGZvcmJpZGRlbiDkuInmoaMgfAp8IOaWh+S7tui+ueeVjCB8IOaWh+S7tuW3peWFt+S7heiuv+mXrumhueebruWFgeiuuOebruW9le+8jOW5tuaLkue7nSBgLmVudmDjgIHlr4bpkqXlkozorrDlv4bmlbDmja7lupMgfAoK5pu05aSa5a6e546w57uG6IqC6K+m6KeBIGBBUkNISVRFQ1RVUkUubWRg44CCCg==
+# 小何（xiaohe）— 教学项目
+
+好课优选「小何」：一个 Windows 桌面智能助手，基于 PySide6 + LLM（DeepSeek，OpenAI 兼容）实现，支持文字连续对话、function calling 工具调用、长期记忆与权限控制。
+
+## 一、项目结构
+
+```
+xiaohe/
+├── app/               # 入口 + 表现层（PySide6 GUI）
+│   └── ui/            #   聊天窗、输入区、主题、Markdown 渲染、后台 Worker
+├── services/          # 业务编排层（ChatService、短期/长期记忆）
+├── agent/             # Agent 层（ReAct 运行时、提示词、工具注册表）
+│   └── tools/         #   内置工具（文件读写、用户信息、系统信息、脚本执行、安全分级）
+├── abilities/         # 能力适配层（LLM / MCP / ASR / TTS 等抽象接口与实现）
+├── core/              # 基础设施层（配置、环境变量、事件、日志、密钥）
+├── storage/           # 持久化层（SQLite）
+├── config/            # 配置模板（.env.example、xiaohe_mcp.example.json）
+├── scripts/           # 启动脚本（chat_ui.py 等）
+├── tests/             # 单元测试（unittest）
+├── ARCHITECTURE.md             # 架构设计文档
+├── DEVELOPMENT_CONSTITUTION.md # 开发规则（TDD / 增量 / 低耦合等）
+├── pyproject.toml              # 项目元数据与依赖
+└── requirements.txt            # 依赖锁定清单
+```
+
+> 说明：`abilities/` 与 `agent/tools/` 下部分文件为架构预留的**空占位骨架**（仅模块 docstring），用于展现完整设计全貌，尚未实现。
+
+## 二、环境准备（Python 3.10+）
+
+```bash
+# 1. 创建虚拟环境
+python -m venv .venv
+
+# 2. 激活（Windows Git Bash / CMD / PowerShell 见下）
+#    Git Bash:  source .venv/Scripts/activate
+#    CMD:       .venv\Scripts\activate.bat
+#    PowerShell:.venv\Scripts\Activate.ps1
+
+# 3. 安装依赖
+pip install -r requirements.txt
+```
+
+> 若安装较慢，可加国内镜像：`pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple/`
+
+## 三、配置 API Key（必需）
+
+本项目**不内置任何密钥**，支持两种配置方式（优先读第一种）：
+
+**方式一：JSON 模型配置（推荐，支持自定义 OpenAI 兼容接口）**
+
+```bash
+cp config/xiaohe_models.example.json config/xiaohe_models.json
+```
+
+编辑 `config/xiaohe_models.json`，填入你自己的接口与 key：
+
+```
+[
+  {
+    "id": "模型ID",
+    "name": "显示名称",
+    "url": "https://你的接口/v1",
+    "apiKey": "你的真实key"
+  }
+]
+```
+
+**方式二：环境变量（兼容旧配置）**
+
+```bash
+cp config/.env.example .env
+```
+
+编辑 `.env`，填入 `DEEPSEEK_API_KEY` / `DEEPSEEK_BASE` / `DEEPSEEK_MODEL`。
+
+> ⚠️ `config/xiaohe_models.json` 与 `.env` 都已被 `.gitignore` 排除，请勿提交或分享给他人。
+
+## 四、运行
+
+```bash
+# 启动图形界面聊天窗口（默认浅色主题）
+python scripts/chat_ui.py
+
+# 深色主题
+python scripts/chat_ui.py --dark
+
+# 命令行连续对话（无 GUI）
+python scripts/chat_cli.py
+```
+
+## 五、运行测试
+
+```bash
+python -m unittest discover -s tests
+```
+
+## 六、核心能力概览
+
+| 能力 | 说明 |
+|------|------|
+| 文字连续对话 | `ShortTermMemory` 维护多轮上下文，流式回复 |
+| function calling | `AgentRuntime` 实现 ReAct 循环，模型自主调用工具 |
+| 长期记忆 | SQLite 持久化，模型在合适时机调用 `save_user_info` 记忆个人信息 |
+| 权限模式 | 「请求批准」/「完全访问」两档；确认前逐项展示整批工具调用 |
+| 脚本安全分级 | Python 使用 AST 保守分级；PowerShell 按 safe / dangerous / forbidden 三档 |
+| 文件边界 | 文件工具仅访问项目允许目录，并拒绝 `.env`、密钥和记忆数据库 |
+
+更多实现细节详见 `ARCHITECTURE.md`。

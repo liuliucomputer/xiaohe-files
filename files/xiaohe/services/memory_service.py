@@ -1,1 +1,158 @@
-IiIic2VydmljZXMvbWVtb3J5X3NlcnZpY2UucHnvvJrplb/mnJ/orrDlv4YgKyDnn63mnJ/orrDlv4bjgIIKClNob3J0VGVybU1lbW9yee+8muS8muivnea2iOaBr+WIl+ihqO+8iOWkmui9rui/nue7reWvueivne+8ieOAggpMb25nVGVybU1lbW9yee+8mlNRTGl0ZSDmjIHkuYXljJbnmoTnlKjmiLfkuKrkurrkv6Hmga8v5Lmg5oOv44CCCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgY29weQppbXBvcnQganNvbgpmcm9tIHR5cGluZyBpbXBvcnQgTGlzdCwgT3B0aW9uYWwKCmZyb20gc3RvcmFnZS5zcWxpdGUgaW1wb3J0IFNRTGl0ZVN0b3JlCgoKY2xhc3MgU2hvcnRUZXJtTWVtb3J5OgogICAgIiIi55+t5pyf6K6w5b+G77ya57u05oqkIE9wZW5BSSDmoLzlvI/nmoTkvJror53mtojmga/liJfooajjgIIKCiAgICDop4TliJnvvIjmnrbmnoTmlofmoaMgNi4zIOiKgu+8ie+8mgogICAgICAgIC0g5Yid5aeL5Li6IFt7InJvbGUiOiAic3lzdGVtIiwgImNvbnRlbnQiOiBzeXN0ZW1fcHJvbXB0fV3jgIIKICAgICAgICAtIOWbuuWumuS/neeVmSBzeXN0ZW0g5raI5oGv5LiO56ys5LiA5p2h55So5oi35raI5oGv77yI5Y6f5aeL6ZyA5rGC6ZSa54K577yJ44CCCiAgICAgICAgLSBtYXhfbWVzc2FnZXMgLyBtYXhfY2hhcnMg5Y+M6aKE566X6KOB5Ymq77yM5LuO5pyA5paw5b6A5Zue5L+d55WZ44CCCiAgICAiIiIKCiAgICBkZWYgX19pbml0X18oCiAgICAgICAgc2VsZiwKICAgICAgICBzeXN0ZW1fcHJvbXB0OiBzdHIsCiAgICAgICAgbWF4X21lc3NhZ2VzOiBpbnQgPSA2MCwKICAgICAgICBtYXhfY2hhcnM6IGludCA9IDYwMDAwLAogICAgKSAtPiBOb25lOgogICAgICAgIHNlbGYuX3N5c3RlbV9wcm9tcHQgPSBzeXN0ZW1fcHJvbXB0CiAgICAgICAgc2VsZi5fbWF4X21lc3NhZ2VzID0gbWF4X21lc3NhZ2VzCiAgICAgICAgc2VsZi5fbWF4X2NoYXJzID0gbWF4X2NoYXJzCiAgICAgICAgc2VsZi5fbWVzc2FnZXM6IExpc3RbZGljdF0gPSBbeyJyb2xlIjogInN5c3RlbSIsICJjb250ZW50Ijogc3lzdGVtX3Byb21wdH1dCgogICAgZGVmIGFkZF91c2VyKHNlbGYsIGNvbnRlbnQ6IHN0cikgLT4gTm9uZToKICAgICAgICBzZWxmLl9tZXNzYWdlcy5hcHBlbmQoeyJyb2xlIjogInVzZXIiLCAiY29udGVudCI6IGNvbnRlbnR9KQogICAgICAgIHNlbGYuX3RyaW0oKQoKICAgIGRlZiBhZGRfYXNzaXN0YW50KHNlbGYsIGNvbnRlbnQ6IHN0cikgLT4gTm9uZToKICAgICAgICBzZWxmLl9tZXNzYWdlcy5hcHBlbmQoeyJyb2xlIjogImFzc2lzdGFudCIsICJjb250ZW50IjogY29udGVudH0pCiAgICAgICAgc2VsZi5fdHJpbSgpCgogICAgZGVmIGFwcGVuZChzZWxmLCBtZXNzYWdlOiBkaWN0KSAtPiBOb25lOgogICAgICAgICIiIuebtOaOpei/veWKoOS4gOadoeS7u+aEj+inkuiJsua2iOaBr++8iOWmgiB0b29sX2NhbGxzIC8gdG9vbCDnu5PmnpzvvInjgIIiIiIKICAgICAgICBzZWxmLl9tZXNzYWdlcy5hcHBlbmQobWVzc2FnZSkKICAgICAgICBzZWxmLl90cmltKCkKCiAgICBkZWYgbWVzc2FnZXMoc2VsZikgLT4gTGlzdFtkaWN0XToKICAgICAgICAiIiLov5Tlm57lvZPliY3mtojmga/liJfooajvvIjkuI3lkKvlhoXpg6joo4Hliarlia/kvZznlKjvvInjgIIiIiIKICAgICAgICByZXR1cm4gbGlzdChzZWxmLl9tZXNzYWdlcykKCiAgICBkZWYgc25hcHNob3Qoc2VsZikgLT4gTGlzdFtkaWN0XToKICAgICAgICAiIiLov5Tlm57lj6/lronlhajmgaLlpI3nmoTmt7Hmi7fotJ3lv6vnhafjgIIiIiIKICAgICAgICByZXR1cm4gY29weS5kZWVwY29weShzZWxmLl9tZXNzYWdlcykKCiAgICBkZWYgcmVzdG9yZShzZWxmLCBtZXNzYWdlczogTGlzdFtkaWN0XSkgLT4gTm9uZToKICAgICAgICAiIiLmgaLlpI3liLDmraTliY3kv53lrZjnmoTlv6vnhafvvIznlKjkuo7lj5bmtojmnKrlrozmiJDnmoTkuIDova7lr7nor53jgIIiIiIKICAgICAgICBzZWxmLl9tZXNzYWdlcyA9IGNvcHkuZGVlcGNvcHkobWVzc2FnZXMpCgogICAgZGVmIGNsZWFyKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgIiIi5riF56m65Lya6K+d77yM5oGi5aSN5Yiw5LuF5ZCrIHN5c3RlbSDmtojmga/nmoTliJ3lp4vmgIHjgIIiIiIKICAgICAgICBzZWxmLl9tZXNzYWdlcyA9IFt7InJvbGUiOiAic3lzdGVtIiwgImNvbnRlbnQiOiBzZWxmLl9zeXN0ZW1fcHJvbXB0fV0KCiAgICBkZWYgX3RyaW0oc2VsZikgLT4gTm9uZToKICAgICAgICAiIiLmjInlj4zpooTnrpfkv53nlZnmnIDov5HlrozmlbTmtojmga/nu4TvvIzkuJTkuI3mi4bmlaPplJrngrnjgIIiIiIKICAgICAgICAjIOS4i+aghyAwIOS4uiBzeXN0ZW3vvIzkuIvmoIcgMSDkuLrplJrngrnvvIjoi6XlrZjlnKjvvIkKICAgICAgICBoZWFkID0gc2VsZi5fbWVzc2FnZXNbOjJdICAjIFtzeXN0ZW0sIOmmluadoSB1c2VyXQogICAgICAgIHRhaWwgPSBzZWxmLl9tZXNzYWdlc1syOl0KICAgICAgICBncm91cHMgPSBzZWxmLl9ncm91cF9tZXNzYWdlcyh0YWlsKQoKICAgICAgICBrZXB0X2dyb3VwcyA9IFtdCiAgICAgICAga2VwdF9jb3VudCA9IGxlbihoZWFkKQogICAgICAgIGNoYXJzID0gMAogICAgICAgIGZvciBncm91cCBpbiByZXZlcnNlZChncm91cHMpOgogICAgICAgICAgICBncm91cF9jaGFycyA9IHN1bShfbWVzc2FnZV9zaXplKG1zZykgZm9yIG1zZyBpbiBncm91cCkKICAgICAgICAgICAgZXhjZWVkc19jb3VudCA9IGtlcHRfY291bnQgKyBsZW4oZ3JvdXApID4gc2VsZi5fbWF4X21lc3NhZ2VzCiAgICAgICAgICAgIGV4Y2VlZHNfY2hhcnMgPSBjaGFycyArIGdyb3VwX2NoYXJzID4gc2VsZi5fbWF4X2NoYXJzCiAgICAgICAgICAgIGlmIGtlcHRfZ3JvdXBzIGFuZCAoZXhjZWVkc19jb3VudCBvciBleGNlZWRzX2NoYXJzKToKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICMg6Iez5bCR5L+d55WZ5pyA5paw5raI5oGv57uE77yb5a6M5pW0IHRvb2wg57uE5LyY5YWI5LqO5p2h5pWw5LiK6ZmQ44CCCiAgICAgICAgICAgIGtlcHRfZ3JvdXBzLmFwcGVuZChncm91cCkKICAgICAgICAgICAga2VwdF9jb3VudCArPSBsZW4oZ3JvdXApCiAgICAgICAgICAgIGNoYXJzICs9IGdyb3VwX2NoYXJzCgogICAgICAgIGtlcHQgPSBbCiAgICAgICAgICAgIG1zZwogICAgICAgICAgICBmb3IgZ3JvdXAgaW4gcmV2ZXJzZWQoa2VwdF9ncm91cHMpCiAgICAgICAgICAgIGZvciBtc2cgaW4gZ3JvdXAKICAgICAgICBdCgogICAgICAgIHNlbGYuX21lc3NhZ2VzID0gaGVhZCArIGtlcHQKCiAgICBAc3RhdGljbWV0aG9kCiAgICBkZWYgX2dyb3VwX21lc3NhZ2VzKG1lc3NhZ2VzOiBMaXN0W2RpY3RdKSAtPiBMaXN0W0xpc3RbZGljdF1dOgogICAgICAgICIiIuaKiiBhc3Npc3RhbnQodG9vbF9jYWxscykg5LiO57Sn6ZqP5YW25ZCO55qEIHRvb2wg57uT5p6c5ZCI5oiQ5Y6f5a2Q57uE44CCIiIiCiAgICAgICAgZ3JvdXBzOiBMaXN0W0xpc3RbZGljdF1dID0gW10KICAgICAgICBpID0gMAogICAgICAgIHdoaWxlIGkgPCBsZW4obWVzc2FnZXMpOgogICAgICAgICAgICBtZXNzYWdlID0gbWVzc2FnZXNbaV0KICAgICAgICAgICAgaXNfdG9vbF9vd25lciA9ICgKICAgICAgICAgICAgICAgIG1lc3NhZ2UuZ2V0KCJyb2xlIikgPT0gImFzc2lzdGFudCIKICAgICAgICAgICAgICAgIGFuZCBib29sKG1lc3NhZ2UuZ2V0KCJ0b29sX2NhbGxzIikpCiAgICAgICAgICAgICkKICAgICAgICAgICAgaWYgaXNfdG9vbF9vd25lciBvciBtZXNzYWdlLmdldCgicm9sZSIpID09ICJ0b29sIjoKICAgICAgICAgICAgICAgIGogPSBpICsgMQogICAgICAgICAgICAgICAgd2hpbGUgaiA8IGxlbihtZXNzYWdlcykgYW5kIG1lc3NhZ2VzW2pdLmdldCgicm9sZSIpID09ICJ0b29sIjoKICAgICAgICAgICAgICAgICAgICBqICs9IDEKICAgICAgICAgICAgICAgIGdyb3Vwcy5hcHBlbmQobWVzc2FnZXNbaTpqXSkKICAgICAgICAgICAgICAgIGkgPSBqCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBncm91cHMuYXBwZW5kKFttZXNzYWdlXSkKICAgICAgICAgICAgaSArPSAxCiAgICAgICAgcmV0dXJuIGdyb3VwcwoKCmRlZiBfbWVzc2FnZV9zaXplKG1lc3NhZ2U6IGRpY3QpIC0+IGludDoKICAgICIiIuS8sOeul+S4gOadoea2iOaBr+WNoOeUqOeahOS4iuS4i+aWh+Wtl+espuaVsO+8jOWMheWQq+W3peWFt+WPguaVsOOAgiIiIgogICAgc2l6ZSA9IGxlbihzdHIobWVzc2FnZS5nZXQoImNvbnRlbnQiLCAiIikpKQogICAgdG9vbF9jYWxscyA9IG1lc3NhZ2UuZ2V0KCJ0b29sX2NhbGxzIikKICAgIGlmIHRvb2xfY2FsbHM6CiAgICAgICAgc2l6ZSArPSBsZW4oanNvbi5kdW1wcyh0b29sX2NhbGxzLCBlbnN1cmVfYXNjaWk9RmFsc2UpKQogICAgcmV0dXJuIHNpemUKCgpjbGFzcyBMb25nVGVybU1lbW9yeToKICAgICIiIumVv+acn+iusOW/hu+8mlNRTGl0ZSDmjIHkuYXljJbnlKjmiLfkuKrkurrkv6Hmga/kuI7kuaDmg6/jgIIKCiAgICDpgJrov4cgU1FMaXRlU3RvcmUg55qEIEtWIOihqCB1c2VyX2ZhY3RzIOWtmOWCqO+8jAogICAg55SxIHNhdmVfdXNlcl9pbmZvIC8gZ2V0X3VzZXJfaW5mbyDlt6Xlhbfor7vlhpnjgIIKICAgICIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBkYl9wYXRoOiBzdHIpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5fc3RvcmUgPSBTUUxpdGVTdG9yZShkYl9wYXRoKQoKICAgIGRlZiBzYXZlKHNlbGYsIGtleTogc3RyLCB2YWx1ZTogc3RyKSAtPiBOb25lOgogICAgICAgIHNlbGYuX3N0b3JlLnNldChrZXksIHZhbHVlKQoKICAgIGRlZiBnZXQoc2VsZiwga2V5OiBzdHIpIC0+IE9wdGlvbmFsW3N0cl06CiAgICAgICAgcmV0dXJuIHNlbGYuX3N0b3JlLmdldChrZXkpCgogICAgZGVmIGdldF9jb250ZXh0KHNlbGYpIC0+IHN0cjoKICAgICAgICAiIiLnlJ/miJDjgIzkvaDlt7Lnn6XlhbPkuo7nlKjmiLfnmoTkv6Hmga/jgI3liJfooajvvIzkvpvmi7zov5vns7vnu5/mj5DnpLror43jgIIKCiAgICAgICAg5peg6ZW/5pyf6K6w5b+G5pe26L+U5Zue56m65a2X56ym5Liy44CCCiAgICAgICAgIiIiCiAgICAgICAgZmFjdHMgPSBzZWxmLl9zdG9yZS5hbGwoKQogICAgICAgIGlmIG5vdCBmYWN0czoKICAgICAgICAgICAgcmV0dXJuICIiCiAgICAgICAgbGluZXMgPSBbZiItIHtrfToge3Z9IiBmb3IgaywgdiBpbiBzb3J0ZWQoZmFjdHMuaXRlbXMoKSldCiAgICAgICAgcmV0dXJuICLkvaDlt7Lnn6XlhbPkuo7nlKjmiLfnmoTku6XkuIvkv6Hmga/vvJpcbiIgKyAiXG4iLmpvaW4obGluZXMpCgogICAgZGVmIGNsZWFyKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgZm9yIGtleSBpbiBsaXN0KHNlbGYuX3N0b3JlLmFsbCgpLmtleXMoKSk6CiAgICAgICAgICAgIHNlbGYuX3N0b3JlLmRlbGV0ZShrZXkpCgogICAgZGVmIGNsb3NlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5fc3RvcmUuY2xvc2UoKQoK
+"""services/memory_service.py：长期记忆 + 短期记忆。
+
+ShortTermMemory：会话消息列表（多轮连续对话）。
+LongTermMemory：SQLite 持久化的用户个人信息/习惯。
+"""
+from __future__ import annotations
+
+import copy
+import json
+from typing import List, Optional
+
+from storage.sqlite import SQLiteStore
+
+
+class ShortTermMemory:
+    """短期记忆：维护 OpenAI 格式的会话消息列表。
+
+    规则（架构文档 6.3 节）：
+        - 初始为 [{"role": "system", "content": system_prompt}]。
+        - 固定保留 system 消息与第一条用户消息（原始需求锚点）。
+        - max_messages / max_chars 双预算裁剪，从最新往回保留。
+    """
+
+    def __init__(
+        self,
+        system_prompt: str,
+        max_messages: int = 60,
+        max_chars: int = 60000,
+    ) -> None:
+        self._system_prompt = system_prompt
+        self._max_messages = max_messages
+        self._max_chars = max_chars
+        self._messages: List[dict] = [{"role": "system", "content": system_prompt}]
+
+    def add_user(self, content: str) -> None:
+        self._messages.append({"role": "user", "content": content})
+        self._trim()
+
+    def add_assistant(self, content: str) -> None:
+        self._messages.append({"role": "assistant", "content": content})
+        self._trim()
+
+    def append(self, message: dict) -> None:
+        """直接追加一条任意角色消息（如 tool_calls / tool 结果）。"""
+        self._messages.append(message)
+        self._trim()
+
+    def messages(self) -> List[dict]:
+        """返回当前消息列表（不含内部裁剪副作用）。"""
+        return list(self._messages)
+
+    def snapshot(self) -> List[dict]:
+        """返回可安全恢复的深拷贝快照。"""
+        return copy.deepcopy(self._messages)
+
+    def restore(self, messages: List[dict]) -> None:
+        """恢复到此前保存的快照，用于取消未完成的一轮对话。"""
+        self._messages = copy.deepcopy(messages)
+
+    def clear(self) -> None:
+        """清空会话，恢复到仅含 system 消息的初始态。"""
+        self._messages = [{"role": "system", "content": self._system_prompt}]
+
+    def _trim(self) -> None:
+        """按双预算保留最近完整消息组，且不拆散锚点。"""
+        # 下标 0 为 system，下标 1 为锚点（若存在）
+        head = self._messages[:2]  # [system, 首条 user]
+        tail = self._messages[2:]
+        groups = self._group_messages(tail)
+
+        kept_groups = []
+        kept_count = len(head)
+        chars = 0
+        for group in reversed(groups):
+            group_chars = sum(_message_size(msg) for msg in group)
+            exceeds_count = kept_count + len(group) > self._max_messages
+            exceeds_chars = chars + group_chars > self._max_chars
+            if kept_groups and (exceeds_count or exceeds_chars):
+                break
+            # 至少保留最新消息组；完整 tool 组优先于条数上限。
+            kept_groups.append(group)
+            kept_count += len(group)
+            chars += group_chars
+
+        kept = [
+            msg
+            for group in reversed(kept_groups)
+            for msg in group
+        ]
+
+        self._messages = head + kept
+
+    @staticmethod
+    def _group_messages(messages: List[dict]) -> List[List[dict]]:
+        """把 assistant(tool_calls) 与紧随其后的 tool 结果合成原子组。"""
+        groups: List[List[dict]] = []
+        i = 0
+        while i < len(messages):
+            message = messages[i]
+            is_tool_owner = (
+                message.get("role") == "assistant"
+                and bool(message.get("tool_calls"))
+            )
+            if is_tool_owner or message.get("role") == "tool":
+                j = i + 1
+                while j < len(messages) and messages[j].get("role") == "tool":
+                    j += 1
+                groups.append(messages[i:j])
+                i = j
+                continue
+            groups.append([message])
+            i += 1
+        return groups
+
+
+def _message_size(message: dict) -> int:
+    """估算一条消息占用的上下文字符数，包含工具参数。"""
+    size = len(str(message.get("content", "")))
+    tool_calls = message.get("tool_calls")
+    if tool_calls:
+        size += len(json.dumps(tool_calls, ensure_ascii=False))
+    return size
+
+
+class LongTermMemory:
+    """长期记忆：SQLite 持久化用户个人信息与习惯。
+
+    通过 SQLiteStore 的 KV 表 user_facts 存储，
+    由 save_user_info / get_user_info 工具读写。
+    """
+
+    def __init__(self, db_path: str) -> None:
+        self._store = SQLiteStore(db_path)
+
+    def save(self, key: str, value: str) -> None:
+        self._store.set(key, value)
+
+    def get(self, key: str) -> Optional[str]:
+        return self._store.get(key)
+
+    def get_context(self) -> str:
+        """生成「你已知关于用户的信息」列表，供拼进系统提示词。
+
+        无长期记忆时返回空字符串。
+        """
+        facts = self._store.all()
+        if not facts:
+            return ""
+        lines = [f"- {k}: {v}" for k, v in sorted(facts.items())]
+        return "你已知关于用户的以下信息：\n" + "\n".join(lines)
+
+    def clear(self) -> None:
+        for key in list(self._store.all().keys()):
+            self._store.delete(key)
+
+    def close(self) -> None:
+        self._store.close()
+

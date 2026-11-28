@@ -1,1 +1,86 @@
-IiIiU2hvcnRUZXJtTWVtb3J5IOeahOWNleWFg+a1i+ivleOAgiIiIgppbXBvcnQgdW5pdHRlc3QKCmZyb20gc2VydmljZXMubWVtb3J5X3NlcnZpY2UgaW1wb3J0IFNob3J0VGVybU1lbW9yeQoKCmNsYXNzIFRlc3RTaG9ydFRlcm1NZW1vcnkodW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHRlc3RfaW5pdF93aXRoX3N5c3RlbV9wcm9tcHQoc2VsZik6CiAgICAgICAgbSA9IFNob3J0VGVybU1lbW9yeShzeXN0ZW1fcHJvbXB0PSLkvaDmmK/lsI/kvZUiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobS5tZXNzYWdlcygpLCBbeyJyb2xlIjogInN5c3RlbSIsICJjb250ZW50IjogIuS9oOaYr+Wwj+S9lSJ9XSkKCiAgICBkZWYgdGVzdF9hZGRfdXNlcl9hbmRfYXNzaXN0YW50KHNlbGYpOgogICAgICAgIG0gPSBTaG9ydFRlcm1NZW1vcnkoc3lzdGVtX3Byb21wdD0ic3lzIikKICAgICAgICBtLmFkZF91c2VyKCLkvaDlpb0iKQogICAgICAgIG0uYWRkX2Fzc2lzdGFudCgi5L2g5aW95ZGAIikKICAgICAgICBtc2dzID0gbS5tZXNzYWdlcygpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChtc2dzWzBdLCB7InJvbGUiOiAic3lzdGVtIiwgImNvbnRlbnQiOiAic3lzIn0pCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChtc2dzWzFdLCB7InJvbGUiOiAidXNlciIsICJjb250ZW50IjogIuS9oOWlvSJ9KQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobXNnc1syXSwgeyJyb2xlIjogImFzc2lzdGFudCIsICJjb250ZW50IjogIuS9oOWlveWRgCJ9KQoKICAgIGRlZiB0ZXN0X2tlZXBzX2ZpcnN0X3VzZXJfYW5jaG9yKHNlbGYpOgogICAgICAgICIiIuijgeWJquaXtuesrOS4gOadoeeUqOaIt+a2iOaBr++8iOmcgOaxgumUmueCue+8ieW/hemhu+S/neeVmeOAgiIiIgogICAgICAgIG0gPSBTaG9ydFRlcm1NZW1vcnkoc3lzdGVtX3Byb21wdD0ic3lzIiwgbWF4X21lc3NhZ2VzPTUpCiAgICAgICAgbS5hZGRfdXNlcigi56ys5LiA5p2h6ZyA5rGCIikgICMg6ZSa54K5CiAgICAgICAgZm9yIGkgaW4gcmFuZ2UoMTApOgogICAgICAgICAgICBtLmFkZF9hc3Npc3RhbnQoZiLnrZR7aX0iKQogICAgICAgICAgICBtLmFkZF91c2VyKGYi6Zeue2l9IikKICAgICAgICBtc2dzID0gbS5tZXNzYWdlcygpCiAgICAgICAgIyDpppbmnaHnlKjmiLfmtojmga/ku43lnKgKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG1zZ3NbMV0sIHsicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiAi56ys5LiA5p2h6ZyA5rGCIn0pCgogICAgZGVmIHRlc3RfdHJpbXNfYnlfbWVzc2FnZV9idWRnZXQoc2VsZik6CiAgICAgICAgbSA9IFNob3J0VGVybU1lbW9yeShzeXN0ZW1fcHJvbXB0PSJzeXMiLCBtYXhfbWVzc2FnZXM9MykKICAgICAgICBtLmFkZF91c2VyKCJ1MSIpCiAgICAgICAgbS5hZGRfYXNzaXN0YW50KCJhMSIpCiAgICAgICAgbS5hZGRfdXNlcigidTIiKQogICAgICAgIG0uYWRkX2Fzc2lzdGFudCgiYTIiKQogICAgICAgIG1zZ3MgPSBtLm1lc3NhZ2VzKCkKICAgICAgICAjIHN5c3RlbSArIOmmluadoSB1c2VyIOW/heeVme+8jOWFtuS9meaMiemihOeul+S/neeVmeacgOi/kea2iOaBrwogICAgICAgIHNlbGYuYXNzZXJ0TGVzc0VxdWFsKGxlbihtc2dzKSwgMykKICAgICAgICAjIOacgOi/keS4gOadoeW6lOi/mOWcqAogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobXNnc1stMV0sIHsicm9sZSI6ICJhc3Npc3RhbnQiLCAiY29udGVudCI6ICJhMiJ9KQoKICAgIGRlZiB0ZXN0X2NsZWFyX3Jlc2V0c190b19zeXN0ZW1fb25seShzZWxmKToKICAgICAgICBtID0gU2hvcnRUZXJtTWVtb3J5KHN5c3RlbV9wcm9tcHQ9InN5cyIpCiAgICAgICAgbS5hZGRfdXNlcigiaGVsbG8iKQogICAgICAgIG0uYWRkX2Fzc2lzdGFudCgiaGkiKQogICAgICAgIG0uY2xlYXIoKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobS5tZXNzYWdlcygpLCBbeyJyb2xlIjogInN5c3RlbSIsICJjb250ZW50IjogInN5cyJ9XSkKCiAgICBkZWYgdGVzdF90cmltc193aXRob3V0X3NwbGl0dGluZ190b29sX2dyb3VwKHNlbGYpOgogICAgICAgIG0gPSBTaG9ydFRlcm1NZW1vcnkoc3lzdGVtX3Byb21wdD0ic3lzIiwgbWF4X21lc3NhZ2VzPTYpCiAgICAgICAgbS5hZGRfdXNlcigi56ys5LiA5p2h6ZyA5rGCIikKICAgICAgICBmb3IgaSBpbiByYW5nZSg1KToKICAgICAgICAgICAgcm9sZSA9ICJ1c2VyIiBpZiBpICUgMiA9PSAwIGVsc2UgImFzc2lzdGFudCIKICAgICAgICAgICAgbS5hcHBlbmQoeyJyb2xlIjogcm9sZSwgImNvbnRlbnQiOiBmIm1zZ3tpfSJ9KQogICAgICAgIG0uYXBwZW5kKHsKICAgICAgICAgICAgInJvbGUiOiAiYXNzaXN0YW50IiwKICAgICAgICAgICAgImNvbnRlbnQiOiBOb25lLAogICAgICAgICAgICAidG9vbF9jYWxscyI6IFt7ImlkIjogZiJjYWxsX3tpfSJ9IGZvciBpIGluIHJhbmdlKDQpXSwKICAgICAgICB9KQogICAgICAgIGZvciBpIGluIHJhbmdlKDQpOgogICAgICAgICAgICBtLmFwcGVuZCh7CiAgICAgICAgICAgICAgICAicm9sZSI6ICJ0b29sIiwKICAgICAgICAgICAgICAgICJ0b29sX2NhbGxfaWQiOiBmImNhbGxfe2l9IiwKICAgICAgICAgICAgICAgICJjb250ZW50IjogZiJyZXN1bHQte2l9IiwKICAgICAgICAgICAgfSkKCiAgICAgICAgbWVzc2FnZXMgPSBtLm1lc3NhZ2VzKCkKICAgICAgICBmaXJzdF90b29sX2luZGV4ID0gbmV4dCgKICAgICAgICAgICAgaSBmb3IgaSwgbXNnIGluIGVudW1lcmF0ZShtZXNzYWdlcykgaWYgbXNnWyJyb2xlIl0gPT0gInRvb2wiCiAgICAgICAgKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobWVzc2FnZXNbZmlyc3RfdG9vbF9pbmRleCAtIDFdWyJyb2xlIl0sICJhc3Npc3RhbnQiKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShtZXNzYWdlc1tmaXJzdF90b29sX2luZGV4IC0gMV0uZ2V0KCJ0b29sX2NhbGxzIikpCgogICAgZGVmIHRlc3RfcmVzdG9yZV9yZXZlcnRzX3VuY29tbWl0dGVkX21lc3NhZ2VzKHNlbGYpOgogICAgICAgIG0gPSBTaG9ydFRlcm1NZW1vcnkoc3lzdGVtX3Byb21wdD0ic3lzIikKICAgICAgICBtLmFkZF91c2VyKCLkv53nlZkiKQogICAgICAgIHNuYXBzaG90ID0gbS5zbmFwc2hvdCgpCiAgICAgICAgbS5hZGRfdXNlcigi5Li05pe2IikKICAgICAgICBtLnJlc3RvcmUoc25hcHNob3QpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChtLm1lc3NhZ2VzKClbLTFdWyJjb250ZW50Il0sICLkv53nlZkiKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB1bml0dGVzdC5tYWluKCkK
+"""ShortTermMemory 的单元测试。"""
+import unittest
+
+from services.memory_service import ShortTermMemory
+
+
+class TestShortTermMemory(unittest.TestCase):
+    def test_init_with_system_prompt(self):
+        m = ShortTermMemory(system_prompt="你是小何")
+        self.assertEqual(m.messages(), [{"role": "system", "content": "你是小何"}])
+
+    def test_add_user_and_assistant(self):
+        m = ShortTermMemory(system_prompt="sys")
+        m.add_user("你好")
+        m.add_assistant("你好呀")
+        msgs = m.messages()
+        self.assertEqual(msgs[0], {"role": "system", "content": "sys"})
+        self.assertEqual(msgs[1], {"role": "user", "content": "你好"})
+        self.assertEqual(msgs[2], {"role": "assistant", "content": "你好呀"})
+
+    def test_keeps_first_user_anchor(self):
+        """裁剪时第一条用户消息（需求锚点）必须保留。"""
+        m = ShortTermMemory(system_prompt="sys", max_messages=5)
+        m.add_user("第一条需求")  # 锚点
+        for i in range(10):
+            m.add_assistant(f"答{i}")
+            m.add_user(f"问{i}")
+        msgs = m.messages()
+        # 首条用户消息仍在
+        self.assertEqual(msgs[1], {"role": "user", "content": "第一条需求"})
+
+    def test_trims_by_message_budget(self):
+        m = ShortTermMemory(system_prompt="sys", max_messages=3)
+        m.add_user("u1")
+        m.add_assistant("a1")
+        m.add_user("u2")
+        m.add_assistant("a2")
+        msgs = m.messages()
+        # system + 首条 user 必留，其余按预算保留最近消息
+        self.assertLessEqual(len(msgs), 3)
+        # 最近一条应还在
+        self.assertEqual(msgs[-1], {"role": "assistant", "content": "a2"})
+
+    def test_clear_resets_to_system_only(self):
+        m = ShortTermMemory(system_prompt="sys")
+        m.add_user("hello")
+        m.add_assistant("hi")
+        m.clear()
+        self.assertEqual(m.messages(), [{"role": "system", "content": "sys"}])
+
+    def test_trims_without_splitting_tool_group(self):
+        m = ShortTermMemory(system_prompt="sys", max_messages=6)
+        m.add_user("第一条需求")
+        for i in range(5):
+            role = "user" if i % 2 == 0 else "assistant"
+            m.append({"role": role, "content": f"msg{i}"})
+        m.append({
+            "role": "assistant",
+            "content": None,
+            "tool_calls": [{"id": f"call_{i}"} for i in range(4)],
+        })
+        for i in range(4):
+            m.append({
+                "role": "tool",
+                "tool_call_id": f"call_{i}",
+                "content": f"result-{i}",
+            })
+
+        messages = m.messages()
+        first_tool_index = next(
+            i for i, msg in enumerate(messages) if msg["role"] == "tool"
+        )
+        self.assertEqual(messages[first_tool_index - 1]["role"], "assistant")
+        self.assertTrue(messages[first_tool_index - 1].get("tool_calls"))
+
+    def test_restore_reverts_uncommitted_messages(self):
+        m = ShortTermMemory(system_prompt="sys")
+        m.add_user("保留")
+        snapshot = m.snapshot()
+        m.add_user("临时")
+        m.restore(snapshot)
+        self.assertEqual(m.messages()[-1]["content"], "保留")
+
+
+if __name__ == "__main__":
+    unittest.main()
